@@ -1,0 +1,107 @@
+#!/opt/local/bin/python3
+
+import csv
+from datetime import datetime
+
+def item(k, v):
+	return f'<li><span class="title">{k}</span>: {v}</li>'
+
+template = '''<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <title>FMT Colloquium ({0})</title>
+    <style type="text/css" media="screen">
+      .header {{ text-align: center; }}
+      .footer {{ text-align: right; font-style: italic; font-size: smaller; }}
+      h1 {{ margin-top: -.9em; }}
+      li .title {{ font-weight: bolder; }}
+      h3 .title {{ font-style: italic; color: #AF362F; }}
+      a:link, a:visited {{ color: #4893B7; text-decoration: none; }}
+      body {{ background-color: #f0f1f2; font-family: Arial, Helvetica, sans-serif; }}
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <a href="http://fmt.cs.utwente.nl/">
+        <img src="fmt.png" alt="Formal Methods and Tools" title="Formal Methods and Tools research group of the University of Twente">
+      </a>
+      <h1>FMT Colloquium</h1>
+      <h2>
+        <a href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">
+          Upcoming
+        </a>
+        {1}
+    </div>
+    <h2>
+      List of presentations in {0} (latest first)
+    </h2>
+    <hr>
+    {3}
+    <hr>
+    <div class="footer">
+      Page generated on {2}.
+      All material on this website is © by FMT Colloquium speakers unless stated otherwise.
+      <br>
+      The list is maintained by <a href="mailto:v.zaytsev@utwente.nl">Vadim Zaytsev</a>.
+    </div>
+  </body>
+</html>
+'''
+
+data = dict()
+
+with open('archive.ris', 'r', encoding='utf-8') as ris:
+	lines = [line.strip() for line in ris.readlines()]
+
+i = 0
+while i < len(lines):
+	record = {}
+	while i < len(lines) and lines[i] != 'ER  -':
+		key = lines[i][:2]
+		val = lines[i][6:]
+		record[key] = val
+		i += 1
+	if 'DA' not in record:
+		print('No date found, record skipped!')
+	else:
+		year = record['DA'][:4]
+		if year not in data:
+			data[year] = []
+		data[year].append(record)
+	i += 1
+
+today = datetime.today().strftime("%Y-%m-%d")
+nav = ''
+for key in sorted(data.keys()):
+	nav += f' — <a href="{key}.html">{key}</a>'
+for key in data:
+	print(f'Y{key} has {len(data[key])} entries')
+	text = []
+	for entry in data[key]:
+		wd = list('☐☐☐☐☐')
+		wd[datetime(int(entry['DA'][:4]),int(entry['DA'][5:7]),int(entry['DA'][8:10])).weekday()] = '■'
+		wd = ''.join(wd)
+		title = entry['TI'] if 'TI' in entry else 'Untitled'
+		text.append(f'<h3>{wd} <span class="title">{title}</span></h3>')
+		text.append('<ul>')
+		if 'DA' in entry:
+			text.append(item('Time and place', entry['DA']))
+		if 'AU' in entry:
+			text.append(item('Speaker', entry['AU']))
+		if 'A2' in entry:
+			text.append(item('Supervisor', entry['A2']))
+		if 'ED' in entry:
+			text.append(item('Chair', entry['ED']))
+		materials = []
+		if 'AB' in entry:
+			materials.append('<details>')
+			materials.append('<summary>Abstract</summary>')
+			materials.append(entry['AB'].replace('\n', '<br><br>'))
+			materials.append('</details>')
+		if materials:
+			text.append(item('Materials', '\n'.join(materials)))
+		text.append('</ul>')
+
+	with open(f'{key}.html', 'w', encoding='utf-8') as html:
+		html.write(template.format(key, nav, today, '\n'.join(text) + f'(TODO {len(data[key])} entries skipped)'))

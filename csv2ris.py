@@ -39,7 +39,7 @@ def normalise_time_place(d, t, l):
 		date += ', ' + normalise_location(l)
 	return date
 
-with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='utf-8') as nsvfile:
+with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='utf-8') as ris:
 	xlsreader = csv.reader(csvfile, delimiter=';')
 	header = True
 	for row in xlsreader:
@@ -66,18 +66,18 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			note = ''
 
 		print(f'[PORT] {row[0]} {row[1]}')
-		nsvfile.write(f'TY  - ADVS\n')
+		ris.write(f'TY  - ADVS\n')
 		if row[9]:
-			nsvfile.write(f'TI  - {row[9]}\n')
-		nsvfile.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
+			ris.write(f'TI  - {row[9]}\n')
+		ris.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
 		if author:
-			nsvfile.write(f'AU  - {author}\n')
+			ris.write(f'AU  - {author}\n')
 		if sup:
-			nsvfile.write(f'A2  - {sup}\n')
-		nsvfile.write(f'ED  - {row[7]}\n')
+			ris.write(f'A2  - {sup}\n')
+		ris.write(f'ED  - {row[7]}\n')
 		if note:
-			nsvfile.write(f'C1  - {note}\n')
+			ris.write(f'C1  - {note}\n')
 		if row[10]:
-			nsvfile.write(f'AB  - {normalise_abstract(row[10])}\n')
-		nsvfile.write(f'ER  - \n')
-		nsvfile.write('\n')
+			ris.write(f'AB  - {normalise_abstract(row[10])}\n')
+		ris.write(f'ER  - \n')
+		ris.write('\n')
