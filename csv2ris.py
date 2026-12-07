@@ -3,9 +3,10 @@
 import csv
 
 def normalise_abstract(x):
+	x = x.strip()
 	if x.count('\n') > 5:
-		return x.replace('\n', ' ')
-	return x.replace('\n', '\\n')
+		return x.replace('\n', ' ').replace('  ', ' ').replace('  ', ' ')
+	return '\\n'.join(map(lambda z:z.strip(), x.split('\n'))).replace('\\n\\n', '\\n')
 
 def normalise_location(x):
 	if x.startswith('CI '):
@@ -66,14 +67,17 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 
 		print(f'[PORT] {row[0]} {row[1]}')
 		nsvfile.write(f'TY  - ADVS\n')
-		nsvfile.write(f'T1  - {row[9]}\n')
+		if row[9]:
+			nsvfile.write(f'TI  - {row[9]}\n')
 		nsvfile.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
-		nsvfile.write(f'AU  - {author}\n')
+		if author:
+			nsvfile.write(f'AU  - {author}\n')
 		if sup:
 			nsvfile.write(f'A2  - {sup}\n')
 		nsvfile.write(f'ED  - {row[7]}\n')
 		if note:
 			nsvfile.write(f'C1  - {note}\n')
-		nsvfile.write(f'AB  - {normalise_abstract(row[10])}\n')
+		if row[10]:
+			nsvfile.write(f'AB  - {normalise_abstract(row[10])}\n')
 		nsvfile.write(f'ER  - \n')
 		nsvfile.write('\n')
