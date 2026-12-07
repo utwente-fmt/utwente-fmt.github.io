@@ -7,6 +7,37 @@ def normalise_abstract(x):
 		return x.replace('\n', ' ')
 	return x.replace('\n', '\\n')
 
+def normalise_location(x):
+	if x.startswith('CI '):
+		return 'Citadel ' + x[3:]
+	if x.startswith('CR '):
+		return 'Carré ' + x[3:]
+	if x.startswith('CU '):
+		return 'Cubicus ' + x[3:]
+	if x.startswith('DR '):
+		return 'Drienerburght ' + x[3:]
+	if x.startswith('HT '):
+		return 'Horst Toren ' + x[3:]
+	if x.startswith('LA '):
+		return 'Langezijds ' + x[3:]
+	if x.startswith('OH '):
+		return 'Oost Horst ' + x[3:]
+	if x.startswith('RA '):
+		return 'Ravelijn ' + x[3:]
+	if x.startswith('SP '):
+		return 'Spiegel ' + x[3:]
+	if x.startswith('ZI '):
+		return 'Zilverling ' + x[3:]
+	return x
+
+def normalise_time_place(d, t, l):
+	date = d
+	if t:
+		date += ', ' + t
+	if l:
+		date += ', ' + normalise_location(l)
+	return date
+
 with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='utf-8') as nsvfile:
 	xlsreader = csv.reader(csvfile, delimiter=';')
 	header = True
@@ -36,7 +67,7 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 		print(f'[PORT] {row[0]} {row[1]}')
 		nsvfile.write(f'TY  - ADVS\n')
 		nsvfile.write(f'T1  - {row[9]}\n')
-		nsvfile.write(f'DA  - {row[0]}, {row[2]}, {row[4]}\n')
+		nsvfile.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
 		nsvfile.write(f'AU  - {author}\n')
 		if sup:
 			nsvfile.write(f'A2  - {sup}\n')

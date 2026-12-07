@@ -1,6 +1,6 @@
 TY  - ADVS
 T1  - Disproving the Possibility of Solving Graph Isomorphism with Pathfinding Algorithms
-DA  - 2023-08-23, 15:45, ZI 4070
+DA  - 2023-08-23, 15:45, Zilverling 4070
 AU  - Floris Breggeman (MSc CS Capita Selecta)
 A2  - Milan
 ED  - Nhat Bui
@@ -9,7 +9,7 @@ ER  -
 
 TY  - ADVS
 T1  - Model Checking Tools for Hybrid Automata
-DA  - 2023-08-31, 15:45, RA 2503
+DA  - 2023-08-31, 15:45, Ravelijn 2503
 AU  - Laurens van der Wal (MSc CS Capita Selecta)
 A2  - Arnd
 ED  - Nhat Bui
@@ -18,7 +18,7 @@ ER  -
 
 TY  - ADVS
 T1  - RefDetect-ACA: Using the Andean Condor Search Algorithm to Perform Search-Based Refactoring Detection
-DA  - 2023-09-07, 15:45, RA 2503
+DA  - 2023-09-07, 15:45, Ravelijn 2503
 AU  - Matthias Sleurink (MSc CS Capita Selecta)
 A2  - (Iman + Vadim)
 ED  - Nhat Bui
@@ -27,7 +27,7 @@ ER  -
 
 TY  - ADVS
 T1  - Classical Planning for Optimal Quantum Layout Synthesis
-DA  - 2023-09-14, 15:45, RA 2503
+DA  - 2023-09-14, 15:45, Ravelijn 2503
 AU  - Jaco van de Pol
 ED  - Nhat Bui
 C1  - Former head of FMT
@@ -36,7 +36,7 @@ ER  -
 
 TY  - ADVS
 T1  - Deductive Synthesis of programs with pointers
-DA  - 2023-09-21, 15:45, RA 2503
+DA  - 2023-09-21, 15:45, Ravelijn 2503
 AU  - Serge Johanns (MSc CS Capita Selecta)
 A2  - Marieke
 ED  - Martijn Peppelman
@@ -45,7 +45,7 @@ ER  -
 
 TY  - ADVS
 T1  - Proving programs incorrect
-DA  - 2023-10-05, 15:45, RA 2503
+DA  - 2023-10-05, 15:45, Ravelijn 2503
 AU  - Edoardo Putti
 ED  - Stefano Nicoletti
 C1  - Newly joined Ph.D. student
@@ -54,7 +54,7 @@ ER  -
 
 TY  - ADVS
 T1  - Applying Deep Learning to Learn Python Versions
-DA  - 2023-10-12, 15:45, RA 2503
+DA  - 2023-10-12, 15:45, Ravelijn 2503
 AU  - Lola Solovyeva (MSc CS Capita Selecta)
 A2  - (Marcus + Vadim)
 ED  - Bram Kohlen
@@ -63,7 +63,7 @@ ER  -
 
 TY  - ADVS
 T1  - Supporting requirements formalisation for verification
-DA  - 2023-10-17, 11:00, CU B209
+DA  - 2023-10-17, 11:00, Cubicus B209
 AU  - Rosemary Monahan
 ED  - Nhat Bui
 C1  - Intro. by Marieke, from Maynooth Uni.
@@ -72,7 +72,7 @@ ER  -
 
 TY  - ADVS
 T1  - Sharp bounds for Laplacian energy of digraphs with a fixed dichromatic number
-DA  - 2023-10-26, 15:45, RA 2503
+DA  - 2023-10-26, 15:45, Ravelijn 2503
 AU  - Xiuwen Yang
 ED  - Nhat Bui
 C1  - FMT Ph.D. Student
@@ -81,7 +81,7 @@ ER  -
 
 TY  - ADVS
 T1  - Joining Forces! Reusing Contracts for Deductive Verifiers through Automatic Translation
-DA  - 2023-11-02, 15:45, RA 2503
+DA  - 2023-11-02, 15:45, Ravelijn 2503
 AU  - Lukas Armborst
 ED  - Nhat Bui
 C1  - iFM paper with Sophie and Marieke
@@ -90,7 +90,7 @@ ER  -
 
 TY  - ADVS
 T1  - Developing a web-based solution for the Time Registration system of the Batavierenrace
-DA  - 2023-11-03, 14:00, RA 4334
+DA  - 2023-11-03, 14:00, Ravelijn 4334
 AU  - [M11-G02] BATA
 ED  - Nhat Bui
 C1  - Tom's M11 Design Project Group 02
@@ -99,7 +99,7 @@ ER  -
 
 TY  - ADVS
 T1  - Team Fantasy
-DA  - 2023-11-03, 14:00, RA 4334
+DA  - 2023-11-03, 14:00, Ravelijn 4334
 AU  - [M11-G04]
 ED  - Nhat Bui
 C1  - Yeray's M11 Design Project Group 04
@@ -108,7 +108,7 @@ ER  -
 
 TY  - ADVS
 T1  - RateMyTeacher(EduQR) - Measuring the quality of education
-DA  - 2023-11-03, 14:00, RA 4334
+DA  - 2023-11-03, 14:00, Ravelijn 4334
 AU  - [M11-G12]
 ED  - Nhat Bui
 C1  - Yeray's M11 Design Project Group 12
@@ -117,7 +117,7 @@ ER  -
 
 TY  - ADVS
 T1  - Royal Ties
-DA  - 2023-11-06, 14:30, RA 2237
+DA  - 2023-11-06, 14:30, Ravelijn 2237
 AU  - [M11-G01]
 ED  - Nhat Bui
 C1  - Moritz's M11 Design Project Group 01
@@ -126,7 +126,7 @@ ER  -
 
 TY  - ADVS
 T1  - THALES: Finding Information LLM Style
-DA  - 2023-11-06, 14:30, RA 2237
+DA  - 2023-11-06, 14:30, Ravelijn 2237
 AU  - [M11-G07]
 ED  - Nhat Bui
 C1  - (Vadim + Iman)'s M11 Design Project Group 07
@@ -135,7 +135,7 @@ ER  -
 
 TY  - ADVS
 T1  - Counting and characterizing Hamilton cycles and paths of some graphs
-DA  - 2023-11-16, 15:45, HT 500A
+DA  - 2023-11-16, 15:45, Horst Toren 500A
 AU  - Yanni Dong
 ED  - Nhat Bui
 C1  - Former FMT Ph.D. Student / Newly joined Postdoc
@@ -153,7 +153,7 @@ ER  -
 
 TY  - ADVS
 T1  - Infinitary cut-elimination via finite approximations
-DA  - 2023-12-01, 15:45, RA 2503
+DA  - 2023-12-01, 15:45, Ravelijn 2503
 AU  - Gianluca Curzi
 ED  -  Reza Soltani
 C1  - Intro. by Stefano, from Uni. of Birmingham & Gothenburg
@@ -162,7 +162,7 @@ ER  -
 
 TY  - ADVS
 T1  - Graph Rewriting in Teaching, Software Engineering and Machine Learning
-DA  - 2023-12-05, 11:00, RA 3237
+DA  - 2023-12-05, 11:00, Ravelijn 3237
 AU  - Reiko Heckel
 ED  - Arend Rensink
 C1  - Intro. by Arend, from Uni. of Leicester
@@ -189,7 +189,7 @@ ER  -
 
 TY  - ADVS
 T1  - Deductive Verification of Parameterized Embedded Systems modeled in SystemC
-DA  - 2024-01-10, 15:45, RA 4231
+DA  - 2024-01-10, 15:45, Ravelijn 4231
 AU  - Philip Tasche
 ED  - Bram Kohlen
 C1  - FMT Ph.D. Student, Moved from 2024-01-11 since Philip is not available on Thursday
@@ -207,7 +207,7 @@ ER  -
 
 TY  - ADVS
 T1  - Statistical Model Checking with Rare Event Simulation
-DA  - 2024-01-18, 15:45, RA 2503
+DA  - 2024-01-18, 15:45, Ravelijn 2503
 AU  - Marijn Peppelman
 ED  - Nhat Bui
 C1  - Mariëlle's group
@@ -216,7 +216,7 @@ ER  -
 
 TY  - ADVS
 T1  - NoWa: A Chomsky Normal Form Converter for Weighted Attribute Grammars
-DA  - 2024-01-25, 15:45, RA 2503
+DA  - 2024-01-25, 15:45, Ravelijn 2503
 AU  - Suzanne van der Veen (MSc CS Capita Selecta)
 A2  - Vadim
 ED  - Nhat Bui
@@ -225,7 +225,7 @@ ER  -
 
 TY  - ADVS
 T1  - Falling from the clouds: sustainability in cloud-based software systems
-DA  - 2024-02-01, 15:45, RA 2503
+DA  - 2024-02-01, 15:45, Ravelijn 2503
 AU  - Vasilios Andrikopoulos
 ED  - Nhat Bui
 C1  - Intro. by Fernando, from Uni. of Groningen
@@ -234,7 +234,7 @@ ER  -
 
 TY  - ADVS
 T1  - In the Groove
-DA  - 2024-02-08, 15:45, RA 3334
+DA  - 2024-02-08, 15:45, Ravelijn 3334
 AU  - Arend Rensink
 ED  - Nhat Bui
 C1  - FMT member
@@ -252,7 +252,7 @@ ER  -
 
 TY  - ADVS
 T1  - Optimal Inspection Policies for Sewer Networks Under Resource Constraints Using Partially Observable Markov Decision Processes
-DA  - 2024-02-15, 15:45, RA 3334
+DA  - 2024-02-15, 15:45, Ravelijn 3334
 AU  - Abel Keijzer
 ED  - Nhat Bui
 C1  - Intro. by Lisandro, Master's student
@@ -261,7 +261,7 @@ ER  -
 
 TY  - ADVS
 T1  - Facilitating Various Metaprogramming Techniques in Rust
-DA  - 2024-02-29, 15:45, RA 3334
+DA  - 2024-02-29, 15:45, Ravelijn 3334
 AU  - Valentijn Hol (MSc CS Capita Selecta)
 A2  - Vadim
 ED  - Nhat Bui
@@ -270,7 +270,7 @@ ER  -
 
 TY  - ADVS
 T1  - Multi-Objective Properties for Modest
-DA  - 2024-03-04, 15:45, RA 2231
+DA  - 2024-03-04, 15:45, Ravelijn 2231
 AU  - Mark van Wijk (MSc CS Capita Selecta)
 A2  - Arnd
 ED  - Nhat Bui
@@ -279,7 +279,7 @@ ER  -
 
 TY  - ADVS
 T1  - An Intermediate Language to Integrate Behavior-Driven Development Scenarios and Model-Based Testing
-DA  - 2024-03-07, 15:45, RA 2501
+DA  - 2024-03-07, 15:45, Ravelijn 2501
 AU  - Tannaz Zameni
 ED  - Nhat Bui
 C1  - FMT member
@@ -288,7 +288,7 @@ ER  -
 
 TY  - ADVS
 T1  - CBS: providing funcons for simple programming language semantics
-DA  - 2024-03-14, 15:45, RA 3334
+DA  - 2024-03-14, 15:45, Ravelijn 3334
 AU  - Peter Smit (MSc CS Capita Selecta)
 A2  - Vadim
 ED  - Nhat Bui
@@ -297,7 +297,7 @@ ER  -
 
 TY  - ADVS
 T1  - Constraint-Based Procedural Generation
-DA  - 2024-03-21, 15:45, RA 3334
+DA  - 2024-03-21, 15:45, Ravelijn 3334
 AU  - Bram Hagens (MSc CS Capita Selecta)
 A2  - Moritz
 ED  - Nhat Bui
@@ -306,7 +306,7 @@ ER  -
 
 TY  - ADVS
 T1  - LLM-Driven linting: A preliminary evaluation of utilizing LLMs to automatically address linter errors
-DA  - 2024-03-28, 15:45, RA 3334
+DA  - 2024-03-28, 15:45, Ravelijn 3334
 AU  - Jelle Hulter (MSc CS Capita Selecta)
 A2  - Fernando
 ED  - Nhat Bui
@@ -315,7 +315,7 @@ ER  -
 
 TY  - ADVS
 T1  - First Steps towards Deductive Verification of LLVM IR
-DA  - 2024-04-04, 16:00, RA 3334
+DA  - 2024-04-04, 16:00, Ravelijn 3334
 AU  - Marieke Huisman
 ED  - Nhat Bui
 C1  - 15-min prep for ETAPS
@@ -324,7 +324,7 @@ ER  -
 
 TY  - ADVS
 T1  - HaliVer: Deductive Verification and Scheduling Languages Join Forces
-DA  - 2024-04-04, 16:00, RA 3334
+DA  - 2024-04-04, 16:00, Ravelijn 3334
 AU  - Lars van den Haak
 ED  - Nhat Bui
 C1  - 30-min prep for ETAPS, Intro. by Marieke, from TU/e
@@ -333,7 +333,7 @@ ER  -
 
 TY  - ADVS
 T1  - ETAPS Conference Support System 1.1: Optimizing Stakeholder Experience
-DA  - 2024-04-18, 11:00, RA 4231
+DA  - 2024-04-18, 11:00, Ravelijn 4231
 AU  - [Group 23] Manya Narkar et al.
 ED  - Marieke Huisman
 C1  - Marieke's Design Project Group
@@ -342,7 +342,7 @@ ER  -
 
 TY  - ADVS
 T1  - ParityGames.io: GUI for Parity Game Research and Teaching
-DA  - 2024-04-18, 11:00, RA 4231
+DA  - 2024-04-18, 11:00, Ravelijn 4231
 AU  - Mikulas Vanousek, Niels van Duijl, et al.
 ED  - Marieke Huisman
 C1  - Tom's Design Project Group
@@ -351,7 +351,7 @@ ER  -
 
 TY  - ADVS
 T1  - Improving the VSCode VerCors extension
-DA  - 2024-04-18, 11:00, RA 4231
+DA  - 2024-04-18, 11:00, Ravelijn 4231
 AU  - Denis Asenov et al.
 ED  - Marieke Huisman
 C1  - Pieter's Design Project Group
@@ -360,7 +360,7 @@ ER  -
 
 TY  - ADVS
 T1  - FMT: Teacher Assistant Database
-DA  - 2024-04-18, 11:00, RA 4231
+DA  - 2024-04-18, 11:00, Ravelijn 4231
 AU  - Mark Troicins et al.
 ED  - Marieke Huisman
 C1  - David's Design Project Group
@@ -369,7 +369,7 @@ ER  -
 
 TY  - ADVS
 T1  - Are model checkers wrong?
-DA  - 2024-04-18, 16:00, RA 2501
+DA  - 2024-04-18, 16:00, Ravelijn 2501
 AU  - Yanni Dong
 ED  - Nhat Bui
 C1  - FMT member
@@ -378,7 +378,7 @@ ER  -
 
 TY  - ADVS
 T1  - Rooted Divergence-Preserving Branching Bisimilarity is a Congruence for Guarded CCS
-DA  - 2024-04-25, 16:00, RA 3334
+DA  - 2024-04-25, 16:00, Ravelijn 3334
 AU  - David Jansen
 ED  - Nhat Bui
 C1  - Intro. by Bram, from ISCAS (Beijing)
@@ -387,7 +387,7 @@ ER  -
 
 TY  - ADVS
 T1  - Putting together a Mission Operations Center: software development in the space industry
-DA  - 2024-05-02, 16:00, RA 2503
+DA  - 2024-05-02, 16:00, Ravelijn 2503
 AU  - Maria Belen Rodriguez
 ED  - Nhat Bui
 C1  - Intro. by Marcus, from MISSION RISE project
@@ -396,7 +396,7 @@ ER  -
 
 TY  - ADVS
 T1  - Energy and Performance: A (sometimes) synergistic relationship
-DA  - 2024-05-16, 16:00, RA 2503
+DA  - 2024-05-16, 16:00, Ravelijn 2503
 AU  - Fernando Castor de Lima Filho
 ED  - Nhat Bui
 C1  - FMT member
@@ -405,7 +405,7 @@ ER  -
 
 TY  - ADVS
 T1  - Where Model-Based Testing Meets Software Engineering
-DA  - 2024-05-30, 16:00, RA 2503
+DA  - 2024-05-30, 16:00, Ravelijn 2503
 AU  - Petra van den Bos
 ED  - Nhat Bui
 C1  - FMT member
@@ -414,7 +414,7 @@ ER  -
 
 TY  - ADVS
 T1  - Fast verified SCCs and MECs for probabilistic model checking
-DA  - 2024-06-06, 16:00, RA 2503
+DA  - 2024-06-06, 16:00, Ravelijn 2503
 AU  - Bram Kohlen
 ED  - Nhat Bui
 C1  - FMT member
@@ -423,7 +423,7 @@ ER  -
 
 TY  - ADVS
 T1  - Extensibility Of Domain-Specific Languages: A Case Study of an Industrial DSL
-DA  - 2024-06-13, 16:00, RA 2503
+DA  - 2024-06-13, 16:00, Ravelijn 2503
 AU  - Naum Tomov
 ED  - Nhat Bui
 C1  - (Vadim + Nhat)'s Master's student
@@ -432,7 +432,7 @@ ER  -
 
 TY  - ADVS
 T1  - Fast and Verified UNSAT Certificate Checking
-DA  - 2024-06-20, 16:00, RA 2503
+DA  - 2024-06-20, 16:00, Ravelijn 2503
 AU  - Peter Lammich
 ED  - Nhat Bui
 C1  - FMT member, practice for IJCAR 2024
@@ -441,7 +441,7 @@ ER  -
 
 TY  - ADVS
 T1  - Reduction of Discrete Dynamical Systems over Monoids
-DA  - 2024-06-27, 16:00, RA 2503
+DA  - 2024-06-27, 16:00, Ravelijn 2503
 AU  - Georgios Argyris
 ED  - Nhat Bui
 C1  - From UT-TNW, done PhD in Formal Methods
@@ -450,7 +450,7 @@ ER  -
 
 TY  - ADVS
 T1  - Fuzzy fault trees and attack trees formalized
-DA  - 2024-07-04, 16:00, RA 2503
+DA  - 2024-07-04, 16:00, Ravelijn 2503
 AU  - Nhung Dang
 ED  - Nhat Bui
 C1  - FMT member, practice for workshop
@@ -459,7 +459,7 @@ ER  -
 
 TY  - ADVS
 T1  - Safety-security analysis via Attack-Fault-Defense Trees: semantics and cut set metrics
-DA  - 2024-09-05, 14:00, ZI 4070
+DA  - 2024-09-05, 14:00, Zilverling 4070
 AU  - Reza Soltani
 ED  - @Yanni Dong
 C1  - FMT member, if paper got accepted
@@ -468,7 +468,7 @@ ER  -
 
 TY  - ADVS
 T1  - Detecting Semantic Conflicts using Static Analysis
-DA  - 2024-09-10, 11:00, RA 3334
+DA  - 2024-09-10, 11:00, Ravelijn 3334
 AU  - Paulo Borba
 ED  - Nhat Bui
 C1  - Intro by Fernando (former sup.), from Brazil
@@ -477,7 +477,7 @@ ER  -
 
 TY  - ADVS
 T1  - Synthesis-Based Engineering of Supervisory Controllers
-DA  - 2024-09-12, 14:00, DR 102A
+DA  - 2024-09-12, 14:00, Drienerburght 102A
 AU  - Wytse Oortwijn
 ED  - Nhat Bui
 C1  - Intro. by Tom, from TNO-ESI
@@ -486,7 +486,7 @@ ER  -
 
 TY  - ADVS
 T1  - Quantum Circuit Optimization using SAT solving and a bit of Algebra
-DA  - 2024-09-19, 14:00, RA 2503
+DA  - 2024-09-19, 14:00, Ravelijn 2503
 AU  - Jaco van de Pol
 ED  - Nhat Bui
 C1  - Intro. by Marieke, former head of FMT
@@ -495,7 +495,7 @@ ER  -
 
 TY  - ADVS
 T1  - VeyMont: Choreography-Based Generation of Correct Concurrent Programs with Shared Memory
-DA  - 2024-10-03, 14:00, OH 116
+DA  - 2024-10-03, 14:00, Oost Horst 116
 AU  - Bob Rubbens
 ED  - Nhat Bui
 C1  - Practice for a conference
@@ -504,7 +504,7 @@ ER  -
 
 TY  - ADVS
 T1  - Languages & Machines Examination System
-DA  - 2024-10-10, 14:00, RA 2503
+DA  - 2024-10-10, 14:00, Ravelijn 2503
 AU  - Moritz Hahn
 ED  - @Yanni Dong
 C1  - Present new exam system
@@ -513,7 +513,7 @@ ER  -
 
 TY  - ADVS
 T1  - JavaScript - Past, Present, and Future
-DA  - 2024-10-17, 14:00, RA 2501
+DA  - 2024-10-17, 14:00, Ravelijn 2501
 AU  - Faisal Nizamudeen (MSc CS Capita Selecta)
 A2  - Vadim
 ED  - Nhat Bui
@@ -522,7 +522,7 @@ ER  -
 
 TY  - ADVS
 T1  - Automated Invariant Generation for Embedded Systems
-DA  - 2024-10-24, 14:00, RA 4231
+DA  - 2024-10-24, 14:00, Ravelijn 4231
 AU  - Philip Tasche
 ED  - Nhat Bui
 C1  - Practice for SEFM
@@ -531,7 +531,7 @@ ER  -
 
 TY  - ADVS
 T1  - Deductive verification of SYCL in VerCors
-DA  - 2024-10-31, 14:00, RA 2503
+DA  - 2024-10-31, 14:00, Ravelijn 2503
 AU  - Ellen Wittingen
 ED  - Nhat Bui
 C1  - Intro. by Ömer Şakar, practice for SEFM
@@ -540,7 +540,7 @@ ER  -
 
 TY  - ADVS
 T1  - FietsWay, the bicycle-routing APP
-DA  - 2024-11-05, 16:00, RA 2502
+DA  - 2024-11-05, 16:00, Ravelijn 2502
 AU  - [M11-G15]
 ED  - Arend Rensink
 C1  - Arend's M11 Design Project Group 15
@@ -549,7 +549,7 @@ ER  -
 
 TY  - ADVS
 T1  - An overview of Graph Isomorphism in quasi-polynomial time
-DA  - 2024-11-15, 14:00, RA 2231
+DA  - 2024-11-15, 14:00, Ravelijn 2231
 AU  - Joep Vorage (MSc CS Capita Selecta)
 A2  - Tom
 ED  - Nhat Bui
@@ -558,7 +558,7 @@ ER  -
 
 TY  - ADVS
 T1  - Applying Behaviour-Driven Development for Game Creation
-DA  - 2024-11-21, 14:00, RA 2231
+DA  - 2024-11-21, 14:00, Ravelijn 2231
 AU  - Petra van den Bos
 ED  - Nhat Bui
 C1  - Practice for TestDag 2024
@@ -567,7 +567,7 @@ ER  -
 
 TY  - ADVS
 T1  - Notions of Uncertainty
-DA  - 2024-11-28, 14:00, RA 4231
+DA  - 2024-11-28, 14:00, Ravelijn 4231
 AU  - Benedikt Peterseim
 ED  - Nhat Bui
 C1  - New FMT Ph.D. student
@@ -576,7 +576,7 @@ ER  -
 
 TY  - ADVS
 T1  - Optimizing the Value Iteration Algorithm Using SIMD Instructions
-DA  - 2024-11-29, 13:45, RA 2237
+DA  - 2024-11-29, 13:45, Ravelijn 2237
 AU  - Aleksandar Petrov (MSc CS Capita Selecta)
 A2  - Arnd
 ED  - Nhat Bui
@@ -585,7 +585,7 @@ ER  -
 
 TY  - ADVS
 T1  - Towards Quantitative Analysis of Simulink Models using Stochastic Hybrid Automata
-DA  - 2024-12-05, 14:00, RA 4334
+DA  - 2024-12-05, 14:00, Ravelijn 4334
 AU  - Pauline Blohm
 ED  - Nhat Bui
 C1  - Intro. by Marieke, from Münster
@@ -594,7 +594,7 @@ ER  -
 
 TY  - ADVS
 T1  - Nested Conditions
-DA  - 2024-12-12, 14:00, RA 2503
+DA  - 2024-12-12, 14:00, Ravelijn 2503
 AU  - Arend Rensink
 ED  - Nhat Bui
 C1  - FMT member
@@ -603,7 +603,7 @@ ER  -
 
 TY  - ADVS
 T1  - Efficient Deductive Synthesis of Programs with Pointers
-DA  - 2025-01-09, 14:00, RA 4231
+DA  - 2025-01-09, 14:00, Ravelijn 4231
 AU  - Serge Johanns
 ED  - Ömer Sayilir
 C1  - (Tom + Marieke)'s Master's student
@@ -612,7 +612,7 @@ ER  -
 
 TY  - ADVS
 T1  - From attack-fault trees to Markov decision processes
-DA  - 2025-01-16, 14:00, RA 4231
+DA  - 2025-01-16, 14:00, Ravelijn 4231
 AU  - Milan Lopuhaä-Zwakenberg
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -621,7 +621,7 @@ ER  -
 
 TY  - ADVS
 T1  - An Abstract Contract Theory for Programs with Procedures
-DA  - 2025-01-23, 14:00, RA 3231
+DA  - 2025-01-23, 14:00, Ravelijn 3231
 AU  - Dilian Gurov
 ED  - Ömer Sayilir
 C1  - Intro. by Marieke
@@ -630,7 +630,7 @@ ER  -
 
 TY  - ADVS
 T1  - Leveraging AI for automating security operations
-DA  - 2025-01-30, 14:00, RA 2231
+DA  - 2025-01-30, 14:00, Ravelijn 2231
 AU  - Thijs van Ede
 ED  - Nhat Bui
 C1  - Intro. by Marieke, from UT-SCS
@@ -639,7 +639,7 @@ ER  -
 
 TY  - ADVS
 T1  - Fundamentals and Advancements in Relaxed Memory Concurrency
-DA  - 2025-02-06, 14:00, RA 4334
+DA  - 2025-02-06, 14:00, Ravelijn 4334
 AU  - Soham Chakraborty
 ED  - Nhat Bui
 C1  - Intro. by Marieke, from TUDelft
@@ -648,7 +648,7 @@ ER  -
 
 TY  - ADVS
 T1  - Different Benchmarks for Online Metric Algorithms with Predictions
-DA  - 2025-02-13, 14:00, CI T100
+DA  - 2025-02-13, 14:00, Citadel T100
 AU  - Antonios Antoniadis
 ED  - Nhat Bui
 C1  - Intro. by Marieke
@@ -657,7 +657,7 @@ ER  -
 
 TY  - ADVS
 T1  - Sound Statistical Model Checking for Probabilities and Expected Rewards
-DA  - 2025-02-20, 14:00, RA 4334
+DA  - 2025-02-20, 14:00, Ravelijn 4334
 AU  - Arnd Hartmanns
 ED  - Nhat Bui
 C1  - FMT member
@@ -666,7 +666,7 @@ ER  -
 
 TY  - ADVS
 T1  - AI-Powered, But Power-Hungry? Energy efficiency of LLM generated code
-DA  - 2025-02-27, 14:00, RA 4334
+DA  - 2025-02-27, 14:00, Ravelijn 4334
 AU  - Lola Solovyeva
 ED  - Nhat Bui
 C1  - FMT member
@@ -675,7 +675,7 @@ ER  -
 
 TY  - ADVS
 T1  - Improving robustness of a verification toolset using fuzz testing
-DA  - 2025-03-06, 14:00, CI T100
+DA  - 2025-03-06, 14:00, Citadel T100
 AU  - Wander Nauta
 ED  - Nhat Bui
 C1  - Marieke's Master's student
@@ -711,7 +711,7 @@ ER  -
 
 TY  - ADVS
 T1  - Analysis Of Avalanche Magnitudes In Neural Networks
-DA  - 2025-04-04, 14:00, RA 2237
+DA  - 2025-04-04, 14:00, Ravelijn 2237
 AU  - Tayfun Akın (MSc CS Capita Selecta)
 A2  - Moritz
 ED  - Nhat Bui
@@ -720,7 +720,7 @@ ER  -
 
 TY  - ADVS
 T1  - Language Models in Software Development Tasks: An Experimental Analysis of Energy and Accuracy
-DA  - 2025-04-10, 14:00, RA 4334
+DA  - 2025-04-10, 14:00, Ravelijn 4334
 AU  - Fernando Castor de Lima Filho
 ED  - Nhat Bui
 C1  - FMT member
@@ -747,7 +747,7 @@ ER  -
 
 TY  - ADVS
 T1  - A round table on student engagement
-DA  - 2025-05-21, 15:00, LA 2405
+DA  - 2025-05-21, 15:00, Langezijds 2405
 AU  - FMT members
 ED  - Nhat Bui
 C1  - Based on a lunch talk by Arend, Moritz, and Stefano
@@ -792,7 +792,7 @@ ER  -
 
 TY  - ADVS
 T1  - Analyzing JWT Vulnerabilities Using CodeQL: Focus on Asymmetric Implementations and JWK/JKU Parameters
-DA  - 2025-06-20, 14:00, RA 4231
+DA  - 2025-06-20, 14:00, Ravelijn 4231
 AU  - Lancelot Vanrullen
 ED  - @Lola
 C1  - Marieke's student
@@ -801,7 +801,7 @@ ER  -
 
 TY  - ADVS
 T1  - Incorporating Right-of-Way Constraints into Signal Temporal Logic-Based Trajectory Planning
-DA  - 2025-06-25, 15:00, RA 2501
+DA  - 2025-06-25, 15:00, Ravelijn 2501
 AU  - Michael Janssen (MSc CS Capita Selecta)
 A2  - Moritz
 ED  - Nhat Bui
@@ -828,7 +828,7 @@ ER  -
 
 TY  - ADVS
 T1  - Alpinist: an Annotation-Aware GPU Program Optimizer
-DA  - 2025-09-04, 14:00, RA 2503
+DA  - 2025-09-04, 14:00, Ravelijn 2503
 AU  - Ömer Şakar
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -837,7 +837,7 @@ ER  -
 
 TY  - ADVS
 T1  - Reaction Systems analysis with BioReSolve
-DA  - 2025-09-10, 14:00, RA 3231
+DA  - 2025-09-10, 14:00, Ravelijn 3231
 AU  - Roberto Bruni 
 ED  - Ömer Sayilir
 C1  - Guest Arend
@@ -846,7 +846,7 @@ ER  -
 
 TY  - ADVS
 T1  - Deductive Verification of Cooperative RTOS Applications
-DA  - 2025-09-11, 14:00, RA 4237
+DA  - 2025-09-11, 14:00, Ravelijn 4237
 AU  - Philip Tasche
 ED  - Ömer Sayilir
 C1  - FMT member, OWL needed
@@ -855,7 +855,7 @@ ER  -
 
 TY  - ADVS
 T1  - A Lightweight Approach to Multi-Tier JIT Compiler VM in a Meta-Tracing Compiler Framework
-DA  - 2025-09-18, 14:00, RA 2503
+DA  - 2025-09-18, 14:00, Ravelijn 2503
 AU  - Yusuke Izawa
 ED  - Ömer Sayilir
 C1  - Guest Fernando
@@ -864,7 +864,7 @@ ER  -
 
 TY  - ADVS
 T1  - DTMC Model Checking by Path Abstraction Revisited
-DA  - 2025-09-25, 14:00, RA 2501
+DA  - 2025-09-25, 14:00, Ravelijn 2501
 AU  - Robert Modderman
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -873,7 +873,7 @@ ER  -
 
 TY  - ADVS
 T1  - On some problems by Erdős
-DA  - 2025-10-02, 14:00, LA 2101
+DA  - 2025-10-02, 14:00, Langezijds 2101
 AU  - Stijn Cambie
 ED  - Ömer Sayilir
 C1  - Guest
@@ -882,7 +882,7 @@ ER  -
 
 TY  - ADVS
 T1  - Sequential-and semantics for attack trees
-DA  - 2025-10-09, 14:00, RA 3334
+DA  - 2025-10-09, 14:00, Ravelijn 3334
 AU  - Edoardo Putti
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -891,7 +891,7 @@ ER  -
 
 TY  - ADVS
 T1  - Bridging CPU and GPU in Rust
-DA  - 2025-10-16, 14:00, RA 2501
+DA  - 2025-10-16, 14:00, Ravelijn 2501
 AU  - Niek Aukes + Andrei Begu
 ED  - Aimé Ntagengerwa
 C1  - Students Georgiana
@@ -900,7 +900,7 @@ ER  -
 
 TY  - ADVS
 T1  - CPSLint: A Domain-Specific Language Providing Data Validation and Sanitisation for Industrial Cyber-Physical Systems
-DA  - 2025-10-23, 14:00, RA 2503
+DA  - 2025-10-23, 14:00, Ravelijn 2503
 AU  - Ömer Sayilir
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -910,7 +910,7 @@ ER  -
 TY  - ADVS
 T1  - Grounding Attack Trees in the Common
 Ontology of Value and Risk
-DA  - 2025-10-30, 14:00, RA 2501
+DA  - 2025-10-30, 14:00, Ravelijn 2501
 AU  - Pelle Steverink
 ED  - Ömer Sayilir
 C1  - Student Milan and Stefano
@@ -919,7 +919,7 @@ ER  -
 
 TY  - ADVS
 T1  - Dilemma Game
-DA  - 2025-11-13, 14:00, RA 4334
+DA  - 2025-11-13, 14:00, Ravelijn 4334
 AU  - Marcus Gerhold
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -928,7 +928,7 @@ ER  -
 
 TY  - ADVS
 T1  - Visualising CTL witnesses and counterexamples.
-DA  - 2025-12-11, 14:00, RA 2503
+DA  - 2025-12-11, 14:00, Ravelijn 2503
 AU  - Arend Rensink
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -937,7 +937,7 @@ ER  -
 
 TY  - ADVS
 T1  - Multi-Objective Statistical Model Checking using Lightweight Strategy Sampling
-DA  - 2026-01-15, 14:00, RA 2501
+DA  - 2026-01-15, 14:00, Ravelijn 2501
 AU  - Mark van Wijk
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -946,7 +946,7 @@ ER  -
 
 TY  - ADVS
 T1  - Predictive Maintenance through the lens of complexity science & statistical model checking, Are fault trees (and other formal models) essentially agent-based models?
-DA  - 2026-01-22, 14:00, RA 2501
+DA  - 2026-01-22, 14:00, Ravelijn 2501
 AU  - Mariëlle Stoelinga
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -955,7 +955,7 @@ ER  -
 
 TY  - ADVS
 T1  - Causal interventions in Fault Tree Analysis
-DA  - 2026-01-29, 14:00, RA 2334
+DA  - 2026-01-29, 14:00, Ravelijn 2334
 AU  - Niek Aukes
 ED  - Georgiana Caltais
 C1  - Student
@@ -964,7 +964,7 @@ ER  -
 
 TY  - ADVS
 T1  - Efficient Model Checking of Stochastic Automata
-DA  - 2026-02-26, 14:00, RA 2503
+DA  - 2026-02-26, 14:00, Ravelijn 2503
 AU  - Annabell Petri
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -973,7 +973,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2026-03-05, 14:00, LA 2312
+DA  - 2026-03-05, 14:00, Langezijds 2312
 AU  - [reserved for IWD event]
 ED  - 
 AB  - 
@@ -981,7 +981,7 @@ ER  -
 
 TY  - ADVS
 T1  - Cellular Automata, Formal Languages and Model Checking
-DA  - 2026-03-12, 14:00, RA 1501
+DA  - 2026-03-12, 14:00, Ravelijn 1501
 AU  - Luca Mariot
 ED  - Ömer Sayilir
 C1  - SCS member
@@ -990,7 +990,7 @@ ER  -
 
 TY  - ADVS
 T1  - Model-guided Testing of Distributed Systems
-DA  - 2026-03-26, 14:00, RA 2503
+DA  - 2026-03-26, 14:00, Ravelijn 2503
 AU  - Burcu Kulahcioglu Ozkan
 ED  - Ömer Sayilir
 C1  - Guest TU Delft
@@ -999,7 +999,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2026-04-01, , 
+DA  - 2026-04-01
 AU  - 
 ED  - Nhat Bui
 C1  - Mission project guest
@@ -1008,7 +1008,7 @@ ER  -
 
 TY  - ADVS
 T1  - PICKLES: a Natural Language Framework for Requirement Specification and Model-Based Testing
-DA  - 2026-04-02, 14:00, RA 2502
+DA  - 2026-04-02, 14:00, Ravelijn 2502
 AU  - Maria Belen Rodriguez
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1017,7 +1017,7 @@ ER  -
 
 TY  - ADVS
 T1  - Deductive Verification of Weak Memory Programs with View-based Protocols
-DA  - 2026-04-09, 14:00, RA 2503
+DA  - 2026-04-09, 14:00, Ravelijn 2503
 AU  - Ömer Şakar
 ED  - Nhat Bui
 C1  - FMT member
@@ -1026,7 +1026,7 @@ ER  -
 
 TY  - ADVS
 T1  - Spectral - Translating Specifications for Deductive Verification into LLVM-IR
-DA  - 2026-04-23, 14:00, RA 3237
+DA  - 2026-04-23, 14:00, Ravelijn 3237
 AU  - Robert Mensing
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1035,7 +1035,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2026-04-30, 14:00, RA 3237
+DA  - 2026-04-30, 14:00, Ravelijn 3237
 AU  - 
 ED  - Ömer Sayilir
 AB  - 
@@ -1043,7 +1043,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2026-05-07, 14:00, RA 3231
+DA  - 2026-05-07, 14:00, Ravelijn 3231
 AU  - 
 ED  - Ömer Sayilir
 AB  - 
@@ -1051,7 +1051,7 @@ ER  -
 
 TY  - ADVS
 T1  - On-demand presentation about grant writing
-DA  - 2026-06-04, 14:00, RA 3237
+DA  - 2026-06-04, 14:00, Ravelijn 3237
 AU  - Mariëlle Stoelinga
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1060,7 +1060,7 @@ ER  -
 
 TY  - ADVS
 T1  - Deductive Verification of LLVM-IR (but actually C)
-DA  - 2026-06-11, 14:00, RA 3237
+DA  - 2026-06-11, 14:00, Ravelijn 3237
 AU  - Alexander Stekelenburg
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1069,7 +1069,7 @@ ER  -
 
 TY  - ADVS
 T1  - Automated Reasoning for Formal Verification and Logic Synthesis
-DA  - 2026-06-18, 14:00, RA 4237
+DA  - 2026-06-18, 14:00, Ravelijn 4237
 AU  - Rodrigo Otoni
 ED  - Ömer Sayilir
 C1  - Guest Marieke & Georgiana
@@ -1078,7 +1078,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2026-06-25, 14:00, RA 4237
+DA  - 2026-06-25, 14:00, Ravelijn 4237
 AU  - Nadine Muller
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1087,7 +1087,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2026-07-02, 14:00, RA 4237
+DA  - 2026-07-02, 14:00, Ravelijn 4237
 AU  - Carlos Pulido Hernández
 ED  - Ömer Sayilir
 C1  - Guest Fernando
@@ -1096,7 +1096,7 @@ ER  -
 
 TY  - ADVS
 T1  - SLE as an Evolving Body of Knowledge: A 19-Year Comparative Analysis of Calls and Proceedings
-DA  - 2026-07-09, 14:00, RA 4237
+DA  - 2026-07-09, 14:00, Ravelijn 4237
 AU  - Vadim Zaytsev
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1105,7 +1105,7 @@ ER  -
 
 TY  - ADVS
 T1  - Consistency proofs for axiomatic extensions: translating VerCors’ Axiomatic Data Types into Isabelle
-DA  - 2026-07-16, 14:00, RA 4237
+DA  - 2026-07-16, 14:00, Ravelijn 4237
 AU  - Edoardo Putti
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1114,7 +1114,7 @@ ER  -
 
 TY  - ADVS
 T1  - Colored RBDs: Solving the Composition Problem
-DA  - 2026-07-30, 14:00, RA 4237
+DA  - 2026-07-30, 14:00, Ravelijn 4237
 AU  - Andrés Ferrero
 ED  - Aimé Ntagengerwa
 C1  - FMT guest
@@ -1123,7 +1123,7 @@ ER  -
 
 TY  - ADVS
 T1  - Mobile Optimization on Security through Algorithmic Improvement
-DA  - 2026-09-03, 14:00, SP 7 
+DA  - 2026-09-03, 14:00, Spiegel 7 
 AU  - Wellington Oliveira
 ED  - Ömer Sayilir
 C1  - Guest Fernando
@@ -1132,7 +1132,7 @@ ER  -
 
 TY  - ADVS
 T1  - ClimbGen: Affordance-Based Personalized Training Board Problem Generator
-DA  - 2026-09-16, 14:00, ZI 4070
+DA  - 2026-09-16, 14:00, Zilverling 4070
 AU  - Dominik Myśliwiec (MSc CS Capita Selecta)
 A2  - Dees
 ED  - Ömer Sayilir
@@ -1141,7 +1141,7 @@ ER  -
 
 TY  - ADVS
 T1  - If You Build It, Will They Come? Lessons from 20 Years of Industrial Use of a Code Transformation DSL
-DA  - 2026-09-24, 14:00, HT 700B
+DA  - 2026-09-24, 14:00, Horst Toren 700B
 AU  - Vadim Zaytsev
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1150,7 +1150,7 @@ ER  -
 
 TY  - ADVS
 T1  - Quiescence in Concert: Composing Multi-Channel Time-Outs for IOCO
-DA  - 2026-10-01, 14:00, SP 7
+DA  - 2026-10-01, 14:00, Spiegel 7
 AU  - Petra van den Bos
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1159,7 +1159,7 @@ ER  -
 
 TY  - ADVS
 T1  - Towards realistic random models of large Kripke structures
-DA  - 2026-10-15, 14:00, RA 2237
+DA  - 2026-10-15, 14:00, Ravelijn 2237
 AU  - Milan Lopuhaä-Zwakenberg
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1168,7 +1168,7 @@ ER  -
 
 TY  - ADVS
 T1  - How Computer Science Teachers Assess Open-ended Programming Assignments
-DA  - 2026-10-22, 14:00, RA 2231
+DA  - 2026-10-22, 14:00, Ravelijn 2231
 AU  - Arthur Rump
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1177,7 +1177,7 @@ ER  -
 
 TY  - ADVS
 T1  - The “Foundations of Software Languages” (FSL) ontology 
-DA  - 2026-10-29, 14:00, RA 2504
+DA  - 2026-10-29, 14:00, Ravelijn 2504
 AU  - Ralf Lämmel
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1186,7 +1186,7 @@ ER  -
 
 TY  - ADVS
 T1  - Path Abstraction for Markov Reward Models: An Isabelle/HOL Formalisation in a Free Monoid View
-DA  - 2026-11-05, 14:00, RA 2501
+DA  - 2026-11-05, 14:00, Ravelijn 2501
 AU  - Robert Modderman
 ED  - Nhat Bui
 C1  - FMT member
@@ -1195,7 +1195,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2026-11-12, 14:00, CR 3H
+DA  - 2026-11-12, 14:00, Carré 3H
 AU  - Niek Damink
 ED  - Ömer Sayilir
 C1  - CapSel student Tom
@@ -1204,7 +1204,7 @@ ER  -
 
 TY  - ADVS
 T1  - E-values: a new language for statistical evidence
-DA  - 2026-11-23, 13:00, ZI 4070
+DA  - 2026-11-23, 13:00, Zilverling 4070
 AU  - Rianne de Heide
 ED  - Ömer Sayilir
 C1  - Guest Mariëlle, extra
@@ -1213,7 +1213,7 @@ ER  -
 
 TY  - ADVS
 T1  - Mixed-Language PLC Analysis for SysML Model Enrichment
-DA  - 2026-12-01, 14:00, ZI 4070
+DA  - 2026-12-01, 14:00, Zilverling 4070
 AU  - Andrei Begu
 ED  - Ömer Sayilir
 C1  - CapSel Vadim
@@ -1222,7 +1222,7 @@ ER  -
 
 TY  - ADVS
 T1  - Risk-Based Software Testing in Safety-Critical Software: A Systematic Literature Review
-DA  - 2026-12-02, 14:15, ZI 4070
+DA  - 2026-12-02, 14:15, Zilverling 4070
 AU  - Alexia Balotescu
 ED  - Ömer Sayilir
 C1  - Capsel Moritz
@@ -1231,7 +1231,7 @@ ER  -
 
 TY  - ADVS
 T1  - FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026
-DA  - 2026-12-03, 14:00, CR 3C
+DA  - 2026-12-03, 14:00, Carré 3C
 AU  - Lola Solovyeva, Ömer Sayilir, and Carlos Pulido Hernández
 ED  - Ömer Sayilir
 C1  - FMT Member
@@ -1240,7 +1240,7 @@ ER  -
 
 TY  - ADVS
 T1  - Actual Causality in fault trees with limited intervenability.
-DA  - 2026-12-10, 14:00, CR 3H
+DA  - 2026-12-10, 14:00, Carré 3H
 AU  - Merijn Posthuma
 ED  - Ömer Sayilir
 C1  - MSc Milan
@@ -1249,7 +1249,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2026-12-17, 14:00, CR 3C
+DA  - 2026-12-17, 14:00, Carré 3C
 AU  - Wytse Oortwijn
 ED  - Ömer Sayilir
 C1  - FMT member
@@ -1258,7 +1258,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2027-01-07, 14:00, CR 3C
+DA  - 2027-01-07, 14:00, Carré 3C
 AU  - [Guest marieke]
 ED  - Ömer Sayilir
 AB  - 
@@ -1266,7 +1266,7 @@ ER  -
 
 TY  - ADVS
 T1  - Fault Tree Generation for Cyber-physical systems: Automated Knowledge Graph Transformation Applied to Training Factory
-DA  - 2027-01-14, 14:00, RA 4336
+DA  - 2027-01-14, 14:00, Ravelijn 4336
 AU  - Erfan Nateghi
 ED  - Ömer Sayilir
 AB  - Fault trees are a standard way to analyze how small failures could lead to a full system failure, but building such fault trees by hand for modern cyber-physical systems can be very slow and error prone. The KG2FT pipeline creates these fault trees from a knowledge graph, containing the structure and the functionalities of a system. This knowledge graph is extracted from MBSE models. This pipeline had only been tested on small examples. In this thesis, we applied the KG2FT pipeline to a Fischertechnik Training Factory, which is a modular factory with five stations controlled by one PLC. Then we improved the pipeline according to the limitations that were found.\n\n  The first step was to compare the modeling approaches (Arcadia, SysMLv2, SysMLv1, and AADL) using eight criteria derived from the literature and needs of the pipeline. Then we modeled the factory using the two highest-scoring ones, Arcadia (Capella as its tool) and SysMLv2. After modeling, Capella was selected as the primary framework. Three problems arose while validating the generated fault trees. The first was that producers of the same resource type were treated as redundant even when the consumer needed all of them. The second was that dependencies that do not transfer a resource could not be expressed. The third is that the capabilities of different operating modes appeared as redundancies. We addressed these with ontology extensions, together with a SysML v2 adapter, channel failures as basic events, and a BDD-based minimal cut set computation. \n\n  Each result was validated with an indirect procedure, which consists of minimal cut set check, a model coverage check, completeness check and, for uncertain cases, tests on the physical factory. Adding Ports to the ontology to find the real redundancies removed most of the false redundancies. The new Enable relations added the missing capabilities to the main fault tree. The operating modes fixed the remaining false redundancies by separating each operating mode into a fault tree specifically for a configuration of modes. Additionally, in real-world systems, the models might be from separate sources. To support this, we added a feature to merge these models into the same knowledge graph. The results show that KG2FT can be applied to a real industrial demonstrator, now that the modeling vocabulary is rich enough to express the redundancies and dependencies of a system.\n
@@ -1274,7 +1274,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2027-01-21, , CR 3H
+DA  - 2027-01-21, Carré 3H
 AU  - 
 ED  - 
 AB  - 
@@ -1282,7 +1282,7 @@ ER  -
 
 TY  - ADVS
 T1  - 
-DA  - 2027-01-28, , CR 3C
+DA  - 2027-01-28, Carré 3C
 AU  - 
 ED  - 
 AB  - 
