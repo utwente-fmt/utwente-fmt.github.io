@@ -422,3 +422,155 @@ AB  - Assigning probabilities to production rules of context-free grammars has p
 LK  - https://circus.github.io/wag/
 ER  - 
 
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-03-17, 15:45, Zilverling 4070
+AU  - Ömer Şakar (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Alpinist: an Annotation-Aware GPU Program Optimizer
+AB  - GPU programs are widely used in industry. To obtain the best performance, a typical development process involves the manual or semi-automatic application of optimizations prior to compiling the code. To avoid the introduction of errors, we can augment GPU programs with (pre- and postcondition-style) annotations to capture functional properties. However, keeping these annotations correct when optimizing GPU programs is labor-intensive and error-prone.\nIn this colloquium, I present Alpinist, an annotation-aware GPU program optimizer. It applies frequently-used GPU optimizations, but besides transforming code, it also transforms the annotations. We evaluate Alpinist, in combination with the VerCors program verifier, to automatically optimize a collection of verified programs and reverify them.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-03-24, 15:45, Zilverling 4070
+AU  - Tannaz Zameni (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - From BDD Scenarios to Test cases
+AB  - In this presentation, I will talk about our proposed approach to the automatic generation of test cases based on Behavior Driven Development scenarios. In the past months, we spent time identifying the testing challenges of our industrial partner, Canon Production Printing, in the TiCToC project. I will talk about the ongoing research on these challenges and the way formal BDD scenario composition helps in addressing the challenges.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-03-31, 15:45, Zilverling 4070
+AU  - Bram Kohlen (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Backwards Reachability for Probabilistic Timed Automata: A Replication Report
+AB  - Lots of systems nowadays must deal with randomness. For example, a communication protocol has to be implemented in a way which considers that messages are lost at random. Additionally, hard deadlines play a role in many communication protocols. For example, the time after which a message is resent if the sender does not receive an acknowledgement. Probabilistic Timed Automata (PTA) are a way to formalize these kinds of systems which exhibit both random and temporal behavior. These PTAs are analyzed using the "Backwards Reachability" algorithm, which can analyze any PTCTL property (without rewards) on any PTA in theory. However, no full implementation has been released thus far. We have now implemented the full algorithm into the Modest Toolset and compared the results to the experimental implementation of the original paper.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-04-14, 10:10, Zilverling 4070
+AU  - Naum Tomov (BSc TCS Design Project)
+ED  - Stefano Nicoletti (FMT)
+TI  - Auto-grading programming assignment and plagiarism checker
+AB  - Due to the increasing number of students in the program TCS, teachers need a tool to help automate the process of grading assignments. This suggests the need for our system - "Ammit". Our project aims to deliver a global and scalable design for such a tool that would both test correctness of students' code and check all submissions for plagiarism.  The tool will also equalize the hardware students' code is ran on, allowing code efficiency to be evaluated, along with correctness.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-04-14, 10:30, Zilverling 4070
+AU  - Andrei Gorgan (BSc TCS Design Project)
+ED  - Stefano Nicoletti (FMT)
+TI  - Serapis – A TA Database
+AB  - Nowadays, the Technical Computer Science study of the UT is growing a larger and larger need for teaching assistants but the process of hiring new students as teaching assistants is cumbersome. There are forms that need to be created, filled out multiple times by students and manually filtered by UT staff. We, the Serapis team, produced a system that aims to solve those issues by safely storing required data, providing ample scalability and freedom of choice. It is a system built up from the ground up to fill in all the needs of module-support and coordinators and aid them in choosing the right students as teaching assistants.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-04-14, 10:50, Zilverling 4070
+AU  - Arda Koc (BSc TCS Design Project) + Maarten Meijer (BSc TCS Design Project)
+ED  - Stefano Nicoletti (FMT)
+TI  - Leren Zichtbaar Maken
+AB  - For the Design Project module at the University of Twente, we have developed a system for the project ``Leren Zichtbaar Maken'' for Lyceum De Grundel in Hengelo. The system aims to create an atmosphere for students and teachers to visualize the learning process. Students can scale themselves on various topics and view the progress made. In this report, we describe the design process of our product. It describes various phases of the project including the specification of requirements, the design choices, and the testing of our design. The Lyceum de Grundel intends for the project to be the pilot phase of an actual product that the school will use.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-04-14, 15:45, Zilverling 4070
+AU  - Le Tran Anh Duc + Huynh Quang Long + Zihao Xu + Zhongyu Shi + Zhiyong Zhu (BSc TCS Design Project)
+ED  - Stefano Nicoletti (FMT)
+TI  - HomeMade App - a mobile application for home-cook chefs
+AB  - HomeMade is a platform built for connecting home cook chefs with people in their neighborhoods. The system is motivated by bringing people closer with their joy of food and friendship. The main objective of our project is to create a simple mobile application that can help users to order food from their local chefs. At the end of 2022, the system will be piloted to the users in Enschede, Netherlands. This presentation will discuss our project’s result, including our considerations for the technical decisions, our organization as a group and the demo of our application.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-04-14, 16:05, Zilverling 4070
+AU  - Irvine Verio (BSc TCS Design Project)
+ED  - Stefano Nicoletti (FMT)
+TI  - Esport Team Twente Lounge Reservation System
+AB  - This presentation explains the design and development process behind “Esport Team Twente Lounge” which is an online reservation system that has been developed for the Esports Lounge Twente (EL) is a collaborative effort between Esports Team Twente (University student-team), Blueshell (University of Twente Esports organization) and the Student Union. The main goal of this project is to enable students to use the newly built lounge services. This system is essential since the lounge has just been finished and does not have any means for the students to be able to use the lounge services. In order to realize this, a web application system has been made such that students could use the lounge services by reserving the facilities and/or devices in the lounge. Besides, the administrators are also able to manage the students’ reservations in the system.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-04-21, 15:45, Zilverling 4070
+AU  - Djurre van der Wal (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - The FormaSig Tool Chain
+AB  - The FormaSig project aims to apply formal methods EULYNX, a vendor standard for signals, points, crossings, and other railway signaling systems. More specifically, we are interested in the verification of requirements and in automatically generating tests.\nAt this colloquium, I will take you through the tool chain that we are constructing towards this end. The tool chain converts a set of SysML diagrams into a formal model of the powerful academic toolset mCRL2. Concepts and techniques that are involved include embedded DSLs, mu calculus, deep composition, partial order-reduction, list decision diagrams, and model-based testing based on input-output conformance (ioco).
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-04-28, 15:45, Zilverling 4070
+AU  - Carlos Budde (FMT)
+ED  - Milan Lopuhaä-Zwakenberg (FMT)
+TI  - A formal methodist in the land of cybersecurity (or tales south of the Alps)
+AB  - Formal methods, as many an academic field, often suffers from the curse of reversed progress causality, i.e. "I have a solution: who has a problem that fits?". Safety and security have been—and continue to be—fertile oases for the FM nomads, with cybersecurity being a relatively recent addition to the pick-your-problem stand. In this talk I will discuss an ongoing modelling approach to the estimation of risk, in software projects, derived from security vulnerabilities in third-party libraries. I will not present just the model, but also the process that led to it, to entice discussion on our "I have a hammer" approach.
+ER  - 
+
+TY  - ADVS
+DS  - Stefano’s archive spreadsheet + Vadim’s email archive
+DA  - 2022-05-19, 16:45, Zilverling 4070
+AU  - Mohammad Mousavi (King’s College London)
+ED  - Djurre van der Wal (FMT)
+TI  - Catch Me If You Can: Doping Detection in Autonomous Systems
+AB  - The talk will start with a broad overview of our research philosophy on trust in autonomous systems. We will review some of the ongoing projects at our group in this context. Subsequently, we present a novel notion of doping cleanness for cyber-physical systems. This notion allows for perturbing the inputs and observing the perturbed outputs both in the time- and value-domains. We instantiate our definition using existing techniques for conformance testing and runtime monitoring for cyber-physical systems. We show that our generalised definitions are essential in a data-driven method for doping detection and apply our definitions to a case study concerning diesel emission tests. We report on the doping detection results on the NOx emission of a particular diesel vehicle. The talk is based on joint work with the following people:  Sebastian Biewer (Saarland University), Rayna Dimitrova (CISPA Saarbrücken), Michael Fris (Automotive Powertrain HTW Saar), Maciej Gazda (University of Sheffield), Thomas Heinze (Automotive Powertrain HTW Saar), and Holger Hermanns (Saarland University).
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-06-14, 15:45, Zilverling 4070
+AU  - Akshay Dhonthi
+ED  - Ernst Moritz Hahn (FMT)
+TI  - Safety Assurance of Human-centric AI functions for Autonomous Driving
+AB  - Artificial Deep Neural Networks (DNNs) are widely used nowadays in autonomous driving (AD) but they raise serious safety concerns in the presence of adversarial attacks. Therefore, verification and testing of DNNs is crucial. However, due to the DNNs black-box nature, it is not straight forward. Moreover, the networks have large number of parameters and the verification is not scalable. Therefore the goal is to develop techniques that can verify and/or test production level human-centric AI functions. In this talk, I will start with detailed motivation of the topic and then a brief overview of current literature in verification and testing of DNNs. I show the gaps between current literature and state-of-the-art and reasons behind them.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-06-23, 15:45, Zilverling 4070
+AU  - Tim Kemp
+ED  - Stefano Nicoletti (FMT)
+TI  - Farewell Colloquium
+AB  - In this colloquium I will discuss some of the projects I have worked on at the UT and my experiences in general. Even though I was accommodated within FMT, these projects were not directly related to FMT topics but vary from software development, to digitalising mathematics exams, and automated assessment. It will also be my last day at the UT.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-06-30, 15:45, Zilverling 4070
+AU  - Luciano Putruele
+ED  - Bram Kohlen (FMT)
+TI  - Measuring Masking Fault-Tolerance in Stochastic Systems
+AB  - We introduce a formal notion of masking fault-tolerance between probabilistic transition systems based on a variant of probabilistic bisimulation. We also provide the corresponding probabilistic game characterization. Even though these games could be infinite, we propose a symbolic way of representing them, such that it can be decided in polynomial time if there is a masking simulation between two probabilistic transition systems. We use this notion of masking to quantify the level of masking fault-tolerance exhibited by almost-sure failing systems, i.e. those systems that eventually fail with probability 1. The level of masking fault-tolerance of almost-sure failing systems can be calculated by solving a collection of functional equations. We produce this metric in a setting in which the minimizing player behaves in a strong fair way (mimicking the idea of fair environments), and limit our study to memoryless strategies due to the infinite nature of the game. We implemented these ideas in a prototype tool, and performed an experimental evaluation.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-07-01, 10:00, Zilverling 2126
+AU  - Bram Dekker
+ED  - Bram Kohlen (FMT)
+TI  - Software Metrics for Haskell
+AB  - Software metrics can give information about certain characteristics of a software product. Unfortunately a lot of intersting attributes are not directly measurable from the product itself. To still be able to say something meaningful about them, we could predict them with the help of attributes that are directly measurable. A combination of different metrics can be used to predict attributes like maintainability or reliability. There are no uniform prediction models yet though. The exact factors and metrics differ per organization, programming language etc. To aid developers and managers in measuring their software, I developed on open-source tool that calculates a variety of metrics on Haskell programs. This will make assessing the quality of Haskell programs easier and faster.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-09-29, 15:45, Zilverling 4070
+AU  - Vadim Zaytsev (FMT)
+ED  - Djurre van der Wal (FMT)
+TI  - Time Management: Summarising 3 Days into 30 Minutes
+AB  - Having recently followed a time management training offered by the UT, in this colloquium presentation I will share my experiences both in time management in general, and of this training in particular. There will be concrete examples of useful elements of the training, less useful elements, and useful techniques that could have been a part of the training to make it perfect.
+ER  -
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-10-06, 15:45, Zilverling 4070
+AU  - Reinier Stribos (MSc)
+ED  - Stefano Nicoletti (FMT)
+TI  - Image Based Anomaly Detection with applications on Re-Coater Streaking in a Laser Powder Bed Fusion Additive Manufacturing Process
+AB  - Additive manufacturing, the process of producing parts from 3D models, has seen an enormous growth in recent years. However, consistently producing high quality part remains challenging. One possible anomaly affecting the output quality during the printing process is re-coater streaking. Different detection models have been proposed in literature with varying levels of proficiency. However, a thorough comparison of these models is lacking. Moreover, every model is only tested and tailored to their own specific data sets. In this research, these different detection models will be implemented and compared against each other to get a better overview of the advantages and disadvantages of each model.
+ER  - 

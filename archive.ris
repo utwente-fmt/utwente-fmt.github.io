@@ -1566,72 +1566,8 @@ ER  -
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
-DA  - 2022-03-17
-AU  - Ömer Şakar (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-03-24
-AU  - Tannaz Zameni (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-03-31
-AU  - Bram Kohlen (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-04-07
-AU  - ETAPS
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-04-14, Extra session from 9:50 to 11:30 (4 groups)
-AU  - Design Project Session (Naum Tomov)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-04-14, Design Projects (3 groups)
-AU  - Design Project Session (Irvin Verio, Duc Le)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-04-21
-AU  - Djurre van der Wal (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-04-28
-AU  - Carlos Esteban Budde
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
 DA  - 2022-05-12
 AU  - Milan Lopuhaä-Zwakenberg (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-05-19
-AU  - Mohammad Mousavi
-AB  - The talk will start with a broad overview of our research philosophy on trust in autonomous systems. We will review some of the ongoing projects at our group in this context. Subsequently, we present a novel notion of doping cleanness for cyber-physical systems. This notion allows for perturbing the inputs and observing the perturbed outputs both in the time- and value-domains. We instantiate our definition using existing techniques for conformance testing and runtime monitoring for cyber-physical systems. We show that our generalised definitions are essential in a data-driven method for doping detection and apply our definitions to a case study concerning diesel emission tests. We report on the doping detection results on the NOx emission of a particular diesel vehicle. The talk is based on joint work with the following people:  Sebastian Biewer (Saarland University), Rayna Dimitrova (CISPA Saarbrücken), Michael Fris (Automotive Powertrain HTW Saar), Maciej Gazda (University of Sheffield), Thomas Heinze (Automotive Powertrain HTW Saar), and Holger Hermanns (Saarland University).
 ED  - Stefano Nicoletti (FMT)
 ER  - 
 
@@ -1641,56 +1577,6 @@ DA  - 2022-06-02
 TI  - Formal Specifications Investigated: A Classification and Analysis of Annotations for Deductive Verifiers
 AU  - Sophie Lathouwers (FMT)
 AB  - Deductive verification can be used to ensure properties about all possible behaviours of a program, even when the program is parameterised and has an unbounded state space. But to achieve this, the user needs to specify what the desired properties are, and often needs to guide the prover with auxiliary annotations. This specification bottleneck makes the process difficult and time-consuming for the user. Researchers therefore often suggest to automatically generate specifications. However, tools that generate specifications are often only evaluated on a limited data set which makes it difficult to understand their impact on the overall verification process. In this talk I will present a taxonomy that provides an overview of the different types of specifications that are needed for deductive verification. We have used this taxonomy to analyse a data set of verified Java programs which shows us how often these different types of specifications are used. Moreover, I show how our results can be used to evaluate the impact of specification generators.
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-06-09
-AU  - Month of Education - Closing Conference
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-06-14
-AU  - Akshay Dhonthi
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-06-16
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-06-23
-AU  - Tim Kemp
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-06-30
-AU  - Luciano Putruele
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-07-01
-AU  - Bram Dekker
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-07-07, Zilverling 4070
-TI  - Static verification of Ford-Fulkerson Algorithm for maximum flow
-AU  - Andrej Pistek
-AB  - The Ford-Fulkerson algorithm is a greedy algorithm that computes maximum flow in a flow network. The maximum flow problem involves finding a flow through a flow network that obtains the maximum flow rate. Among others, the applications of maxflow are in bipartite matching, network reliability, image segmentation or network connectivity. Static software verification is a verification performed without executing any program with respect to a given formal specification. In this talk, I will present how the static verification tool VerCors can be used to formally verify the Ford-Fulkerson algorithm.
 ED  - Stefano Nicoletti (FMT)
 ER  - 
 
@@ -1741,35 +1627,7 @@ ER  -
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
-DA  - 2022-09-22
-AU  - FMT Group Outing
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-09-29
-AU  - Vadim Zaytsev/Capita Selecta Student
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-10-06, Zilverling 4070
-AU  - Reinier Stribos
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-10-13
-AU  - CS Event
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-10-18, https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZGY4NGU5OTYtMmVjNS00MzI3LTlhNWUtNDdkMzVmNTE2YzY3%40thread.v2/0?context=%7b%22Tid%22%3a%22723246a1-c3f5-43c5-acdc-43adb404ac4d%22%2c%22Oid%22%3a%22c3331f15-8009-4938-ad29-c99bbdf8508c%22%7d
+DA  - 2022-10-18, Online
 TI  - Inferring assertion-based program specification
 AU  - Nazareno Aguirre
 AB  - Analyzing software reliability requires a specification of the intended behavior of the software under analysis, and at the source code level, such specifications typically take the form of assertions. Unfortunately, software many times lacks such specifications, and thus inferring them from existing software elements such as source code, code comments, or program executions, is important as it can facilitate more effective software analysis. In this talk I will describe our current attempts to tackle specification inference, via techniques that produce program specifications by executing the program’s source code. These techniques: (i) exploit program executions to obtain samples of the current program behavior, (ii) use program/state mutation to get samples that deviate from the program behavior, and (iii) use some generation mechanism to produce assertions capturing the “valid” program executions, while rejecting the “deviating” ones. The techniques differ on how these three components are realized and composed, and in particular, in the approach used for assertion generation; evolutionary search and fuzzing are two specific mechanisms we have recently explored for this latter task.
@@ -1928,7 +1786,7 @@ TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2023-03-02
 TI  - Backdoor Mitigation in Deep Neural Networks via Strategic Retraining
-AU  - Akshay Dhonthi
+AU  - Akshay Dhonthi (FMT + Audi AG)
 AB  - Deep Neural Networks (DNN) are becoming increasingly more important in assisted and automated driving. Using such entities which are obtained using machine learning is inevitable: tasks such as recognizing traffic signs cannot be developed reasonably using traditional software development methods. DNN however do have the problem that they are mostly black boxes and therefore hard to understand and debug. One particular problem is that they are prone to hidden backdoors. This means that the DNN misclassifies its input, because it considers properties that should not be decisive for the output. Backdoors may either be introduced by malicious attackers or by inappropriate training. In any case, detecting and removing them is important in the automotive area, as they might lead to safety violations with potentially severe consequences. In this paper, we introduce a novel method to remove backdoors. Our method works for both intentional as well as unintentional backdoors. We also do not require prior knowledge about the shape or distribution of backdoors. Experimental evidence shows that our method performs well on several medium-sized examples.
 ER  - 
 

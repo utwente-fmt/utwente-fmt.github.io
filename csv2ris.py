@@ -31,6 +31,8 @@ def normalise_location(x):
 		x = x.replace('Hybrid','').replace('(','').replace(')','').strip()
 	if x.startswith('in '):
 		x = x[3:]
+	if x.startswith('https://teams'):
+		return 'Online'
 	if x.startswith('CI '):
 		return 'Citadel ' + x[3:]
 	if x.startswith('CR '):
@@ -204,7 +206,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			joint = ''
 			note = row[4]
 
-			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10'):
+			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10', '2022-03-17', '2022-03-24', '2022-03-31', '2022-04-07', '2022-04-14', '2022-04-21', '2022-04-28', '2022-05-19', '2022-06-09', '2022-06-14', '2022-06-16', '2022-06-23', '2022-06-30', '2022-07-01', '2022-07-07', '2022-09-22', '2022-09-29', '2022-10-06', '2022-10-13'):
 				# cancelled or handled manually
 				continue
 			if not title and timestamp in ('2021-11-10',):
