@@ -3,8 +3,39 @@
 import csv
 from datetime import datetime
 
+people_links = {#
+	'Arend Rensink': 'https://people.utwente.nl/arend.rensink',
+	'Arnd Hartmanns': 'https://arnd.hartmanns.name/',
+	'Bram Kohlen': 'https://scholar.google.com/citations?user=zqryHvEAAAAJ',
+	'Edoardo Putti': 'https://personen.utwente.nl/e.putti',
+	'Iman Hemati Moghadam': 'https://scholar.google.com/citations?user=-WaQ1YwAAAAJ',
+	'Jaco van de Pol': 'https://www.cs.au.dk/~jaco/',
+	'Lola Solovyeva': 'https://people.utwente.nl/o.solovyeva',
+	'Lukas Armborst': 'https://www.linkedin.com/in/lukas-armborst/',
+	'Marcus Gerhold': 'https://mgerhold.personalweb.utwente.nl/',
+	'Marieke Huisman': 'https://mariekehuisman.personalweb.utwente.nl/',
+	'Milan Lopuhaä-Zwakenberg': 'https://milanlopuhaazwakenberg.personalweb.utwente.nl/',
+	'Nhat Bui': 'https://people.utwente.nl/n.bui',
+	'Reza Soltani': 'https://people.utwente.nl/r.soltani',
+	'Stefano Nicoletti': 'https://stefanonicoletti.com/',
+	'Vadim Zaytsev': 'https://grammarware.net/',
+	'Yanni Dong': 'https://www.universiteitleiden.nl/en/staffmembers/yanni-dong',
+}
+
 def item(k, v):
 	return f'<li><span class="title">{k}</span>: {v}</li>'
+
+def linkify(x):
+	if x.find(' + ') > -1:
+		return ' + '.join([linkify(z) for z in x.split(' + ')])
+	if x.find(' (') > -1:
+		name, aff = x.split(' (')
+		if name in people_links:
+			name = f'<a href="{people_links[name]}">{name}</a>'
+		return f'{name} ({aff}'
+	if x in people_links:
+		return f'<a href="{people_links[x]}">{x}</a>'
+	return x
 
 template = '''<!DOCTYPE html>
 <html>
@@ -88,19 +119,26 @@ for key in data:
 		if 'DA' in entry:
 			text.append(item('Time and place', entry['DA']))
 		if 'AU' in entry:
-			text.append(item('Speaker', entry['AU']))
+			text.append(item('Speaker', linkify(entry['AU'])))
 		if 'A2' in entry:
-			text.append(item('Supervisor', entry['A2']))
+			text.append(item('Supervisor', linkify(entry['A2'])))
 		if 'ED' in entry:
-			text.append(item('Chair', entry['ED']))
+			text.append(item('Chair', linkify(entry['ED'])))
 		materials = []
 		if 'AB' in entry:
 			materials.append('<details>')
 			materials.append('<summary>Abstract</summary>')
-			materials.append(entry['AB'].replace('\n', '<br><br>'))
+			materials.append(entry['AB'].replace('\\n', '<br><br>'))
+			materials.append('</details>')
+		if 'C2' in entry:
+			materials.append('<details>')
+			materials.append('<summary>Bio</summary>')
+			materials.append(entry['C2'].replace('\\n', '<br><br>'))
 			materials.append('</details>')
 		if materials:
 			text.append(item('Materials', '\n'.join(materials)))
+		if 'C1' in entry:
+			text.append(item('Note', linkify(entry['C1'])))
 		text.append('</ul>')
 
 	with open(f'{key}.html', 'w', encoding='utf-8') as html:

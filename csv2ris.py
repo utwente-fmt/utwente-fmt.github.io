@@ -2,6 +2,39 @@
 
 import csv
 
+fmt = {
+	'Bram Kohlen',
+	'Edoardo Putti',
+	'Lukas Armborst',
+	'Martijn Peppelman',
+	'Reza Soltani',
+	'Nhat Bui',
+	'Arend Rensink',
+	'Stefano Nicoletti',
+}
+
+def normalise_sup(x):
+	x = x.strip()
+	if x.startswith('(') and x.endswith(')'):
+		x = x[1:-1].strip()
+	if x.find(' + ') > 0:
+		return ' + '.join([normalise_sup(sup) for sup in x.split(' + ')])
+	match x:
+		case 'Arnd':
+			return 'Arnd Hartmanns (FMT)'
+		case 'Iman':
+			return 'Iman Hemati Moghadam (FMT)'
+		case 'Marieke':
+			return 'Marieke Huisman (FMT)'
+		case 'Marcus':
+			return 'Marcus Gerhold (FMT)'
+		case 'Milan':
+			return 'Milan Lopuhaä-Zwakenberg (FMT)'
+		case 'Vadim':
+			return 'Vadim Zaytsev (FMT)'
+		case _:
+			return f'{x} (FMT)' if x in fmt else x
+
 def normalise_abstract(x):
 	x = x.strip()
 	if x.count('\n') > 5:
@@ -55,13 +88,13 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			print(f'[SKIP] {row[0]} {row[1]} — skipped')
 			continue
 
-		author = row[1]
+		author = normalise_sup(row[1])
 		sup = ''
 		note = row[8]
 		# Milan's Capita Selecta student
 		if note.find('Capita Selecta student') > 0:
 			one, two = row[8].split("'")
-			sup = one # TODO: normalise
+			sup = normalise_sup(one)
 			author += ' (MSc CS Capita Selecta)'
 			note = ''
 
@@ -74,10 +107,12 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			ris.write(f'AU  - {author}\n')
 		if sup:
 			ris.write(f'A2  - {sup}\n')
-		ris.write(f'ED  - {row[7]}\n')
-		if note:
-			ris.write(f'C1  - {note}\n')
+		ris.write(f'ED  - {normalise_sup(row[7])}\n')
 		if row[10]:
 			ris.write(f'AB  - {normalise_abstract(row[10])}\n')
+		if note:
+			ris.write(f'C1  - {note}\n')
+		if row[11]:
+			ris.write(f'C2  - {normalise_abstract(row[11])}\n')
 		ris.write(f'ER  - \n')
 		ris.write('\n')
