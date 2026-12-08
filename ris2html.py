@@ -49,7 +49,7 @@ template = '''<!DOCTYPE html>
       </h2>
     </div>
     <h2>
-      List of presentations ({3}) in {0} (latest first)
+      List of presentations ({3}) in {0}
     </h2>
     <hr>
     {4}
@@ -113,7 +113,8 @@ for key in data:
 			pass
 		wd = ''.join(wd)
 		title = entry['TI'] if 'TI' in entry else 'Untitled'
-		text.append(f'<h3>{wd} <span class="title">{title}</span></h3>')
+		entry_id = entry['DA'].split(',')[0]+'-'+entry['AU'].split(' (')[0].split()[-1]
+		text.append(f'<h3 id="{entry_id}"><a href="#{entry_id}">⚓</a> {wd} <span class="title">{title}</span></h3>')
 		text.append('<ul>')
 		if 'DA' in entry:
 			text.append(item('Time and place', entry['DA']))
@@ -145,8 +146,8 @@ for key in data:
 		if materials:
 			text.append(item('Materials', '\n'.join(materials)))
 		# comment out the next two lines when deploying HTML
-		if 'C1' in entry:
-			text.append(item('Note', linkify(entry['C1'])))
+		# if 'C1' in entry:
+		# 	text.append(item('Note', linkify(entry['C1'])))
 		text.append('</ul>')
 
 	with open(f'{key}.html', 'w', encoding='utf-8') as html:
