@@ -2,23 +2,21 @@
 
 import csv
 
-fmt = {
-	'Bram Kohlen',
-	'Edoardo Putti',
-	'Lukas Armborst',
-	'Martijn Peppelman',
-	'Reza Soltani',
-	'Nhat Bui',
-	'Arend Rensink',
-	'Stefano Nicoletti',
-}
+where = dict()
+alias = dict()
 
 def normalise_sup(x):
+	global alias, where
 	x = x.strip()
 	if x.startswith('(') and x.endswith(')'):
 		x = x[1:-1].strip()
 	if x.find(' + ') > 0:
 		return ' + '.join([normalise_sup(sup) for sup in x.split(' + ')])
+	if x in alias:
+		x = alias[x]
+	if x in where:
+		return f'{x} ({where[x]})'
+	return x
 	match x:
 		case 'Arnd':
 			return 'Arnd Hartmanns (FMT)'
@@ -72,6 +70,16 @@ def normalise_time_place(d, t, l):
 		date += ', ' + normalise_location(l)
 	return date
 
+with open('people.csv', 'r', encoding='utf-8') as people:
+	for line in people:
+		if line.startswith(' ') or line.startswith('-'):
+			continue
+		values = line.strip().split(';')
+		if values[1]:
+			where[values[0]] = values[1]
+		for aka in values[3:]:
+			alias[aka] = values[0]
+
 with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='utf-8') as ris:
 	xlsreader = csv.reader(csvfile, delimiter=';')
 	header = True
@@ -88,7 +96,7 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			print(f'[SKIP] {row[0]} {row[1]} — skipped')
 			continue
 
-		author = normalise_sup(row[1])
+		author = row[1]
 		sup = ''
 		note = row[8]
 		# Milan's Capita Selecta student
@@ -97,6 +105,34 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			sup = normalise_sup(one)
 			author += ' (MSc CS Capita Selecta)'
 			note = ''
+		if note == 'CapSel student Tom':
+			author += ' (MSc CS Capita Selecta)'
+			note = ''
+			sup = normalise_sup('Tom van Dijk')
+		if note == 'CapSel Vadim':
+			author += ' (MSc CS Capita Selecta)'
+			note = ''
+			sup = normalise_sup('Vadim Zaytsev')
+		if note == "Tom's Master's student":
+			author += ' (MSc CS Final Project)'
+			note = ''
+			sup = normalise_sup('Tom van Dijk')
+		if note == "(Tom + Peter)'s Master's student":
+			author += ' (MSc CS Final Project)'
+			note = ''
+			sup = normalise_sup('Tom van Dijk + Peter Lammich')
+		if note == "Intro. by Lisandro, Master's student":
+			author += ' (MSc CS Final Project)'
+			note = ''
+			sup = normalise_sup('Lisandro')
+		author = normalise_sup(author)
+
+		editor = row[7]
+		# fixing a one-time bug
+		if editor == 'Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink':
+			editor = 'Arend Rensink'
+			note = ''
+		editor = normalise_sup(editor)
 
 		print(f'[PORT] {row[0]} {row[1]}')
 		ris.write(f'TY  - ADVS\n')
@@ -107,7 +143,8 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			ris.write(f'AU  - {author}\n')
 		if sup:
 			ris.write(f'A2  - {sup}\n')
-		ris.write(f'ED  - {normalise_sup(row[7])}\n')
+		if editor:
+			ris.write(f'ED  - {editor}\n')
 		if row[10]:
 			ris.write(f'AB  - {normalise_abstract(row[10])}\n')
 		if note:

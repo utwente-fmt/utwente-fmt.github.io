@@ -3,24 +3,7 @@
 import csv
 from datetime import datetime
 
-people_links = {#
-	'Arend Rensink': 'https://people.utwente.nl/arend.rensink',
-	'Arnd Hartmanns': 'https://arnd.hartmanns.name/',
-	'Bram Kohlen': 'https://scholar.google.com/citations?user=zqryHvEAAAAJ',
-	'Edoardo Putti': 'https://personen.utwente.nl/e.putti',
-	'Iman Hemati Moghadam': 'https://scholar.google.com/citations?user=-WaQ1YwAAAAJ',
-	'Jaco van de Pol': 'https://www.cs.au.dk/~jaco/',
-	'Lola Solovyeva': 'https://people.utwente.nl/o.solovyeva',
-	'Lukas Armborst': 'https://www.linkedin.com/in/lukas-armborst/',
-	'Marcus Gerhold': 'https://mgerhold.personalweb.utwente.nl/',
-	'Marieke Huisman': 'https://mariekehuisman.personalweb.utwente.nl/',
-	'Milan Lopuhaä-Zwakenberg': 'https://milanlopuhaazwakenberg.personalweb.utwente.nl/',
-	'Nhat Bui': 'https://people.utwente.nl/n.bui',
-	'Reza Soltani': 'https://people.utwente.nl/r.soltani',
-	'Stefano Nicoletti': 'https://stefanonicoletti.com/',
-	'Vadim Zaytsev': 'https://grammarware.net/',
-	'Yanni Dong': 'https://www.universiteitleiden.nl/en/staffmembers/yanni-dong',
-}
+people_links = dict()
 
 def item(k, v):
 	return f'<li><span class="title">{k}</span>: {v}</li>'
@@ -81,6 +64,13 @@ template = '''<!DOCTYPE html>
 '''
 
 data = dict()
+
+with open('people.csv', 'r', encoding='utf-8') as people:
+	for line in people:
+		if line.startswith(' ') or line.startswith('-'):
+			continue
+		values = line.strip().split(';')
+		people_links[values[0]] = values[2]
 
 with open('archive.ris', 'r', encoding='utf-8') as ris:
 	lines = [line.strip() for line in ris.readlines()]

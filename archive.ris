@@ -28,7 +28,7 @@ ER  -
 TY  - ADVS
 TI  - Classical Planning for Optimal Quantum Layout Synthesis
 DA  - 2023-09-14, 15:45, Ravelijn 2503
-AU  - Jaco van de Pol
+AU  - Jaco van de Pol (Aarhus University)
 ED  - Nhat Bui (FMT)
 AB  - Quantum Layout Synthesis is a step in the compilation of quantum circuits. Here a circuit design with “logical qubits” has to be mapped to the physical qubits of a particular quantum platform. An important restriction is that binary operations on gates can only be applied on physical qubits that are connected. This may require inserting swap-gates between connected qubits. The goal is to minimize the number of required swaps, while preserving the functionality. We formulate the problem as a classical planning problem, in order to use planner tools to find the optimal layout for small circuits. We will also demonstrate how a direct encoding in SAT based on parallel plans can solve larger problem instances.
 C1  - Former head of FMT
@@ -39,7 +39,7 @@ TI  - Deductive Synthesis of programs with pointers
 DA  - 2023-09-21, 15:45, Ravelijn 2503
 AU  - Serge Johanns (MSc CS Capita Selecta)
 A2  - Marieke Huisman (FMT)
-ED  - Martijn Peppelman (FMT)
+ED  - Marijn Peppelman (FMT)
 AB  - Deductive Verification allows programmers to prove the correctness of a computer program with respect to an implementation, guaranteeing correctness for all inputs. However, by combining the proof-driven approach from Deductive Verification with methods for Automated Theorem Proving we are able to generate entire programs implementing a specification. By only requiring the programmer to give the specification this approach, referred to as Deductive Synthesis, can significantly reduce development cost for certain verified programs. In this Capita Selecta we implement such a Deductive Synthesis method from the literature, one that is capable of synthesizing programs with pointers in shared memory and arbitrary pointer arithmetic.
 ER  - 
 
@@ -74,7 +74,7 @@ ER  -
 TY  - ADVS
 TI  - Sharp bounds for Laplacian energy of digraphs with a fixed dichromatic number
 DA  - 2023-10-26, 15:45, Ravelijn 2503
-AU  - Xiuwen Yang
+AU  - Xiuwen Yang (FMT)
 ED  - Nhat Bui (FMT)
 AB  - The Laplacian energy of a digraph $G$ is defined as $\sum_{i=1}^n \lambda_i^2$ by using the spectral moment, where $\lambda_i$ are the eigenvalues of the Laplacian matrix of $G$. We characterize the digraphs which attain the minimal and maximal Laplacian energy within classes of digraphs with a fixed dichromatic number.
 C1  - FMT Ph.D. Student
@@ -137,7 +137,7 @@ ER  -
 TY  - ADVS
 TI  - Counting and characterizing Hamilton cycles and paths of some graphs
 DA  - 2023-11-16, 15:45, Horst Toren 500A
-AU  - Yanni Dong
+AU  - Yanni Dong (FMT)
 ED  - Nhat Bui (FMT)
 AB  - The Hamilton problem is very important in the research field of graph theory.  There are few results concerning the precise value of the minimum or maximum number of Hamilton cycles of graphs in a special class with a prescribed order. We count the minimum number of Hamilton cycles and paths in some threshold and difference graphs, respectively.
 C1  - Former FMT Ph.D. Student / Newly joined Postdoc
@@ -146,8 +146,8 @@ ER  -
 TY  - ADVS
 TI  - Efficient and Verified Non-Terminating Programs with Isabelle-LLVM
 DA  - 2023-11-23, 15:45, Carré 2H
-AU  - Rafael Castro Goncalves Silva
-ED  - Martijn Peppelman (FMT)
+AU  - Rafael Castro Gonçalves Silva (University of Copehnagen)
+ED  - Marijn Peppelman (FMT)
 AB  - Non-termination is an essential behavior of many computer programs. For example, interactive software employs end-less loops to react to various user's inputs, and these loops only terminate when an exit command is received. In particular, stream processing systems are non-terminating programs widely used in the data-processing industry. Despite their popularity, stream processing systems are notorious for correctness issues, and the most common countermeasure in the stream processing community is testing. Formal verification is an approach that can do better than testing because it is about proving the absence of certain classes of bugs.\nMy PhD project aims for formal verification of stream processing. I have accomplished a basic model of verified stream processing using Isabelle/HOL, which I will outline in this talk. But this model is not efficient: it relies on immutable inefficient data structures, and the code generation to purely functional code. My next research step is to use the Isabelle-LLVM framework to generate efficient code from my formalization. But to do that, the Isabelle-LLVM framework must be extended to support reasoning about non-terminating programs, which is the focus of my research during my stay in the University of Twente. In this talk, I will explain Isabelle-LLVM and the challenges of this next step.
 C1  - Intro. by Peter Lammich, from Uni. of Copenhagen
 ER  - 
@@ -155,7 +155,7 @@ ER  -
 TY  - ADVS
 TI  - Infinitary cut-elimination via finite approximations
 DA  - 2023-12-01, 15:45, Ravelijn 2503
-AU  - Gianluca Curzi
+AU  - Gianluca Curzi (University of Gothenburg)
 ED  - Reza Soltani (FMT)
 AB  - We investigate non-wellfounded proof systems based on parsimonious logic, a weaker variant of linear logic where the exponential modality ! is interpreted as a constructor for streams over finite data. Logical consistency is maintained at a global level by adapting a standard progressing criterion. We present an infinitary version of cut-elimination based on finite approximations, and we prove that, in presence of the progressing criterion, it returns well-defined non-wellfounded proofs at its limit. Furthermore, we show that cut-elimination preserves the progressive criterion and various regularity conditions internalizing degrees of proof-theoretical uniformity. Finally, we provide a denotational semantics for our systems based on the relational model.
 C1  - Intro. by Stefano, from Uni. of Birmingham & Gothenburg
@@ -164,7 +164,7 @@ ER  -
 TY  - ADVS
 TI  - Graph Rewriting in Teaching, Software Engineering and Machine Learning
 DA  - 2023-12-05, 11:00, Ravelijn 3237
-AU  - Reiko Heckel
+AU  - Reiko Heckel (University of Leicester)
 ED  - Arend Rensink (FMT)
 AB  - Graphs are an essential data and conceptual model across computer science, and often we are interested in how they evolve or can be transformed. Graph rewriting, the rule-based transformation of graphs, provides a set of concepts and languages, theories and tools to support the transformation of graphs and the analysis of the resulting systems.\nThis talk aims to highlight applications of graph rewriting in three different areas:\n- Pointer structures: Teaching C pointer manipulation, by visualising the evolution of graphs representing pointer structures;\n- Software Verification: Developing role-based access control policies for smart contracts, by modelling policies as graph rewrite systems and model checking them;\n- Graph Neural Networks: Modelling incremental updates in heterogeneous GNNs, by representing them as typed attributed graph rewrite systems\nApart from discussing the applications at a general level we will illustrate them in the Groove, Twente’s very own graph rewriting tool.
 C1  - Intro. by Arend, from Uni. of Leicester
@@ -173,25 +173,25 @@ ER  -
 TY  - ADVS
 TI  - Combining Progress Measures and Tangle Learning
 DA  - 2023-12-07, 15:45, Carré 2H
-AU  - Alexander Stekelenburg
+AU  - Alexander Stekelenburg (MSc CS Final Project)
+A2  - Tom van Dijk (FMT)
 ED  - Stefano Nicoletti (FMT)
 AB  - Two families of parity game solving algorithms offer different advantages. Attractor-based algorithms are very fast in practice but take exponential time in the worst case, whereas the progress measure algorithms have tend to be slower but can be quasi-polynomial in the worst case. In this research we implement and investigate an algorithm which synthesises these two families. Progress measure algorithms work by making slowly increasing the measures in small steps along the edges of the graph. By using an attractor we can increase measures along paths instead of edges. We look at some variants of the algorithm, analyse their merits, and compare against other research which has bridged the gap between the two families.
-C1  - Tom's Master's student
 ER  - 
 
 TY  - ADVS
 TI  - A Formal Proof for the Correctness of Tangle Learning in Isabelle/HOL
 DA  - 2023-12-14, 14:45, Carré 2K
-AU  - Suzanne van der Veen
+AU  - Suzanne van der Veen (MSc CS Final Project)
+A2  - Tom van Dijk (FMT) + Peter Lammich (FMT)
 ED  - Bram Kohlen (FMT)
 AB  - Tangle Learning is an algorithm for solving parity games. These are two-player games played on a finite graph, where each player owns a set of nodes in the graph and gets to decide where to move from their nodes. Each node has a natural number assigned to it, its priority, and a game is won by the even player if the highest priority encountered infinitely often in a play is even, with odd winning otherwise. There exists a pen-and-paper proof for the correctness of this algorithm, but no formal computer-checked proof exists to date. In this presentation, we will discuss the progress in an attempted correctness proof for Tangle Learning using the interactive theorem prover Isabelle/HOL.
-C1  - (Tom + Peter)'s Master's student
 ER  - 
 
 TY  - ADVS
 TI  - Deductive Verification of Parameterized Embedded Systems modeled in SystemC
 DA  - 2024-01-10, 15:45, Ravelijn 4231
-AU  - Philip Tasche
+AU  - Philip Tasche (FMT)
 ED  - Bram Kohlen (FMT)
 AB  - Deductive verification has advantages over other verification techniques like model checking, especially when it comes to unbounded system parameters and data-dependent properties. In embedded systems, however, many interesting properties are global in nature and depend on process interactions, events and time, which poses a challenge for deductive verification. In this talk, I will present a technique to use deductive verification for embedded systems, including for the verification of (some) global properties.
 C1  - FMT Ph.D. Student, Moved from 2024-01-11 since Philip is not available on Thursday
@@ -200,16 +200,15 @@ ER  -
 TY  - ADVS
 TI  - Teaching CS in the Era of Generative AI
 DA  - 2024-01-11, 15:45, Waaier 3
-AU  - Hieke Keuning
-ED  - Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink
+AU  - Hieke Keuning (Utrecht University)
+ED  - Arend Rensink (FMT)
 AB  - The rise of generative AI and Large Language Model-based tools has a significant impact on both the field of computing, and computing education. Computer scientists, educators, and practitioners are having heated discussions about the changes in the nature of programming. A consequence might be that we need to teach programming at different levels of abstraction, with the need for different skills. At the same time, there is an opportunity to use LLMs to support students by generating formative feedback, explanations, and hints for programming tasks. However, LLM-based support can often not be used directly, and it depends very much on the learning goals and context if it is effective. In this talk, I will address how generative AI might change learning CS, based on studies that have been conducted so far. I will also discuss teacher and student perspectives on the topic, collected both at Utrecht University and internationally.
-C1  - Intro. by Arend, from Uni. of Utrecht
 ER  - 
 
 TY  - ADVS
 TI  - Statistical Model Checking with Rare Event Simulation
 DA  - 2024-01-18, 15:45, Ravelijn 2503
-AU  - Marijn Peppelman
+AU  - Marijn Peppelman (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Monte-Carlo simulation is an oft used method of statistical model checking. However, to calculate 1 in a million odds accurately, you would need a billion or more simulations. Rare event simulation is a technique to cut down on the number of simulations needed to accurately calculate the odds of very rare events occurring.
 C1  - Mariëlle's group
@@ -227,7 +226,7 @@ ER  -
 TY  - ADVS
 TI  - Falling from the clouds: sustainability in cloud-based software systems
 DA  - 2024-02-01, 15:45, Ravelijn 2503
-AU  - Vasilios Andrikopoulos
+AU  - Vasilios Andrikopoulos (Rijksuniversiteit Groningen)
 ED  - Nhat Bui (FMT)
 AB  - With cloud computing being the de facto model for delivering software to users, a number of concerns are naturally raised about the environmental impact of the data centers that it relies on. Part of these concerns can be framed under the larger issue of the footprint of ICT operations in general, and part of them to the scale of cloud data centers in particular. An especially intricate question in this discussion relates to the multitenancy of these data centers obfuscating the share of responsibility among their tenants. At the same time, this environmental dimension of sustainability is not the only one that should concern stakeholders of cloud-based software systems. The economic sustainability of these systems is also a pressing consideration, with the question of how to cost-efficiently host and run software in the cloud being an open issue for both practitioners and researchers. In this talk we present our recent work on helping industrial partners address these challenges, and discuss our vision for a sustainability-aware architecting framework that is currently implemented as an NWO-funded project.
 C1  - Intro. by Fernando, from Uni. of Groningen
@@ -247,7 +246,7 @@ TY  - ADVS
 TI  - Solving Markov Decision Processes using Deep Q-Learning
 DA  - 2024-02-13, 15:45, Carré 2L
 AU  - Andrey Antonowycz (MSc CS Capita Selecta)
-A2  - Arnd Hartmanns (FMT) + Moritz
+A2  - Arnd Hartmanns (FMT) + Ernst Moritz Hahn (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Q-learning is a model-free machine learning algorithm used to determine the optimal action for a given input state. This is achieved by navigating through a model and recording rewards when crossing a transient between two states. The action taken, along with the state it was taken in is recorded and the reward along with possible rewards in the new post-transient state are recorded in an expanding table. Deep Q-learning is similar in its method of recording, but replaces the Q table by a neural network. The input layer is an encoding of the state (or observation) and the output layer is a collection of Q values. The method of optimizing using Q-learning for a given property has proven useful in existing tools, however this raises the question of whether Deep Q-learning can be used to achieve similar results. In this paper we are interested in the applicability of using a Deep Q neural network to solve properties in a model. We will compare different approaches in encoding the action space, and evaluate the accuracy of the resulting model. Multiple methods of encoding the action space are evaluated, including a one-hot encoding and an ordinal encoding. The one-hot encoding is a binary encoding of the action space, where each action is represented by a single bit. The ordinal encoding represents all possible values for a value in the same neuron. Furthermore, when encoding the action space as either one-hot or ordinal, either a Q-table approach and an input layer approach is utilized. The Q-table approach uses a Q-table to store the Q-values, and the input layer approach encodes the action space as the input layer, with a single Q-value as the output layer. The effects of Double Q-learning as opposed to regular Q-learning are compared, where in Double Q-learning the target and policy network are separated. The target network is used to determine the optimal action, and the policy network is used to determine the Q-value of the optimal action. The weights of the target network are gradually transferred to the policy network using a constant τ . For some models this approach is preferred in order to dampen the effects of overshooting.
 ER  - 
@@ -255,10 +254,10 @@ ER  -
 TY  - ADVS
 TI  - Optimal Inspection Policies for Sewer Networks Under Resource Constraints Using Partially Observable Markov Decision Processes
 DA  - 2024-02-15, 15:45, Ravelijn 3334
-AU  - Abel Keijzer
+AU  - Abel Keijzer (MSc CS Final Project)
+A2  - Lisandro Jimenez-Roa (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Failures in sewer pipelines can remain hidden without intervention through maintenance. The network is located underground, and leaking wastewater can settle in the groundwater without issues for some time. Furthermore, due to the quantity of pipes, maintenance must be selective in assigning available resources. This study models a maintenance schedule of a sewer network as a constrained partially observable Markov decision process. The interventions of inspecting and rehabilitating pipes are considered across a finite planning horizon. The maintenance schedules use the posterior state probabilities to determine the optimal intervention times of the pipes. The model is solved using mixed-integer linear programming. These schedules are compared to static scheduling methods to determine the expected level of performance.
-C1  - Intro. by Lisandro, Master's student
 ER  - 
 
 TY  - ADVS
@@ -282,7 +281,7 @@ ER  -
 TY  - ADVS
 TI  - An Intermediate Language to Integrate Behavior-Driven Development Scenarios and Model-Based Testing
 DA  - 2024-03-07, 15:45, Ravelijn 2501
-AU  - Tannaz Zameni
+AU  - Tannaz Zameni (FMT)
 ED  - Nhat Bui (FMT)
 AB  - We combine Behavior-Driven Development (BDD) and formal Model-Based Testing (MBT), to benefit from the smooth collaboration among stakeholders in BDD, and from automated testing with precise test cases in MBT. However, textual BDD scenarios written in natural language are not sufficient for formal MBT, as they might be ambiguous and lack the required information for testing. In this paper, we define a building block for the integration of BDD and MBT: an intermediate language, IBDD, to fill the gap between textual scenarios and formal models. Furthermore, we formally translate IBDD to BDD Transition Systems, which are formal models for BDD scenarios. Finally, we introduce three approaches for transforming BDDTS into Symbolic Transition Systems, for which state-of-the-art MBT test generation algorithms are available.
 C1  - FMT member
@@ -301,7 +300,7 @@ TY  - ADVS
 TI  - Constraint-Based Procedural Generation
 DA  - 2024-03-21, 15:45, Ravelijn 3334
 AU  - Bram Hagens (MSc CS Capita Selecta)
-A2  - Moritz
+A2  - Ernst Moritz Hahn (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Procedural content generation (PCG) plays a pivotal role in creating diverse content across various applications. Typical PCG algorithms are often tailored to generate content for one specific scenario. In this paper, we explore three algorithms - Model Synthesis, WaveFunctionCollapse, and MarkovJunior - utilizing constraint solving to create controllable general-purpose PCG algorithms that can be applied to a wide range of problems. The trade-offs associated with each algorithm, as well as their potential applications, are explored through practical application to generation problems. Model Synthesis and WaveFunctionCollapse are both easy to implement and use. While both algorithms are similar on a higher level, Model Synthesis does not allow for much control over the generation process other than providing constraints for adjacent tiles, making it less suitable in scenarios where complex generative features are desired. WaveFunctionCollapse allows for additional control through extra constraints and serves as a middle ground between Model Synthesis and MarkovJunior. MarkovJunior is a more complex algorithm where rules must be manually specified, allowing for fine-grained control over the generation process while sacrificing simplicity and usability.
 ER  - 
@@ -310,7 +309,7 @@ TY  - ADVS
 TI  - LLM-Driven linting: A preliminary evaluation of utilizing LLMs to automatically address linter errors
 DA  - 2024-03-28, 15:45, Ravelijn 3334
 AU  - Jelle Hulter (MSc CS Capita Selecta)
-A2  - Fernando
+A2  - Fernando Castor (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Linting tools are valuable for enhancing code quality and reducing maintenance costs. Developers tend to ignore these warnings. Automatically addressing these warnings would save time and improve program reliability. This study investigates the potential of Large Language Models (LLMs) to address linter errors in JavaScript code. We collected a dataset of 389 linter errors from 609 publicly available GitHub repositories and evaluated the effectiveness of LLMs in fixing these errors. By providing two context sizes to ChatGPT, we observed a slightly higher success rate when providing larger contexts. Suggestions for future research directions are also discussed.
 ER  - 
@@ -318,7 +317,7 @@ ER  -
 TY  - ADVS
 TI  - First Steps towards Deductive Verification of LLVM IR
 DA  - 2024-04-04, 16:00, Ravelijn 3334
-AU  - Marieke Huisman
+AU  - Marieke Huisman (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Over the last years, deductive program verifiers have substantially improved, and their applicability on non-trivial applications has been demonstrated. However, a major bottleneck is that for every new programming language, a new deductive verifier has to be built. This paper describes the first steps in a project that aims to address this problem, by language-agnostic support for deductive verification: Rather than building a deductive program verifier for every programming language, we develop deductive program verification technology for a widely-used intermediate representation language (LLVM IR), such that we eventually get verification support for any language that can be compiled into the LLVM IR format.\nConcretely, this paper describes the design of VCLLVM, a prototype tool that adds LLVM IR as a supported language to the VerCors verifier. We discuss the challenges that have to be addressed to develop verification support for such a low-level language. Moreover, we also sketch how we envisage to build verification support for any specified source program that can be compiled into LLVM IR on top of VCLLVM.
 C1  - 15-min prep for ETAPS
@@ -327,7 +326,7 @@ ER  -
 TY  - ADVS
 TI  - HaliVer: Deductive Verification and Scheduling Languages Join Forces
 DA  - 2024-04-04, 16:00, Ravelijn 3334
-AU  - Lars van den Haak
+AU  - Lars van den Haak (TU/e)
 ED  - Nhat Bui (FMT)
 AB  - The HaliVer tool integrates deductive verification into the popular scheduling language Halide, used for image processing pipelines and array computations. HaliVer uses Vercors, a separation logic-based verifier, to verify the correctness of (1) the Halide algorithms and (2) the optimised parallel code produced by \halide when an optimisation schedule is applied to the algorithm. This allows proving complex, optimised code correct while reducing the effort to provide the required verification annotations. For both approaches, the same specification is used.\nWe evaluated the tool on several optimised programs generated from characteristic Halide algorithms, using all but one of the essential scheduling directives available in Halide. Without annotation effort, Haliver proves memory safety in almost all programs. With annotations Haliver, additionally, proves functional correctness properties.\nWe show that the approach is viable and reduces the manual annotation effort by an order of magnitude.
 C1  - 30-min prep for ETAPS, Intro. by Marieke, from TU/e
@@ -337,7 +336,7 @@ TY  - ADVS
 TI  - ETAPS Conference Support System 1.1: Optimizing Stakeholder Experience
 DA  - 2024-04-18, 11:00, Ravelijn 4231
 AU  - [Group 23] Manya Narkar et al.
-ED  - Marieke Huisman
+ED  - Marieke Huisman (FMT)
 AB  - The European joint conferences on Theory And Practice of Software (ETAPS) is a non-profit association that addresses the dissemination of information relating to the field of Computer Science. It is a confederation of four main committees: ESOP, FASE, FoSSaCS and TACAS, which cover topics related to software systems, such as compiler advancements, formal approaches to software engineering and security, among others. ETAPS conducts a main conference program that takes place annually, during which researchers submit and present their research in various sessions, as well as get an opportunity to interact with other researchers. A crucial part of this conference program is the organization of it. It is important for the chairs of each committee to be able to schedule these sessions, and for the steering chair to oversee and finalize the same whilst ensuring there are no conflicts. To facilitate various management aspects of this conference program, a conference management system was developed. Our project builds upon an existing web application - originally developed by a previous group - to introduce significant enhancements and address critical areas of improvement. Key contributions include: improving the UI to archive years, adding features such as csv imports and exports for different pages, best paper selection, filtering, swapping schedules, improving the yaml export and duplicate detection, fixing bugs, and automating various processes that current stakeholders were required to conduct manually. These improvements allow for stakeholders to gain a smoother, more efficient, and productive experience, in conducting the facilitation of academic collaboration.
 C1  - Marieke's Design Project Group
 ER  - 
@@ -346,7 +345,7 @@ TY  - ADVS
 TI  - ParityGames.io: GUI for Parity Game Research and Teaching
 DA  - 2024-04-18, 11:00, Ravelijn 4231
 AU  - Mikulas Vanousek, Niels van Duijl, et al.
-ED  - Marieke Huisman
+ED  - Marieke Huisman (FMT)
 AB  - Do you ever draw a parity game example on a whiteboard?  You never have to do this again. ParityGames.io is a GUI that will meet your needs as a parity game researcher or educator. It allows you to import, create and modify parity game and their diagrams with ease. We provide quality-of-life features like undo & redo, automatic layout and locked vertex groups. For any parity game, with the press of a button, you can generate and see a trace of the steps a parity game solver took.
 C1  - Tom's Design Project Group
 ER  - 
@@ -355,7 +354,7 @@ TY  - ADVS
 TI  - Improving the VSCode VerCors extension
 DA  - 2024-04-18, 11:00, Ravelijn 4231
 AU  - Denis Asenov et al.
-ED  - Marieke Huisman
+ED  - Marieke Huisman (FMT)
 AB  - The plugin adds standard IDE features like syntax highlighting and autocomplete to VSCode when using VerCors to verify files. It also graphically displays VerCors' output. We will give a demonstration of the system, showing said features and after that, we will discuss some of the design choices we had to make.
 C1  - Pieter's Design Project Group
 ER  - 
@@ -364,7 +363,7 @@ TY  - ADVS
 TI  - FMT: Teacher Assistant Database
 DA  - 2024-04-18, 11:00, Ravelijn 4231
 AU  - Mark Troicins et al.
-ED  - Marieke Huisman
+ED  - Marieke Huisman (FMT)
 AB  - At the University of Twente, the Teaching Assistants (TAs) play a significant role in the educational modules to assist the students’ understanding of topics covered within a module to improve the quality of education. To allow the process of involving such TAs within the education modules, Module Support and Module Coordinator officers follow and perform certain tasks; mainly the current workflow of the Module Support officers mainly follows the checking procedures of which students have achieved certain academic requirements or whether they need a work permit to become a TA and arranging job contracts for the eligible applicants. However, at the moment, determining the eligibility of students poses some concerns regarding efficiency, resilience and security manners from the perspective of the officers due to the usage of various Excel sheets. Multiple file versions, manual checking in a not fitting interface and lack of structure to the data could lead to errors and negative effects on productivity of officers. To prevent the task of manually checking information, a web application has been designed to improve structure, working experience and the pace of communication that needs to be held between the officers to arrange both the formalities of arranging eligibility of TA applicants and their job contracts.
 C1  - David's Design Project Group
 ER  - 
@@ -372,7 +371,7 @@ ER  -
 TY  - ADVS
 TI  - Are model checkers wrong?
 DA  - 2024-04-18, 16:00, Ravelijn 2501
-AU  - Yanni Dong
+AU  - Yanni Dong (FMT)
 ED  - Nhat Bui (FMT)
 AB  - One way to test a newly developed model checker is to feed it some randomly generated Kripke structures. However, this is not very useful because it is easy to conclude with a high probability that the output is true (or false) without visiting all the states of the randomly generated Kripke structure. This means that, to the model checker, all randomly generated Kripke structures are the "same".
 C1  - FMT member
@@ -390,7 +389,7 @@ ER  -
 TY  - ADVS
 TI  - Putting together a Mission Operations Center: software development in the space industry
 DA  - 2024-05-02, 16:00, Ravelijn 2503
-AU  - Maria Belen Rodriguez
+AU  - Maria Belen Rodriguez (FMT)
 ED  - Nhat Bui (FMT)
 AB  - In this talk, we will present Ascentio Technologies, a company that became one of the main actors involved in the development of CONAE’s missions’ Ground Segment. We will present an overview of the Mission Operations Center we’re currently developing for the SABIAMar mission, a LEO satellite for earth observation. We will also discuss how we incorporate user feedback while ensuring compliance and system robustness through an agile cycle of continuous improvement. Finally, we will briefly discuss how Ascentio leveraged its experience in the development of critical high-availability systems into other industries, such as electricity providers.
 C1  - Intro. by Marcus, from MISSION RISE project
@@ -408,7 +407,7 @@ ER  -
 TY  - ADVS
 TI  - Where Model-Based Testing Meets Software Engineering
 DA  - 2024-05-30, 16:00, Ravelijn 2503
-AU  - Petra van den Bos
+AU  - Petra van den Bos (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Model-based testing has been the promising next step in test-automation for a while now; and while it has been picked up as a software engineering practice, it is not applied at a large scale. On the other hand, Behaviour-Driven Development has become popular recently in software development. As part of this approach, scenarios describing a behaviour of the system are written in a structured natural language format. In my talk, I will present an approach where we translate these scenarios into a formal model, such that the test-automation techniques of model-based testing can be exploited.
 C1  - FMT member
@@ -435,7 +434,7 @@ ER  -
 TY  - ADVS
 TI  - Fast and Verified UNSAT Certificate Checking
 DA  - 2024-06-20, 16:00, Ravelijn 2503
-AU  - Peter Lammich
+AU  - Peter Lammich (FMT)
 ED  - Nhat Bui (FMT)
 AB  - We describe a formally verified checker for unsatisfiability certificates in the LRAT format, which can be run in parallel with the SAT solver, processing the certificate while it is being produced. It is implemented time and memory efficiently, thus increasing the trust into the SAT solver at low additional cost. The verification is done wrt. a grammar of the DIMACS format and a semantics of CNF formulas, down to the LLVM code of the checker. In this paper, we report on the checker and its design process using the Isabelle-LLVM stepwise refinement approach.
 C1  - FMT member, practice for IJCAR 2024
@@ -489,7 +488,7 @@ ER  -
 TY  - ADVS
 TI  - Quantum Circuit Optimization using SAT solving and a bit of Algebra
 DA  - 2024-09-19, 14:00, Ravelijn 2503
-AU  - Jaco van de Pol
+AU  - Jaco van de Pol (Aarhus University)
 ED  - Nhat Bui (FMT)
 AB  - The “assembly language” of Quantum Computers is based on quantum circuits, consisting of gates that operate on qubits. An important step in compiling quantum software is to optimize these quantum circuits. We address two optimization questions: - optimal layout synthesis – insert the minimal number of SWAP gates required to run the circuit on a given quantum platform. - circuit minimization – compute the minimal quantum circuit equivalent to a given specification. We want to minimize the circuit size or depth, since this reduces the noise during execution on actual quantum computers. Both optimization problems can be reduced to Boolean Satisfiability, and can thus be solved by SAT solvers. We will discuss our recent progress in efficient encodings of Quantum Layout Synthesis in SAT, optimal for circuit size or depth. We will also discuss circuit resynthesis for circuits that only consist of CNOT gates (conditional not, similar to XOR). In the latter case, we consider a weaker equivalence on quantum circuits, that allows for more aggressive reductions. We demonstrate that “peep-hole” optimization, i.e. minimizing fragments of CNOT subcircuits in real circuits, provides practical reduction. Finally, we show an enumerative approach to count the number of different quantum circuits up to 7 qubits, and study a lower bound on quantum circuits from 21 qubits onwards. This is based on a study of symmetry groups.
 C1  - Intro. by Marieke, former head of FMT
@@ -525,7 +524,7 @@ ER  -
 TY  - ADVS
 TI  - Automated Invariant Generation for Embedded Systems
 DA  - 2024-10-24, 14:00, Ravelijn 4231
-AU  - Philip Tasche
+AU  - Philip Tasche (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Deductive verification is often more efficient than alternative techniques like model checking at reasoning about functional properties on large data ranges. However, modular deductive verifiers struggle with verifying global properties, which are often crucial in concurrent and reactive embedded systems. Embedded systems often require complex user-defined invariants to capture the global state for the verification of local annotations, demanding high effort and expertise from the user. In this paper, we propose a method to automatically generate compact invariants that are sufficiently strong to enable effective deductive verification of global properties in embedded systems.
 C1  - Practice for SEFM
@@ -561,7 +560,7 @@ ER  -
 TY  - ADVS
 TI  - Applying Behaviour-Driven Development for Game Creation
 DA  - 2024-11-21, 14:00, Ravelijn 2231
-AU  - Petra van den Bos
+AU  - Petra van den Bos (FMT)
 ED  - Nhat Bui (FMT)
 AB  - While computer games can be immensely complex, and bugs show up in well-known games, testing has not been picked up as much in the game software engineering community, as it has in traditional software engineering. In this talk I will show how Behavior-Driven Development, which is a popular technique for specification and testing in traditional software engineering, can be applied in game software engineering as well. Specifically, I will present the highlights of (i) a framework to help express game behaviors as BDD scenarios, (ii) a method to apply BDD in game development, and (iii) tooling to apply BDD in Unity 3D, a major game development platform.
 C1  - Practice for TestDag 2024
@@ -607,7 +606,7 @@ TY  - ADVS
 TI  - Efficient Deductive Synthesis of Programs with Pointers
 DA  - 2025-01-09, 14:00, Ravelijn 4231
 AU  - Serge Johanns
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - This project builds on existing methods of "Deductive Synthesis", the automatic generation of a program satisfying a given specification, by investigating efficient and versatile synthesis algorithms. We investigate algorithms based on heuristic rules and machine learning techniques to synthesize programs more efficiently, and evaluate approaches for synthesizing broader classes of programs.
 C1  - (Tom + Marieke)'s Master's student
 ER  - 
@@ -615,8 +614,8 @@ ER  -
 TY  - ADVS
 TI  - From attack-fault trees to Markov decision processes
 DA  - 2025-01-16, 14:00, Ravelijn 4231
-AU  - Milan Lopuhaä-Zwakenberg
-ED  - Ömer Sayilir
+AU  - Milan Lopuhaä-Zwakenberg (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Attack-fault trees (AFTs) are risk models that incorporate both safety and security aspects of systems, merging the popular fault tree and attack tree frameworks. However, existing AFT analysis methods cannot express the interaction between safety and security; furthermore, they scale badly to large models. In this talk, I show how safety-security-interactions can be expressed via a Pareto front of safety and security metrics, and how these can be computed quickly using Markov decision processes.
 C1  - FMT member
 ER  - 
@@ -625,7 +624,7 @@ TY  - ADVS
 TI  - An Abstract Contract Theory for Programs with Procedures
 DA  - 2025-01-23, 14:00, Ravelijn 3231
 AU  - Dilian Gurov
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - When developing complex software and systems, contracts provide a means for controlling the complexity by dividing the responsibilities among the components of the system in a hierarchical fashion. In specific application areas, dedicated contract theories formalise the notion of contract and the operations on contracts in a manner that supports the development of systems in that area. At the other end, contract meta-theories attempt to provide a systematic view on the various contract theories by axiomatising their desired properties. However, there exists a noticeable gap between the most well-known contract meta-theory, namely the one of Benveniste et al. which focuses on the design of embedded and cyber-physical systems, and the established way of using contracts when developing general software, following Meyer's design-by-contract methodology. At the core of this gap appears to be the notion of procedure: while it is a central unit of composition in software development, the meta-theory does not suggest an obvious way of treating procedures as components. In this seminar, I will present an abstract contract theory for sequential programming languages that takes procedures as the basic building block. I will show that, on the one hand, the standard method for specification of procedure contracts in Hoare logic, and their procedure-modular verification, can be cast naturally in the framework of our abstract contract theory. On the other hand, I will also show that our contract theory fulfils the axioms of the meta-theory.
 C1  - Intro. by Marieke
 ER  - 
@@ -660,7 +659,7 @@ ER  -
 TY  - ADVS
 TI  - Sound Statistical Model Checking for Probabilities and Expected Rewards
 DA  - 2025-02-20, 14:00, Ravelijn 4334
-AU  - Arnd Hartmanns
+AU  - Arnd Hartmanns (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Statistical model checking estimates probabilities and expectations of interest in probabilistic system models by using random simulations. Its results come with statistical guarantees. However, many tools use unsound statistical methods that produce incorrect results more often than they claim. In this presentation, based on joint work with Carlos E. Budde, Tobias Meggendorfer, Maximilian Weininger, and Patrick Wienhöft, to be presented at TACAS 2025, I will provide a comprehensive overview of tools and their correctness, as well as of sound methods available for estimating probabilities from the literature. For expected rewards, I will explain how to bound the path reward distribution to apply sound statistical methods for bounded distributions. For this purpose, I recommend to use the Dvoretzky-Kiefer-Wolfowitz inequality that has not been applied in SMC so far. In our paper, we prove that even reachability rewards can be bounded in theory, and formalise the concept of limit-PAC procedures for a practical solution. The modes SMC tool implements our methods and recommendations, which we used to experimentally confirm our results.
 C1  - FMT member
@@ -669,7 +668,7 @@ ER  -
 TY  - ADVS
 TI  - AI-Powered, But Power-Hungry? Energy efficiency of LLM generated code
 DA  - 2025-02-27, 14:00, Ravelijn 4334
-AU  - Lola Solovyeva
+AU  - Lola Solovyeva (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Large language models (LLMs) are used in software development to assist in various tasks, e.g., code generation and code completion, but empirical evaluations of the quality of the results produced by these models focus on correctness and ignore other relevant aspects, such as their performance and energy efficiency. Studying the performance of LLM-produced programs is essential to understand how well LLMs can support the construction of performance- and energy-critical software, such as operating systems, servers, and mobile applications. In this talk, we present the results of the evaluation of the energy efficiency and performance of LLM-generated code across Python, Java, and C++ using three state-of-the-art models—GitHub Copilot, GPT-4o, and OpenAI o1-mini—on Mac and PC platforms.  Results reveal that the models are much more successful in generating Python and Java than C++ code. Also, LLM-generated code sometimes surpasses an efficient human-written solution, although that is language-dependent and the language with the best results, Python, is the one where application performance and energy consumption tend to matter the least in practice. Furthermore, the performance of generated code is highly correlated across the two platforms, hinting at potential for results to be portable across platforms.
 C1  - FMT member
@@ -696,7 +695,7 @@ ER  -
 TY  - ADVS
 TI  - Requirements for an Automated Assessment Tool for Learning Programming by Doing
 DA  - 2025-03-20, 14:00, Carré 2H
-AU  - Arthur Rump
+AU  - Arthur Rump (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Assessment of open-ended assignments such as programming projects is a complex and time-consuming task. When students learn to program, however, they benefit from receiving timely feedback, which requires an assessment of their current work. Our goal is to build a tool that assists in this process by partially automating the assessment of open-ended programming assignments. In this presentation, we will discuss the requirements for this tool, which we gathered based on interviews with teachers and other relevant stakeholders. Finally, we will discuss some ideas on how to bring these requirements into practice.
 C1  - FMT member
@@ -716,7 +715,7 @@ TY  - ADVS
 TI  - Analysis Of Avalanche Magnitudes In Neural Networks
 DA  - 2025-04-04, 14:00, Ravelijn 2237
 AU  - Tayfun Akın (MSc CS Capita Selecta)
-A2  - Moritz
+A2  - Ernst Moritz Hahn (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Neural networks are the backbone to many systems, enabling software to overcome tasks that have been outside of the scope of previous methodologies. However, the black-box nature of the neural networks poses a challenge for anyone wanting to validate the performance and the trustability of them. One phenomenon that hinders the safety of neural networks are stray firings of neurons, referred to as avalanches. These avalanches occur around the boundaries between decision points, causing the system to change a disproportional amount of its inner state (of the neurons) compared to the changes in its environment. In this study, we aim to compare different architectures and training intensities of neural networks in image classification tasks, feeding tailored images that will lead to avalanche behavior within the systems. We will then analyze and comment on the magnitude of the avalanches per system, aiming to uncover the relation of the avalanche formations to different qualities of the systems.
 ER  - 
@@ -806,7 +805,7 @@ TY  - ADVS
 TI  - Incorporating Right-of-Way Constraints into Signal Temporal Logic-Based Trajectory Planning
 DA  - 2025-06-25, 15:00, Ravelijn 2501
 AU  - Michael Janssen (MSc CS Capita Selecta)
-A2  - Moritz
+A2  - Ernst Moritz Hahn (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Autonomous vehicle path planning must ensure efficiency and strict compliance with traffic rules and safety constraints. Learning from Demonstrations (LfD) methods can generate an initial trajectory from human driving examples, but these often fail to obey all road rules or avoid dynamic hazards. Recent work by Dhonthi et al. demonstrated a logic-based trajectory optimisation under Signal Temporal Logic (STL) specifications to enforce collision avoidance, traffic light obedience, and other safety requirements. In this extended research, we incorporate a novel traffic rule: a right-of-way mechanism prioritising vehicles approaching from the right at intersections. We model this rule by simulating non-ego vehicles and adding an STL avoidance constraint that prevents the ego vehicle from entering the intersection during a specified time window if a vehicle from the right is present. This extension is encoded similarly to existing obstacle and traffic light constraints. Experiments in a simulated intersection scenario show that the ego vehicle successfully yields to the vehicle on the right, demonstrating improved rule compliance. However, we also observe that a robustly satisfying trajectory cannot always be found; the added constraint further complicates the trajectory optimization in the high-dimensional LfD parameter space, revealing limitations of the current approach. We discuss the utility of the right-of-way rule for safety as well as the challenges it introduces, laying groundwork for future improvements in logic-based path planning.
 ER  - 
@@ -823,8 +822,8 @@ ER  -
 TY  - ADVS
 TI  - Time for Quiescence: Modelling Quiescent Behaviour in Testing via Time-outs in Timed Automata
 DA  - 2025-08-28, 14:00, Carre 3G
-AU  - Petra van den Bos
-ED  - Ömer Sayilir
+AU  - Petra van den Bos (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Model-based testing (MBT) derives test suites from a behavioural specification of the system under test. In practice, engineers favour simple models, such as labelled transition systems (LTSs). However, to deal with quiescence - the absence of observable output - in practice, a time-out needs to be set to conclude observation of quiescence. Timed MBT exists, but it typically relies on the full arsenal of timed automata (TA). We present a lifting operator Chi_M that adds timing without the TA overhead: given an LTS, Chi_M introduces a single clock for a user chosen time bound M>0 to declare quiescence. In the timed automaton, the clock is used to model that outputs should happen before the clock reaches value M, while quiescence occurs exactly at time M. This way we provide a formal basis for the industrial practice of choosing a time-out to conclude quiescence. Our contributions are threefold: (1) if an implementation conforms under ioco, its lifted version conforms under timed tiocoM, (2) applying X before or after the standard ioco test-generation algorithm yields the same set of tests, and (3) the lifted TA test suite and the original LTS test suite deliver identical verdicts for every implementation.
 C1  - FMT member
 ER  - 
@@ -833,7 +832,7 @@ TY  - ADVS
 TI  - Alpinist: an Annotation-Aware GPU Program Optimizer
 DA  - 2025-09-04, 14:00, Ravelijn 2503
 AU  - Ömer Şakar
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - GPU programs are widely used in industry. To obtain the best performance, a typical development process involves the manual or semi-automatic application of optimizations prior to compiling the code. To avoid the introduction of errors, we can augment GPU programs with (pre- and postcondition-style) annotations to capture functional properties. However, keeping these annotations correct when optimizing GPU programs is labor-intensive and error-prone.\nIn this colloquium, I present Alpinist, an annotation-aware GPU program optimizer. It applies frequently-used GPU optimizations, but besides transforming code, it also transforms the annotations. We evaluate Alpinist, in combination with the VerCors program verifier, to automatically optimize a collection of verified programs and reverify them.
 C1  - FMT member
 ER  - 
@@ -842,7 +841,7 @@ TY  - ADVS
 TI  - Reaction Systems analysis with BioReSolve
 DA  - 2025-09-10, 14:00, Ravelijn 3231
 AU  - Roberto Bruni
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - BioResolve (http://www.di.unipi.it/~bruni/LTSRS/) is a Prolog interpreter for Reaction Systems that offers a flexible playground for their analysis. BioReSolve has been designed by exploiting a process algebraic version of Reaction Systems, which allowed to seamlessly enhance basic Reaction Systems with additional features, like delays, duration, monitoring, dynamic slicing and various kinds of contexts (guarded, nondeterministic and recursive). The talk will provide an overview of the many facets of BioReSolve related to the simulation, analysis and verification of Reaction Systems.
 C1  - Guest Arend
 ER  - 
@@ -850,8 +849,8 @@ ER  -
 TY  - ADVS
 TI  - Deductive Verification of Cooperative RTOS Applications
 DA  - 2025-09-11, 14:00, Ravelijn 4237
-AU  - Philip Tasche
-ED  - Ömer Sayilir
+AU  - Philip Tasche (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Embedded systems are used in many safety-critical domains, including in medicine, traffic and critical infrastructure. Due to the strict timing requirements such systems usually have to fulfill, they often run on real-time operating systems (RTOS). As the RTOS influences the function and the timing behavior of the system, it becomes important to rigorously ensure the correctness and safety of applications running on them while taking into account the semantics of the operating system. Existing verification approaches are either limited to specific RTOS components or based on explicit state space exploration techniques such as model checking, which do not scale well for concurrent or timed applications. In this talk, I will present a deductive approach to verify crucial safety properties about applications written for the widely-used RTOS FreeRTOS using the VerCors verifier.
 C1  - FMT member, OWL needed
 ER  - 
@@ -860,7 +859,7 @@ TY  - ADVS
 TI  - A Lightweight Approach to Multi-Tier JIT Compiler VM in a Meta-Tracing Compiler Framework
 DA  - 2025-09-18, 14:00, Ravelijn 2503
 AU  - Yusuke Izawa
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Meta-tracing compiler frameworks, such as RPython and Graal/Truffle, have demonstrated that high-performance virtual machines (VMs) can be systematically derived from interpreter specifications.\nDespite this success, current frameworks are not more flexible than traditional VM construction approaches. For example, frameworks have not fully supported multi-tier compilation, which is a technique to reconcile warm-up performance of VMs through peak throughput. This talk presents our lightweight methodology to realize multi-tier compilation in a meta-tracing compiler framework. The key idea is to introduce compilation annotations into the interpreter definition itself, rather than modifying the tracing JIT backend. To validate this design, we developed 2SOM, a two-tier JIT version of the Simple Object Machine built on RPython. In 2SOM, a tier-1 threaded-code generator handles short-running code, while the tier-2 meta-tracing JIT optimizes hot loops. Our evaluation shows that this approach improves warm-up performance by approximately 15%, with only a 5% reduction in peak performance compared to the baseline. Beyond these empirical results, the work highlights a new research direction: enabling multi-tier compilation in meta-tracing frameworks with minimal engineering effort.
 C1  - Guest Fernando
 ER  - 
@@ -868,8 +867,8 @@ ER  -
 TY  - ADVS
 TI  - DTMC Model Checking by Path Abstraction Revisited
 DA  - 2025-09-25, 14:00, Ravelijn 2501
-AU  - Robert Modderman
-ED  - Ömer Sayilir
+AU  - Robert Modderman (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Computing the probability of reaching a set of goal states G in a discrete-time Markov chain (DTMC) is a core task of probabilistic model checking. We can do so by directly computing the probability mass of the set of all finite paths from the initial state to G; however, when refining counterexamples, it is also interesting to compute the probability mass of subsets of paths. This can be achieved by splitting the computation into path abstractions that calculate "local" reachability probabilities as shown by Ábrahám et al. in 2010. In this paper, we complete and extend their work: We prove that splitting the computation into path abstractions indeed yields the same result as the direct approach, and that the splitting does not need to follow the SCC structure. In particular, we prove that path abstraction can be performed along any finite sequence of sets of non-goal states. Our proofs proceed in a novel way by interpreting the DTMC as a structure on the free monoid on its state space, which makes them clean and concise. Additionally, we provide a compact reference implementation of path abstraction in PARI/GP.
 C1  - FMT member
 ER  - 
@@ -878,7 +877,7 @@ TY  - ADVS
 TI  - On some problems by Erdős
 DA  - 2025-10-02, 14:00, Langezijds 2101
 AU  - Stijn Cambie
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - The site www.erdosproblems.com/ resulted in new interest in some old problems posed by Erdős. While most questions are in the fields of mathematics (combinatorics and number theory), there are also some for which solutions/ confirmations can be obtained with the help of efficient programming.\nDuring this talk, we tell a bit of background and show you around the website,\nand give a few examples of problems on which recently some progress was made.\nAs one example, Erdos considered the following game.\nTwo players sit in front of a complete graph and they each colour one edge in their colour alternatively. The first player wins if the subgraph in its colour contains a complete subgraph larger than any clique in the other colour. In all other cases player one loses. Erdös considered this scenario and wondered if it is always so that the second player wins if the starting (complete) graph is large enough? In this talk we will show how we combined computational power and mathematical ideas to help provide insight into this question
 C1  - Guest
 ER  - 
@@ -887,7 +886,7 @@ TY  - ADVS
 TI  - Sequential-and semantics for attack trees
 DA  - 2025-10-09, 14:00, Ravelijn 3334
 AU  - Edoardo Putti (FMT)
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Attack trees are used to model possible attack scenarios and as the basis of computing security metrics. An extension of attack trees introduces the sequential-and (SAND) gate but there is no widespread agreement on its semantics. Moreover many algorithmic analyses list well-formed criterias -- which we regard as semantics in disguise -- as requirements for input attack trees. In this work we explore different semantics of the sequential-and gate based on two ordering constraints: on the subgoals and on the basic actions of the attackers. This allows us to study the interplay of the two ordering condition, their combinations, and their modeling implications. For each of these instances we will provide an unambiguous characterization, a weakest-precondition style calculus to obtain said characterization, and rewrite rules. Finally we showcase how this approach enables the composition of attack trees originally interpreted with different sequential-and semantics.
 C1  - FMT member
 ER  - 
@@ -904,8 +903,8 @@ ER  -
 TY  - ADVS
 TI  - CPSLint: A Domain-Specific Language Providing Data Validation and Sanitisation for Industrial Cyber-Physical Systems
 DA  - 2025-10-23, 14:00, Ravelijn 2503
-AU  - Ömer Sayilir
-ED  - Ömer Sayilir
+AU  - Ömer Sayilir (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Raw datasets are often too large and unstructured to work with directly, and require a data preparation process. The domain of industrial Cyber-Physical Systems (CPS) is no exception, as raw data typically consists of large amounts of time-series data logging the system's status in regular time intervals. Such data has to be sanity checked and preprocessed to be consumable by data-centric workflows. We introduce CPSLint, a Domain-Specific Language designed to provide data preparation for industrial CPS. We build up on the fact that many raw data collections in the CPS domain require similar actions to render them suitable for Machine-Learning (ML) solutions, e.g., Fault Detection and Identification (FDI) workflows, yet still vary enough to hope for one universally applicable solution.\nCPSLint's main features include type checking and enforcing constraints through validation and remediation for data columns, such as imputing missing data from surrounding rows. More advanced features cover inference of extra CPS-specific data structures, both column-wise and row-wise. For instance, as row-wise structures, descriptive execution phases are an effective method of data compartmentalisation are extracted and prepared for ML-assisted FDI workflows. We demonstrate CPSLint's features through a proof of concept implementation.
 C1  - FMT member
 ER  - 
@@ -915,7 +914,7 @@ TI  - Grounding Attack Trees in the Common
 Ontology of Value and Risk
 DA  - 2025-10-30, 14:00, Ravelijn 2501
 AU  - Pelle Steverink
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Attack trees (AT) are tree-like structures used in risk analysis to help understand a system from the perspective of an attacker. ATs are made by decomposing the ultimate goal of the attacker into basic attack steps, and connecting these steps with logic gates into a tree structure, with the goal of the attacker as the top node. ATs are widely used, but they suffer from semantic ambiguity. For example, does a node represent an concrete event or just an abstract collection of its children? To resolve such ambiguities, we look to ontologies. Ontologies are formal definitions and structurings of a domain, aimed at improving clarity and interoperability. More specifically, we will take the Common Ontology of Value and Risk (COVER), which is an ontology describing the world of risk analysis, and fit the concepts found within ATs inside of it. We will also show that this mapping of concepts illustrates the ambiguous definition of ATs currently.
 C1  - Student Milan and Stefano
 ER  - 
@@ -923,8 +922,8 @@ ER  -
 TY  - ADVS
 TI  - Dilemma Game
 DA  - 2025-11-13, 14:00, Ravelijn 4334
-AU  - Marcus Gerhold
-ED  - Ömer Sayilir
+AU  - Marcus Gerhold (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - As scientists we are often faced with dilemmas: Can I exclude particular observations from my research? Can I use exactly the same data set for multiple papers? Can I publish a paper without my supervisor's name on it? Should I agree to be a co-author on a paper to which I have not made a significant contribution?\nThe Dilemma Game (link) confronts researchers with tough dilemmas and is a good starting point for a conversation with your colleagues to further develop your own scientific 'moral compass'. In this colloquium we play the Dilemma Game, so bring your smartphones (or electronic device of preference) to vote in the dilemmas. I'll prepare a wide selection of dilemmas that focus on PhD students, paper publishing and more!
 C1  - FMT member
 ER  - 
@@ -933,7 +932,7 @@ TY  - ADVS
 TI  - Visualising CTL witnesses and counterexamples.
 DA  - 2025-12-11, 14:00, Ravelijn 2503
 AU  - Arend Rensink (FMT)
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - One of the advantages of LTL over CTL is that the notion of a counterexample is easy to grasp, visualise and process: it is a trace that violates the property. In this presentation we propose a notion of evidence for CTL properties on explicit-state models --- which equally serves as witness for satisfied properties and counterexample for violated ones --- and how to visualise it, with the main aim of (human) comprehension. The contribution consists of a formal model of evidence and a concrete, implemented proposal for its visualisation.
 C1  - FMT member
 ER  - 
@@ -941,8 +940,8 @@ ER  -
 TY  - ADVS
 TI  - Multi-Objective Statistical Model Checking using Lightweight Strategy Sampling
 DA  - 2026-01-15, 14:00, Ravelijn 2501
-AU  - Mark van Wijk
-ED  - Ömer Sayilir
+AU  - Mark van Wijk (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Statistical model checking delivers quantitative verification results with statistical guarantees by applying Monte Carlo simulation to formal models. It scales to model sizes and model types that are out of reach for exhaustive, analytical techniques. So far, it has been used to evaluate one property value at a time only. Many practical problems, however, require finding the Pareto front of optimal tradeoffs between multiple possibly conflicting optimisation objectives. We present the first statistical model checking approach for such multi-objective Pareto queries, using lightweight strategy sampling to optimise over the model's nondeterministic choices. We first introduce an incremental scheme that almost surely converges to a statistically sound confidence band bounding the true Pareto front from both sides in the long run. To obtain a close underapproximation of the true front in finite time, we then propose three heuristic approaches that try to make the best of an a-priori fixed sampling budget. We implement our new techniques in the Modest Toolset’s modes simulator, and experimentally show their effectiveness on quantitative verification benchmarks.
 C1  - FMT member
 ER  - 
@@ -950,8 +949,8 @@ ER  -
 TY  - ADVS
 TI  - Predictive Maintenance through the lens of complexity science & statistical model checking, Are fault trees (and other formal models) essentially agent-based models?
 DA  - 2026-01-22, 14:00, Ravelijn 2501
-AU  - Mariëlle Stoelinga
-ED  - Ömer Sayilir
+AU  - Mariëlle Stoelinga (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - (see mail)
 C1  - FMT member
 ER  - 
@@ -968,8 +967,8 @@ ER  -
 TY  - ADVS
 TI  - Efficient Model Checking of Stochastic Automata
 DA  - 2026-02-26, 14:00, Ravelijn 2503
-AU  - Annabell Petri
-ED  - Ömer Sayilir
+AU  - Annabell Petri (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Stochastic automata (SA) are a formal stochastic continuous-time model based on countdown timers whose expiration times follow general probability distributions. SA are particularly useful to faithfully model and analyse dependable systems involving faults, maintenance, and repairs. Effective SA analysis approaches have so far been limited to statistical model checking and thus deterministic SA, while previously proposed model-checking techniques apply to limited subclasses of SA only, or do not scale. In this presentation I will present the first dedicated SA model checking approach that is general and effective. It combines a refineable interval abstraction of the continuous distributions with a direct application of the “big time steps” semantics of SA, providing upper/lower bounds on maximum/minimum reachability probabilities.
 C1  - FMT member
 ER  - 
@@ -977,14 +976,13 @@ ER  -
 TY  - ADVS
 DA  - 2026-03-05, 14:00, Langezijds 2312
 AU  - [reserved for IWD event]
-ED  - 
 ER  - 
 
 TY  - ADVS
 TI  - Cellular Automata, Formal Languages and Model Checking
 DA  - 2026-03-12, 14:00, Ravelijn 1501
-AU  - Luca Mariot
-ED  - Ömer Sayilir
+AU  - Luca Mariot (SCS)
+ED  - Ömer Sayilir (FMT)
 AB  - Cellular Automata (CA) are a simple computational model defined by a regular grid of cells, where each cell updates its own state by evaluating a local rule on its neighborhood. CA have long been investigated as a tool to simulate complex systems, particularly because of two distinctive properties: the manifestation of complex dynamical behaviors emerging from the local interactions among the cells, and the massive parallelism of the model, which lends itself to very efficient implementations. Indeed, since their inception in the 1950s by Ulam and Von Neumann, CA have been applied in the most disparate fields, including biology, physics, ecology and many others. The aim of this talk is to give a general introduction to CA, especially focusing on their connections to formal languages and model checking. In particular, we first give an overview of the research thread that considers CA as language recognizers. Then, we show how model checking approaches have been applied to classify dynamical properties of CA in terms of their decidability and complexity. Finally, we present a recent result where algebraic language theory naturally emerges to solve a counting problem related to a cryptographic application of CA.
 C1  - SCS member
 ER  - 
@@ -993,7 +991,7 @@ TY  - ADVS
 TI  - Model-guided Testing of Distributed Systems
 DA  - 2026-03-26, 14:00, Ravelijn 2503
 AU  - Burcu Kulahcioglu Ozkan
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Stochastic automata (SA) are a formal stochastic continuous-time model based on countdown timers whose expiration times follow general probability distributions. SA are particularly useful to faithfully model and analyse dependable systems involving faults, maintenance, and repairs. Effective SA analysis approaches have so far been limited to statistical model checking and thus deterministic SA, while previously proposed model-checking techniques apply to limited subclasses of SA only, or do not scale. In this presentation I will present the first dedicated SA model checking approach that is general and effective. It combines a refineable interval abstraction of the continuous distributions with a direct application of the “big time steps” semantics of SA, providing upper/lower bounds on maximum/minimum reachability probabilities.
 C1  - Guest TU Delft
 ER  - 
@@ -1007,8 +1005,8 @@ ER  -
 TY  - ADVS
 TI  - PICKLES: a Natural Language Framework for Requirement Specification and Model-Based Testing
 DA  - 2026-04-02, 14:00, Ravelijn 2502
-AU  - Maria Belen Rodriguez
-ED  - Ömer Sayilir
+AU  - Maria Belen Rodriguez (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - We combine methods from the fields of Model-Based Testing (MBT) and Behaviour-Driven Development (BDD) to define a testing approach with human-readable specifications and test cases, as in BDD, while using the modelling techniques and automatic test generation algorithms from MBT. We introduce PICKLES, a Precise Input and Control-flow Keyword-based Language for tEst Scenarios; an extension of BDD-style scenarios, specified in structured natural language. We provide a translation from Pickles scenarios to formal models, and a method to obtain a so-called master model that combines all translated scenarios. Standard MBT algorithms can then be applied to automatically derive test cases from it. Our translation is bi-directional, so that we can obtain test cases in the Pickles format again, which can then be executed using standard BDD tooling.
 C1  - FMT member
 ER  - 
@@ -1025,27 +1023,27 @@ ER  -
 TY  - ADVS
 TI  - Spectral - Translating Specifications for Deductive Verification into LLVM-IR
 DA  - 2026-04-23, 14:00, Ravelijn 3237
-AU  - Robert Mensing
-ED  - Ömer Sayilir
+AU  - Robert Mensing (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - While deductive verification is a promising approach for providing guarantees about the correctness of software, its application is often hindered by verification tools lagging behind the fast evolution and development of programming languages. To solve this issue, we propose to utilize existing compilers to translate programs together with their specifications into LLVM-IR and to perform verification on the level of this intermediate representation.\nBy using shared intermediate representations for programs and specifications, verification tools can abstract from concrete language features. This enables the reuse of verification tools across different languages and easier adaptation to new language versions. This approach however requires a way to provide specifications in a readable way, while also making them available to verification tools on the level of LLVM-IR.\nTo address this issue, we define two specification formats: a source-level format that can easily be applied to different programming languages and a shared intermediate format on the level of LLVM-IR.\nWe further present Spectral, a framework for translating specifications from the source-level to the IR-level format. Spectral is designed to be easily extendable to\nsupport highly different LLVM-based source languages. We demonstrate the applicability of our approach by implementing support for translating specifications written in C, C++ and Swift and by verifying examples that use these specifications using the deductive verifier VerCors.
 C1  - FMT member
 ER  - 
 
 TY  - ADVS
 DA  - 2026-04-30, 14:00, Ravelijn 3237
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 ER  - 
 
 TY  - ADVS
 DA  - 2026-05-07, 14:00, Ravelijn 3231
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 ER  - 
 
 TY  - ADVS
 TI  - On-demand presentation about grant writing
 DA  - 2026-06-04, 14:00, Ravelijn 3237
-AU  - Mariëlle Stoelinga
-ED  - Ömer Sayilir
+AU  - Mariëlle Stoelinga (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Grant writing is an important skill in academic life. In this presentation, I go over some tips & tricks for grant writing, as well as some personal experiences.\n(This presentation was requested by several PhD students, postdocs and staff members).
 C1  - FMT member
 ER  - 
@@ -1053,8 +1051,8 @@ ER  -
 TY  - ADVS
 TI  - Deductive Verification of LLVM-IR (but actually C)
 DA  - 2026-06-11, 14:00, Ravelijn 3237
-AU  - Alexander Stekelenburg
-ED  - Ömer Sayilir
+AU  - Alexander Stekelenburg (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - The Pallas project aims to utilize LLVM-IR as an intermediate language for deductive verification. There are a lot more programming languages than there are verifiers for these languages. By reusing the LLVM compiler framework and its intermediate representation we aim to make it as easy as possible to verify programs written in a new language. We are implementing an LLVM-IR frontend in a deductive verifier for concurrent programs called VerCors. To support LLVM-IR we needed to improve our treatment of pointers and structs. The semantics of LLVM-IR closely match the semantics of C so we implemented pointer and struct support in the C frontend to evaluate the encoding. This talk will describe the challenges and solutions we encountered along the way.
 C1  - FMT member
 ER  - 
@@ -1063,30 +1061,30 @@ TY  - ADVS
 TI  - Automated Reasoning for Formal Verification and Logic Synthesis
 DA  - 2026-06-18, 14:00, Ravelijn 4237
 AU  - Rodrigo Otoni
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Software is extensively used in the design and operation of all kinds of modern systems. Due to their evergrowing complexity, software-intensive systems now often rely on automated reasoning to ensure correctness. In this talk, automated reasoning will be presented through the lens of model checking and a number of use cases will be discussed. These will range from the verification of algorithms underpinning our current distributed systems, such as those ensuring consensus in the presence of Byzantine failures, to the synthesis of more energy-efficient arithmetic circuits, which are employed at scale in neural networks. The use of automated reasoning in novel domains, such as quantum networks, will also be covered, as well as the certification of reasoning results. The talk concludes with an outlook on future research.
 C1  - Guest Marieke & Georgiana
 ER  - 
 
 TY  - ADVS
 DA  - 2026-06-25, 14:00, Ravelijn 4237
-AU  - Nadine Muller
-ED  - Ömer Sayilir
+AU  - Nadine Muller (FMT)
+ED  - Ömer Sayilir (FMT)
 C1  - FMT member
 ER  - 
 
 TY  - ADVS
 DA  - 2026-07-02, 14:00, Ravelijn 4237
 AU  - Carlos Pulido Hernández
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 C1  - Guest Fernando
 ER  - 
 
 TY  - ADVS
 TI  - SLE as an Evolving Body of Knowledge: A 19-Year Comparative Analysis of Calls and Proceedings
 DA  - 2026-07-09, 14:00, Ravelijn 4237
-AU  - Vadim Zaytsev
-ED  - Ömer Sayilir
+AU  - Vadim Zaytsev (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - The Software Language Engineering (SLE) community has accumulated nearly two decades of content. This content comprises not only papers as such, but also other tangible artefacts like conference descriptions, calls for papers, tools, repositories. Yet, the field’s self-description (how it positions itself to potential contributors) and its accumulated output (what the community actually produces) are rarely studied together in a reproducible, fine-grained way.\nThis paper offers a non-judgemental inventory of SLE’s topical evolution by comparatively analysing 19 Calls for Papers (SLE 2008–2026), 6 Calls for Papers and Editorials of corresponding special issues, and 432 proceedings papers and keynotes (SLE 2008–2025), using a shared topic tagset aligned with SLEBoK-style knowledge areas.\nWe quantify which topics are continuously emphasised, which are episodically foregrounded, and where the calls and proceedings diverge/converge among themselves and over years. We quantitatively identify topics that can be seen as core, near-core and fringe core for SLE, and compare them to neighbouring conferences. We also propose some future directions for SLEBoK.
 C1  - FMT member
 ER  - 
@@ -1095,7 +1093,7 @@ TY  - ADVS
 TI  - Consistency proofs for axiomatic extensions: translating VerCors’ Axiomatic Data Types into Isabelle
 DA  - 2026-07-16, 14:00, Ravelijn 4237
 AU  - Edoardo Putti (FMT)
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - A challenge in software verification is that we may start from inconsistent axiomatizations. This is a concrete problem when verifiers let the user extend the axioms and specification language and do not guard against inconsistencies explicitly. The VerCors deductive verifier assumes any user extension is consistent and does not support a workflow for establishing consistency. We implemented a translation for VerCors' Axiomatic Data Types (ADTs) to the Isabelle theorem prover and created a workflow to prove them consistent. The translation allowed us to prove consistency of the 12 ADTs distributed with VerCors. During the proofs we found and investigated three consistency problems that led to one true consistency bug. We have also used the same workflow to prove consistent a more complex pointer arithmetic ADT. The manual effort in the Isabelle prover depends on the complexity of the input ADTs but simple automation eliminates most manual work for straightforward cases.
 C1  - FMT member
 ER  - 
@@ -1113,7 +1111,7 @@ TY  - ADVS
 TI  - Mobile Optimization on Security through Algorithmic Improvement
 DA  - 2026-09-03, 14:00, Spiegel 7 
 AU  - Wellington Oliveira
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Mobile security has a cost, and it shows up in the battery. Encryption, permission checks, and continuous runtime monitoring consume CPU, memory, and energy, and at the same time, users are asked to approve permission requests they cannot realistically evaluate, despite transparency requirements (e.g., GDPR). Protection and usability end up pulling against each other.\nThe main point is to deal with this tension as an optimization problem rather than an unavoidable trade-off. The premise is that security algorithms are rarely designed with their own resource cost as a first-class objective. Make energy something an algorithm can predict and minimize, and stronger protection no longer has to mean a heavier device.
 C1  - Guest Fernando
 ER  - 
@@ -1123,15 +1121,15 @@ TI  - ClimbGen: Affordance-Based Personalized Training Board Problem Generator
 DA  - 2026-09-16, 14:00, Zilverling 4070
 AU  - Dominik Myśliwiec (MSc CS Capita Selecta)
 A2  - Dees
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Training boards offer standardized hold layouts and large community-driven problem sets, making them ideal for computational applications. Yet creating new problems still demands manual effort and expertise, and most existing computational approaches target difficulty classification rather than personalizing problems to individual climbers. This paper presents ClimbGen, an end-to-end system that adapts the affordance- and action-capability-based approach of F. Stapel from the MoonBoard to the more widely-used Kilter Board. ClimbGen combines an offline data layer, a problem-generation backend, and a web interface adapted from the open-source ClimbDex application. Using BoardLib, Kilter Board data is synchronized into a local SQLite database and processed to derive per-hold difficulty from hold-usage distributions across climb grades. The backend generates hand-move sequences by minimizing a weighted cost function based on action-capabilities (reach, power, finger strength, core strength), board layout, target grade, and training weights — using stochastic sampling among top candidates rather than deterministic beam search to increase problem variance. Since Kilter Board requires explicit footholds (unlike MoonBoard's rule-based system), ClimbGen generates these in a second stage, selecting footholds that optimize reachability given the action capabilities and hand positions. The web interface lets users input their data and capabilities to generate problems, visualize them on their board layout, and optionally project them to a physical board via Bluetooth. This work shows how affordance- and action-capability-based generation can generalize across board families, pointing toward more personalized, higher-quality training tools for climbers of all levels.
 ER  - 
 
 TY  - ADVS
 TI  - If You Build It, Will They Come? Lessons from 20 Years of Industrial Use of a Code Transformation DSL
 DA  - 2026-09-24, 14:00, Horst Toren 700B
-AU  - Vadim Zaytsev
-ED  - Ömer Sayilir
+AU  - Vadim Zaytsev (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Legacy modernisation at industrial scale requires automated sourceto-source transformation rather than manual refactoring. This paper reports an experience study of RcScript, a proprietary codetransformation DSL used in production at Raincode and Raincode Labs for more than 20 years, and of the long-lived transformation platform built with it to modernise PACBASE-generated COBOL. The platform has been applied to more than 500 million lines of legacy source code. We highlight one engineering question within that industrial ASE solution: which optional language features of the implementation DSL are actually adopted in practice, which are avoided, and why. The study combines static analysis of two production configurations with an interview with the lead maintainer. The observed feature use varies, yet the results show a consistent pattern: features that improve local readability are used, whereas features that hide errors, are hard to read, or depend on weak editor support are avoided or used only sparingly. From that, we distil practical lessons for the design and evolution of industrial DSLs and long-lived automated transformation platforms.
 C1  - FMT member
 ER  - 
@@ -1139,8 +1137,8 @@ ER  -
 TY  - ADVS
 TI  - Quiescence in Concert: Composing Multi-Channel Time-Outs for IOCO
 DA  - 2026-10-01, 14:00, Spiegel 7
-AU  - Petra van den Bos
-ED  - Ömer Sayilir
+AU  - Petra van den Bos (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Mid October I will present two papers at ICTSS (https://www.ictss2026.org/). In this colloquium I will present one paper (I can tell you about the other if I need less time than expected). The paper abstract is as follows:\nIn Model-Based Testing (MBT), test suites are generated automatically from a formal specification. The theory of testing real-time systems is rich, but often underused in practice, partly because applying the timed machinery demands expertise practitioners should not need. In prior work we addressed this for timed testing with a canonic lifting operator, which lets a modeller specify behaviour as  plain labelled transition systems while implicitly obtaining the timed automata that express their quiescent behaviour (the explicit absence of outputs) with timers.\nThis paper takes the next step: we show that our lifting still works when each component carries its own time-out on its own channel. This way, we introduce a multi-channel lifting. We show that it commutes with parallel composition, i.e. composing and lifting is the same as lifting first and then composing. We show that the MBT apparatus survives: conformance, test generation and verdicts are preserved by the lifting, on the testable traces that a time-out based tester can observe.
 C1  - FMT member
 ER  - 
@@ -1148,8 +1146,8 @@ ER  -
 TY  - ADVS
 TI  - Towards realistic random models of large Kripke structures
 DA  - 2026-10-15, 14:00, Ravelijn 2237
-AU  - Milan Lopuhaä-Zwakenberg
-ED  - Ömer Sayilir
+AU  - Milan Lopuhaä-Zwakenberg (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - What is the average-case complexity of model checking algorithms? To even consider answering this question, we need a good understanding of the average Kripke structure. In this talk, I will show how we can use random graph theory to create and analyze realistic, probabilistic models of large Kripke structures. More precisely, we completely describe their behavior by operational 0-1 laws for LTL and CTL: every LTL/CTL formula is either almost always true ("1") or almost always false ("0"), and we can compute which one holds. These results show the potential of using random graph theory to better understands the objects of study in formal methods.
 C1  - FMT member
 ER  - 
@@ -1157,8 +1155,8 @@ ER  -
 TY  - ADVS
 TI  - How Computer Science Teachers Assess Open-ended Programming Assignments
 DA  - 2026-10-22, 14:00, Ravelijn 2231
-AU  - Arthur Rump
-ED  - Ömer Sayilir
+AU  - Arthur Rump (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - We studied how instructors assess open-ended programming assignments in university-level computer science courses in the Netherlands. Evaluating such assignments is labour-intensive, so our long-term goal is to develop tool support for this assessment. Effective tool support, however, requires understanding the existing practice. Through interviews with teachers and teaching assistants and analysis of their rubrics and grading guidelines, we characterise the topics and skills instructors assess, how they structure and use grading criteria, and how they experience the assessment process. Our findings provide an empirical basis for designing tool support for evaluating open-ended assignments.
 C1  - FMT member
 ER  - 
@@ -1166,8 +1164,8 @@ ER  -
 TY  - ADVS
 TI  - The “Foundations of Software Languages” (FSL) ontology 
 DA  - 2026-10-29, 14:00, Ravelijn 2504
-AU  - Ralf Lämmel
-ED  - Ömer Sayilir
+AU  - Ralf Lämmel (Universität Koblenz)
+ED  - Ömer Sayilir (FMT)
 AB  - Software engineering is full of languages: programming languages, modeling languages, specification languages, transformation languages, and many others. Each language comes with their own concepts, theories, methodologies, and tools. Yet our knowledge about these languages and their foundations remains scattered across research communities, textbooks, technological ecosystems, and often incompatible terminologies. How can we make the conceptual and formal infrastructure of this vast language landscape explicit, navigable, and amenable to systematic analysis? In this talk, we introduce “Foundations of Software Languages” (FSL), an emerging ontology that organizes the software language landscape into an explicit, queryable network of knowledge. FSL connects language categories and concepts with formal systems, methodological approaches, tools, artifacts, technological spaces, and software engineering activities. We explore its conceptual architecture through representative queries, showing how it captures relationships that cut across traditional disciplinary boundaries. We also discuss the engineering of FSL, including ontology design choices, modularization, validation, and the systematic use of generative AI. The broader ambition is to establish a reusable knowledge resource that connects areas of computer science that are too often studied and taught in isolation. Building such an ontology also raises intriguing foundational and methodological questions. Some entities in FSL resist conventional distinctions between classes and instances, exposing limitations of OWL 2 punning and motivating a closer look at multi-level modeling. Moreover, an ontology of an evolving field cannot remain a static artifact: it needs continuous assessment against external knowledge resources. We outline an approach to ontology assurance that makes such assessments systematic and actionable. See also: Towards an Ontology for the Foundations of Software Languages https://arxiv.org/abs/2605.17374 Continuous Ontology Assurance https://arxiv.org/abs/2610.24322 Multi-Level Modeling Pressure in the FSL Ontology https://dl.acm.org/doi/10.1145/3837062.3838694
 C1  - FMT member
 ER  - 
@@ -1175,7 +1173,7 @@ ER  -
 TY  - ADVS
 TI  - Path Abstraction for Markov Reward Models: An Isabelle/HOL Formalisation in a Free Monoid View
 DA  - 2026-11-05, 14:00, Ravelijn 2501
-AU  - Robert Modderman
+AU  - Robert Modderman (FMT)
 ED  - Nhat Bui (FMT)
 AB  - The classical definition of discrete-time Markov chains maps pairs of states to transition probabilities. An alternative, proposed in the context of path abstraction in probabilistic counterexample refinement, is to view them as a transition kernel on the free monoid on the state space, mapping paths directly to path probabilities. We extend the free monoid view and path abstraction algorithm to cumulative rewards on Markov reward models. We then use Isabelle/HOL to formalise Markov chains and reward models in this view, exploiting the discrete finite-prefix semantics to work with Isabelle's standard HOL-Analysis library. We mechanise the path abstraction algorithm and its key correctness properties of well-definedness and monotonic absorption, establishing the preservation of reachability probabilities and expected rewards. Proving the convergence of these quantities on relevant path sets is aided by our use of the lightweight free monoid semantics in place of the standard measure-theoretic one used in established Isabelle formalisations of Markov models. We obtain a verified abstract implementation of path abstraction in Isabelle/HOL, providing a foundation for refinement to efficient executable code and integration with probabilistic model checkers.
 C1  - FMT member
@@ -1183,16 +1181,16 @@ ER  -
 
 TY  - ADVS
 DA  - 2026-11-12, 14:00, Carré 3H
-AU  - Niek Damink
-ED  - Ömer Sayilir
-C1  - CapSel student Tom
+AU  - Niek Damink (MSc CS Capita Selecta)
+A2  - Tom van Dijk (FMT)
+ED  - Ömer Sayilir (FMT)
 ER  - 
 
 TY  - ADVS
 TI  - E-values: a new language for statistical evidence
 DA  - 2026-11-23, 13:00, Zilverling 4070
 AU  - Rianne de Heide
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Much of classical statistical testing is built for a world in which the question, the analysis and the sample size are fixed in advance. Real scientific work is often much more adaptive: we look at data as they arrive, compare models, investigate several explanations, and decide what to examine next based on what we have already seen.\nE-values provide a way to do this while retaining rigorous statistical guarantees. They quantify evidence against a hypothesis, remain valid under continuous monitoring and optional stopping, and can be combined across studies, data sources and hypotheses. I will introduce the basic idea from scratch, starting from Safe Testing, one of the early foundational papers in the modern theory of e-values, and explain why e-values lead to a rather different way of thinking about statistical evidence.\nIn the second half of the talk, I will turn to the problem of testing many hypotheses simultaneously. Here, our recent work on e-closure shows that e-values lead to a remarkably general principle for multiple testing. Instead of constructing a separate procedure for every error criterion and every setting, one can start from suitable e-values for combined hypotheses and obtain valid multiple-testing procedures from them. The resulting framework covers classical familywise error control, extends to false discovery rate and much more general error measures, allows forms of post-hoc flexibility that are usually unavailable, and improves existing procedures.\nThe talk will be introductory for most of the way and assume little statistical background, but I will end with the mathematical result behind this general theory.
 C1  - Guest Mariëlle, extra
 ER  - 
@@ -1200,17 +1198,17 @@ ER  -
 TY  - ADVS
 TI  - Mixed-Language PLC Analysis for SysML Model Enrichment
 DA  - 2026-12-01, 14:00, Zilverling 4070
-AU  - Andrei Begu
-ED  - Ömer Sayilir
+AU  - Andrei Begu (MSc CS Capita Selecta)
+A2  - Vadim Zaytsev (FMT)
+ED  - Ömer Sayilir (FMT)
 AB  - Programmable logic controller (PLC) projects combine textual statements, graphical block connections, ladder networks and step sequences. A control decision can therefore depend on computations spread across several artefacts, linked by shared declarations and controller instances. Understanding how a physical observation affects an actuator requires following these links through the project. We present a prototype that brings the source fragments into a shared intermediate representation and resolves their variable references and calls. Analyses then follow signal dependencies across notations and reconstruct selected conditions governing controller progression. Engineering associations relate program inputs and outputs to physical components, allowing the results to be added to a supplied SysML v2 structural model. The resulting model makes implemented signal relationships available for system-level inspection, supporting change-impact assessment and review of the feedback involved in operation and maintenance.
-C1  - CapSel Vadim
 ER  - 
 
 TY  - ADVS
 TI  - Risk-Based Software Testing in Safety-Critical Software: A Systematic Literature Review
 DA  - 2026-12-02, 14:15, Zilverling 4070
 AU  - Alexia Balotescu
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Software testing is important in safety-critical systems, where failures can have serious consequences. Risk-based testing aims to address the limitations of testing resources by using risk information to guide testing activities towards safety-relevant functionality and behaviours.\nThis presentation discusses the findings of a systematic literature review that investigates risk-based software testing in safety-critical systems, with particular attention given to medical device software. Based on 13 primary studies, the review identifies four main categories of approaches: safety-analysis-driven testing, model-based and hazard-based testing, risk-driven scenario generation and prioritisation, and statistical risk-based allocation of testing effort.\nThe findings show how risk information can influence test generation, selection, prioritisation and resource allocation. Although the reviewed studies report promising results, the available evidence varies considerably in its evaluation methods and demonstrated effectiveness. In particular, only two studies directly address medical device software, focusing on the relationship between risk assessment and verification activities.\nThe presentation concludes by discussing the limitations of the existing evidence and identifying opportunities for further research, particularly regarding comparative evaluations and the application of risk-based testing in medical device development.
 C1  - Capsel Moritz
 ER  - 
@@ -1219,7 +1217,7 @@ TY  - ADVS
 TI  - FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026
 DA  - 2026-12-03, 14:00, Carré 3C
 AU  - Lola Solovyeva, Ömer Sayilir, and Carlos Pulido Hernández
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026 Last week, the 25th Belgium-Netherlands Software Evolution Workshop (BENEVOL 2026) took place in Madrid, Spain. Three of the papers presented there were (co-)authored by FMT members. All three papers will be presented again at this colloquium, in the following order: 14:00-14:15 Does Confusing Code Confuse LLMs? A Pilot Study on C++ presented by: Lola Solovyeva 14:15 – 14:30 Towards Incremental Migration of Industrial Mathematical Models presented by: Ömer Sayilir 14:30 – 14:50 Towards Energy-Aware Software Evolution: A Rule-Based Approach to Source-Code Transformation with an Initial Comparison to LLMs presented by: Carlos Pulido Hernández
 C1  - FMT Member
 ER  - 
@@ -1228,7 +1226,7 @@ TY  - ADVS
 TI  - Actual Causality in fault trees with limited intervenability.
 DA  - 2026-12-10, 14:00, Carré 3H
 AU  - Merijn Posthuma
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Understanding why a system failed is essential for safety and reliability. Halpern and Pearl's notions of actual causality have recently been applied to fault trees to identify which events caused a system failure. These notions assume that every node can be intervened on, denoting the ability to change its state independently from the rest of the system. In practice this often does not hold: some events, such as weather or third-party outages, cannot be influenced. We therefore propose a variant of actual causality for fault trees with limited intervenability, based on pivotality: a node is an actual cause if, under some setting of the other nodes, changing it alone flips the outcome. We implement various BDD-based and SAT-based algorithms for actual cause identification under this notion and compare them on correctness and performance using a benchmark set of 397 models. Within a 1-minute limit, the best algorithm solves all 397 models, versus 349 for the baseline, and is more than 14 times faster on average.
 C1  - MSc Milan
 ER  - 
@@ -1236,31 +1234,29 @@ ER  -
 TY  - ADVS
 DA  - 2026-12-17, 14:00, Carré 3C
 AU  - Wytse Oortwijn
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 C1  - FMT member
 ER  - 
 
 TY  - ADVS
 DA  - 2027-01-07, 14:00, Carré 3C
 AU  - [Guest marieke]
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 ER  - 
 
 TY  - ADVS
 TI  - Fault Tree Generation for Cyber-physical systems: Automated Knowledge Graph Transformation Applied to Training Factory
 DA  - 2027-01-14, 14:00, Ravelijn 4336
 AU  - Erfan Nateghi
-ED  - Ömer Sayilir
+ED  - Ömer Sayilir (FMT)
 AB  - Fault trees are a standard way to analyze how small failures could lead to a full system failure, but building such fault trees by hand for modern cyber-physical systems can be very slow and error prone. The KG2FT pipeline creates these fault trees from a knowledge graph, containing the structure and the functionalities of a system. This knowledge graph is extracted from MBSE models. This pipeline had only been tested on small examples. In this thesis, we applied the KG2FT pipeline to a Fischertechnik Training Factory, which is a modular factory with five stations controlled by one PLC. Then we improved the pipeline according to the limitations that were found.\nThe first step was to compare the modeling approaches (Arcadia, SysMLv2, SysMLv1, and AADL) using eight criteria derived from the literature and needs of the pipeline. Then we modeled the factory using the two highest-scoring ones, Arcadia (Capella as its tool) and SysMLv2. After modeling, Capella was selected as the primary framework. Three problems arose while validating the generated fault trees. The first was that producers of the same resource type were treated as redundant even when the consumer needed all of them. The second was that dependencies that do not transfer a resource could not be expressed. The third is that the capabilities of different operating modes appeared as redundancies. We addressed these with ontology extensions, together with a SysML v2 adapter, channel failures as basic events, and a BDD-based minimal cut set computation.\nEach result was validated with an indirect procedure, which consists of minimal cut set check, a model coverage check, completeness check and, for uncertain cases, tests on the physical factory. Adding Ports to the ontology to find the real redundancies removed most of the false redundancies. The new Enable relations added the missing capabilities to the main fault tree. The operating modes fixed the remaining false redundancies by separating each operating mode into a fault tree specifically for a configuration of modes. Additionally, in real-world systems, the models might be from separate sources. To support this, we added a feature to merge these models into the same knowledge graph. The results show that KG2FT can be applied to a real industrial demonstrator, now that the modeling vocabulary is rich enough to express the redundancies and dependencies of a system.
 ER  - 
 
 TY  - ADVS
 DA  - 2027-01-21, Carré 3H
-ED  - 
 ER  - 
 
 TY  - ADVS
 DA  - 2027-01-28, Carré 3C
-ED  - 
 ER  - 
 
