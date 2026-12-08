@@ -86,3 +86,171 @@ ED  - Mohsen Safari (FMT)
 TI  - History-based Specification and Verification of Java Collections
 AB  - In this feasibility study we discuss reasoning about the correctness of Java interfaces using histories, with a particular application to Java's Collection interface. We introduce a new specification method (in the KeY theorem prover) using histories, that record method invocations and their parameters on an interface. We outline the challenges of proving client code correct with respect to arbitrary implementations, and describe a practical specification and verification effort of part of the Collection interface using KeY.\n(This is an extended version of the talk given at iFM2020.) Joint work with: Jinting Bian, Frank de Boer, Stijn de Gouw
 ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-01-14, 15:45, Online
+AU  - Vladislavs Svarnovics
+A2  - Eduardo Lalla-Ruiz (BMS-IEMS) + Yeray Barrios Fleitas (FMT)
+C1  - Master Student
+ED  - Mohsen Safari (FMT)
+TI  - Group Algorithms for Effective Group Formation
+AB  - This work is dedicated to investigating and implementing grouping algorithms according to Zheng et. al paper. The implementation of the algorithms is presented as an interactive web-application.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-01-28, 15:45, Online
+AU  - Vadim Zaytsev (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Towards Bug-Free Compilers
+AB  - A compiler is one of the most crucial pieces of system software that software developers have on their computer. Any defect, any malfunctioning of it, any inconvenience caused by it, immediately leads to a spike of uncertainty in the solution domain, and thus results in a lasting drop of productivity. Many of these defects and inconveniences can be eliminated by treating them as research challenges. This talk will focus on a couple of concrete examples of such challenges and on promising methods of tackling them.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-02-04, 15:45, Online
+AU  - Julius Adelt (WWU Münster)
+A2  - Paula Herber (FMT + WWU Münster)
+ED  - Mohsen Safari (FMT)
+TI  - Verifying intelligent cyber-physical systems with the interactive theorem prover KeYmaera X
+AB  - Hybrid systems are increasingly used in dynamic environments, and have to make safety-critical decisions autonomously. Machine learning is a powerful technique to make such decisions. For example, reinforcement learning can be used to learn controllers that outperform manually designed controllers in highly dynamic or uncertain environments. However, the learning process and the resulting controllers often impede system verification, as their behavior is hard to predict. To formally guarantee safety properties, a formal description is required, which is often not available in industrial design processes and hard to obtain for unpredictable machine learning components. In this talk, we present our current work on the semi-automatic deductive verification of intelligent hybrid systems. To support industrial design processes, we target the widely used modeling language Simulink together with its Reinforcement Learning Toolbox. To support deductive formal verification, we propose to use and extend our existing framework for the service-oriented verification of hybrid systems that are modeled in Simulink. The framework enables the automated transformation of Simulink models or services into differential dynamic logic and formal verification with the interactive theorem prover KeYmaera X.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-02-11, 15:45, Online
+AU  - Ansgar Fehnker (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Detecting and Addressing Software Design Problems in Novice Programs
+AB  - Many novice programmers are able to write code that solves a given problem, but they struggled to write code that adheres to basic principles of good application design. Their programs will contain several design smells which indicate a lack of understanding of how to structure code. This applies in particular to degrees in which programming, and by extension software design, is only a small part of the curriculum.\nThis talk will introduce the platform Atelier which was developed to support teaching assistants in programming courses in an engineering degree. Its focus is the interaction between students and teaching assistants and enables the teaching team and students to share and discuss code. Additional tool support is given to the teaching team by automatically identifying problematic design and assessing how far students are progressing towards the learning outcomes.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-02-25, 15:45, Online
+AU  - Bram Kohlen (FMT)
+A2  - Marieke Huisman (FMT) + Arnd Hartmanns (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Parameter Synthesis and Verifying Probabilistic Verification
+AB  - In many systems, we have to deal with randomness. In case of communication between two computers for example, there may be a certain positive probability that a message is lost every time one is sent. To verify such systems we need to model these probabilities as well. Often, this is done using the Markov Decision Process (MDP), which models decision making under uncertainty. Furthermore, timing often plays an important role in lots of systems. The communication between two computers may time out if a message is not received after a certain amount of time. Therefore, the Probabilistic Timed Automaton has been introduced, which extends the MDP by adding clocks. We can already check if some MDP or PTA satisfies a certain specification, but for the MDP it is also possible to find probability distributions such that the specification is satisfied. This is called Parameter Synthesis. This raises the question whether this is also possible for the PTA.\nIn this talk, I, Bram Kohlen, will tell a little bit about myself as I only recently joined the team. I will then proceed to talk about my Master's Thesis, which was about Parameter Synthesis in PTAs. Last of all, I will introduce the main task during my PhD, which is the verification of the underlying algorithms to do this probabilistic verification, for which Isabelle/HOL will be used. In other words, it's about verifying the verifiers. We can then use Isabelle's Code Generator to generate algorithms that care correct by construction. Since the topic is quite theoretical, I aimed to visualize as much as possible and I decided skim over the parts that don't allow for good visualizations. So those who are having vacation should not feel disheartened to join if you are thinking about doing so, I have thought about you.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-03-04, 15:45, Online
+AU  - Simon Bliudze (INRIA Lille – Nord Europe and École Polytechnique)
+ED  - Mohsen Safari (FMT)
+TI  - Correctness by Construction: Design of Concurrent Software and Systems Using BIP
+AB  - Modern software systems are inherently concurrent.  They consist of components running simultaneously and sharing access to resources provided by the execution platform.  The intrinsic concurrent nature of such interactions is the root cause of the sheer complexity of the resulting software, which becomes exponential in the number of software components.  This makes wholistic a posteriori correctness verification extremely difficult.  An alternative approach consists in ensuring correctness by construction.  The Rigorous System Design approach enforces multiple levels of separation of concerns.  It relies on a sequence of semantics-preserving transformations to obtain an implementation of the system from a high-level model, while preserving all the properties established along the way.\nIn the first part of this talk, I will present the BIP (Behaviour-Interaction-Priority) framework and an approach we have developed for the design of correct-by-construction high-level behavioural models for nanosatellite On-Board Software (OBSW).  In the second part of the talk, I will discuss the challenges of adapting this approach to general-purpose software, briefly presenting the JavaBIP variation of the BIP framework, highlighting some key differences between BIP and JavaBIP.  One key difference is that, instead of generating source code from the BIP model, we use annotations to associate such a model to existing Java code.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-03-11, 15:45, Online
+AU  - Joost-Pieter Katoen (FMT + RWTH Aachen)
+ED  - Mohsen Safari (FMT)
+TI  - Quantitative Separation Logic
+AB  - We marry two seminal deductive program verification techniques: weakest pre-expectations (WPEs) and separation logic (SL). WPEs are a quantitative analogue of Dijkstra's weakest pre- conditions used to reason about probabilistic effects such as coin flipping. SL enables logical reasoning about pointer programs and can deal with aliasing, memory leaks, null pointer dereferencing etc. We show that WPEs and SL can be combined in a natural and elegant way. The resulting quantitative separation logic (QSL) employs real-valued quantities instead of Boolean predicates and lifts the key SL connectives, separating conjunction and separating implication, from predicates to quantities. We will argue that QSL conservatively extends both WPEs and SL. QSL’s wp-calculus is shown to be sound w.r.t. a simple operational semantics based on Markov decision processes, and preserves the frame rule, the key principle in SL enabling local reasoning about heaps. QSL enables reasoning about quantities such as the probability of terminating with an empty heap, the expected length of a list returned by a lossy list reversal algorithm, or the expected length of a path from the root to a leaf in randomised meldable heaps. QSL thus enables to reason about probabilistic programs mutating dynamic data structures in a compositional way purely at the source-code level.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-03-18, 15:45, Online
+AU  - Milo Cesar (MSc CS)
+A2  - Marieke Huisman (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Increasing application security with TypeScript
+AB  - Many web-apps are written in JavaScript, both front-end applications as well as back-end applications. The widespread use of JavaScript in addition to the ability to create unity between your front- and back-end make it seem like the perfect choice for these types of applications. There is however one glaring language feature missing from JavaScript - Typings. JavaScripts untyped nature has often lead to problems which could have easily been prevented by static type-checking. TypeScript fills this void, it extends upon- and compiles back into JavaScript.\nDuring the last 10 weeks I converted a JavaScript project to TypeScript to check what security benefits could be gained by this transition.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-03-25, 15:45, Online
+AU  - Sophie Lathouwers (FMT)
+A2  - Marieke Huisman (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - What specifications do deductive verifiers need?
+AB  - Deductive verifiers need a lot of annotations to prove the correctness of a program. These are typically written by the user, resulting in the infamous "specification bottleneck". Many techniques have been proposed over the years the reduce this burden but their impact on the overall verification process is still unclear. In this talk I'll discuss my most recent work that tries to clarify this by starting with the question "What specifications do we actually need?". I'll present a taxonomy that categorises specifications based on what they are used for. Moreover, I used this taxonomy to categorise specifications in a large data set of 11k+ program lines, based on KeY, Krakatoa, OpenJML, VerCors and Verifast examples . I'll present some of the conclusions based on this analysis. For example, some tools can accurately infer null check <code>(!= null)</code> specifications, but what is the impact on the overall verification process? And how important are quantifiers or exceptional postconditions?
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-01, 15:45, Online
+AU  - Matthias Volk (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Dynamic fault tree analysis by model checking techniques
+AB  - In this talk, I will shortly introduce myself and the research on dynamic fault trees I have been doing so far. Fault trees are a prominent model in reliability analysis and widely used in industry. Dynamic fault trees (DFTs) extend the classical (static) fault trees with additional gates allowing to model more complex behavior such as spare management, ordered failures and functional dependencies. I will present an analysis approach for DFTs based on probabilistic model checking. The DFT is translated into a continuous-time Markov chain (CTMC) and can then be analyzed with respect to a broad range of measures. Several optimizations are used throughout this translation to mitigate the state-space explosion problem. These optimizations exploit the DFT structure, for instance symmetries and irrelevant failures. Our evaluation shows that using the optimized translation, twice as many DFTs from the FFORT benchmark collection can be solved compared to a naive approach.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-08, 15:45, Online
+AU  - Steven Monteiro + Erikas Sokolovas + Ellen Wittingen (BSc TCS Design Project)
+A2  - Marieke Huisman (FMT) + Tom van Dijk (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - IntelliJML - JML support in IntelliJ IDEA for the Software Systems module
+AB  - The Java Modeling Language (JML) is a specification language that is used to specify intended behavior of Java programs. Up to the academic year 2018-2019, JML was included in the curriculum of the Software Systems module as part of the Technical Computer Science bachelor. As a result of incompatible changes to software used within the module, a decision was reluctantly made to halt the teaching of JML. This project aims to allow JML to be reintroduced to Software Systems by creating an easy-to-use plugin for IntelliJ IDEA that provides support for modern Java versions. Features such as syntax, type, and semantic checking, as well as syntax highlighting and autocompletion are provided to aid students in writing JML specifications in a convenient manner.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-08, 16:00, Online
+AU  - Weiting Cai + Di Zhuang + Ruilin Yang (BSc TCS Design Project)
+A2  - Tom van Dijk (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - GUI for parity game research
+AB  - Our project is aimed at building a GUI interface that helps with parity game research. In particular, the project intends to help parity game researchers to see the dynamics of their algorithms reflected on a graph, to adjust the configurations of the parity game, and to export parity games. The framework will also be extendable such that other types of graph research can also make use of it.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-08, 16:15, Online
+AU  - Neil Kichler + Rifqi Adlan Apriyadi + Mart de Roos + Max Resing (BSc TCS Design Project)
+A2  - Ernst Moritz Hahn (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Interactive solver for polynomial inequations using interval arithmetics
+AB  - A big issue in mathematics is uncertainty, a quantitative estimation of errors. Interval arithmetic is one of the mathematical tools to eliminate uncertainty and to draw mathematically sound conclusions. The project focuses on the visual support of solving polynomial inequations using interval arithmetic.\nIn interval arithmetic, the variables of polynomial inequations are representative for intervals with well-defined boundaries. The parameter space is then divided into regions, which can be split into finer subregions. The inequation can be evaluated for the boundaries of the subregions to determine whether a given inequation holds true, false or undecided for specific boundaries.\nThe software we worked on is an interactive solver for polynomial ineqations using interval arithmetic. To increase the usability, the program also supports boolean operations with ternary logic. The software can be used to visualize specific refinement strategies or even develop new ones. Moreover, it helps to understand interval arithmetic.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-09, 15:45, Online
+AU  - Liang Zhang + Shikuan Li + Zihan Wang (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - tourPlanner
+AB  - The aim of this project is to design and implement an android app to help our customers to plan, share, discuss and vote for the trip.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-09, 16:00, Online
+AU  - Ruben Hessels + Jaap Meerhof + Jochem Groot-Roessink + Remco van Dijk (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT) + Sten Roemaat (BMS Teaching Academy)
+ED  - Mohsen Safari (FMT)
+TI  - UT-GO! - Location-based AR game
+AB  - This paper covers the design process behind UT-GO!, a location-based Augmented Reality (AR) game that's being developed for the FMT group at the University of Twente. The main goal of this project is to connect new students with each other and the campus. This is being done because many study associations and faculties within the UT have determined that the integration of new students, especially internationals, has to be improved. To achieve this, our game connects students using team-based, competitive game play. Furthermore, it integrates students with life on campus using different, mystery themed, story lines.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-09, 16:15, Online
+AU  - Adarsh Denga + Stijn Broekhuis + Matthias Sleurink + Geronimo Wolf + Frans de Boer (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Interactive Gamified Student Portfolio
+AB  - Our Canvas plugin introduces a measure of gamification to allow students to track their progress by way of badges and titles granted to them throughout their study and also encourages them to perform better to upgrade/get better badges. This will also be a portal where teachers can assign these badges to students and perform other administrative tasks regarding the badges and titles.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-09, 16:30, Online
+AU  - Aida Enache + Cristian Anghel + Denis Arva + Laurentiu Birton + Radu Basaraba (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Team-Based Learning Application
+AB  - For the University of Twente as an adopter of the Twente Educational Model, teams, collaboration and independence are the key elements in a study programme. The Team-Based Learning (TBL) methodology is a highly structured form of small-group learning which is gaining a lot of popularity recently through evidence and positive results. The core of TBL is designed around collaborative work and makes students responsible for their own learning process and therefore UT teachers want to apply TBL in their classes. Having a digital TBL platform integrated within the existing platform (Canvas) is needed, which is exactly what our project offers.
+ER  - 
+
+

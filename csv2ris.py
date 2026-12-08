@@ -160,7 +160,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 
 			# print(f'[PORT] {row[0]} {row[1]}')
 			ris.write(f'TY  - ADVS\n')
-			ris.write(f'DS  - Ömer/Nhat’s spreadsheet\n')
+			ris.write(f'DS  - Nhat/Ömer’s spreadsheet\n')
 			ris.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
 			if row[9]:
 				ris.write(f'TI  - {row[9]}\n')
@@ -224,7 +224,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				chair = normalise_human('Mohsen Safari')
 
 			ris.write(f'TY  - ADVS\n')
-			ris.write(f'DS  - Nhat/Stefano’s archive spreadsheet\n')
+			ris.write(f'DS  - Stefano’s archive spreadsheet\n')
 			ris.write(f'DA  - {dt}\n')
 			print(f'[NOTE] {note}')
 			if note == "Student (supervised by Vadim)":
