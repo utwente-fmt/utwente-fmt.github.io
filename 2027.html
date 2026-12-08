@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <title>FMT Colloquium (2027)</title>
+    <style type="text/css" media="screen">
+      .header { text-align: center; }
+      .footer { text-align: right; font-style: italic; font-size: smaller; }
+      h1 { margin-top: -.9em; }
+      li .title { font-weight: bolder; }
+      h3 .title { font-style: italic; color: #AF362F; }
+      a:link, a:visited { color: #4893B7; text-decoration: none; }
+      body { background-color: #f0f1f2; font-family: Arial, Helvetica, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <a href="http://fmt.cs.utwente.nl/">
+        <img src="fmt.png" alt="Formal Methods and Tools" title="Formal Methods and Tools research group of the University of Twente">
+      </a>
+      <h1>FMT Colloquium</h1>
+      <h2>
+        <a href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">
+          Upcoming
+        </a>
+         — <a href="2023.html">2023</a> — <a href="2024.html">2024</a> — <a href="2025.html">2025</a> — <a href="2026.html">2026</a> — <a href="2027.html">2027</a>
+    </div>
+    <h2>
+      List of presentations (1) in 2027 (latest first)
+    </h2>
+    <hr>
+    <h3>☐☐☐■☐ <span class="title">Fault Tree Generation for Cyber-physical systems: Automated Knowledge Graph Transformation Applied to Training Factory</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2027-01-14, 14:00, Ravelijn 4336</li>
+<li><span class="title">Speaker</span>: Erfan Nateghi</li>
+<li><span class="title">Chair</span>: <a href="https://people.utwente.nl/o.f.sayilir">Ömer Sayilir</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Fault trees are a standard way to analyze how small failures could lead to a full system failure, but building such fault trees by hand for modern cyber-physical systems can be very slow and error prone. The KG2FT pipeline creates these fault trees from a knowledge graph, containing the structure and the functionalities of a system. This knowledge graph is extracted from MBSE models. This pipeline had only been tested on small examples. In this thesis, we applied the KG2FT pipeline to a Fischertechnik Training Factory, which is a modular factory with five stations controlled by one PLC. Then we improved the pipeline according to the limitations that were found.<br><br>The first step was to compare the modeling approaches (Arcadia, SysMLv2, SysMLv1, and AADL) using eight criteria derived from the literature and needs of the pipeline. Then we modeled the factory using the two highest-scoring ones, Arcadia (Capella as its tool) and SysMLv2. After modeling, Capella was selected as the primary framework. Three problems arose while validating the generated fault trees. The first was that producers of the same resource type were treated as redundant even when the consumer needed all of them. The second was that dependencies that do not transfer a resource could not be expressed. The third is that the capabilities of different operating modes appeared as redundancies. We addressed these with ontology extensions, together with a SysML v2 adapter, channel failures as basic events, and a BDD-based minimal cut set computation.<br><br>Each result was validated with an indirect procedure, which consists of minimal cut set check, a model coverage check, completeness check and, for uncertain cases, tests on the physical factory. Adding Ports to the ontology to find the real redundancies removed most of the false redundancies. The new Enable relations added the missing capabilities to the main fault tree. The operating modes fixed the remaining false redundancies by separating each operating mode into a fault tree specifically for a configuration of modes. Additionally, in real-world systems, the models might be from separate sources. To support this, we added a feature to merge these models into the same knowledge graph. The results show that KG2FT can be applied to a real industrial demonstrator, now that the modeling vocabulary is rich enough to express the redundancies and dependencies of a system.
+</details></li>
+</ul>
+    <hr>
+    <div class="footer">
+      Page generated on 2026-12-08.
+      All material on this website is © by FMT Colloquium speakers unless stated otherwise.
+      <br>
+      The list is maintained by <a href="mailto:v.zaytsev@utwente.nl">Vadim Zaytsev</a>.
+    </div>
+  </body>
+</html>

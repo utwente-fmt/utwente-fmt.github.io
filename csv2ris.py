@@ -90,6 +90,11 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			# handled manually
 			continue
 
+		# NB: CURRENT
+		if row[0] in ('2027-01-07', '2027-01-21', '2027-01-28'):
+			# not yet ready for publication
+			continue
+
 		sup = ''
 		note = row[8]
 		# Milan's Capita Selecta student
