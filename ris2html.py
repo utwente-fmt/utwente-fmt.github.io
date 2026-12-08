@@ -134,6 +134,12 @@ for key in data:
 			materials.append('<summary>Bio</summary>')
 			materials.append(entry['C2'].replace('\\n', '<br><br>'))
 			materials.append('</details>')
+		if 'LK' in entry:
+			link = entry['LK']
+			materials.append('<details>')
+			materials.append('<summary>Link</summary>')
+			materials.append(f'<a href="{link}">{link}</a>')
+			materials.append('</details>')
 		if materials:
 			text.append(item('Materials', '\n'.join(materials)))
 		# comment out the next two lines when deploying HTML

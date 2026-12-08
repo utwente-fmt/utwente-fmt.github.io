@@ -5,6 +5,7 @@ TI  - From Reliability Block Diagrams to Quantitative Analysis
 AU  - Agus Viglianco
 ED  - Nhat Bui (FMT)
 AB  - Reliability Block Diagrams (RBDs) are a widely used formalism for modeling system reliability at a high level of abstraction. However, their informal nature limits the kinds of analyses that can be performed in a principled and automated way.\nIn this talk, I present a formal semantics for an extended class of RBDs, capturing both functional structure and dependency relations between components. The semantics is given in terms of Input/Output Stochastic Automata with urgency (IOSA), ensuring well-defined behavior through weak determinism.\nBuilding on this foundation, I introduce a translation into the JANI modeling language, enabling quantitative analysis using the Modest Toolset. This allows us to compute reliability metrics such as failure probabilities and expected time to failure.\nThe overall approach provides a systematic path from intuitive reliability models to formally analyzable stochastic systems.
+LK  - https://www.modestchecker.net
 ER  - 
 
 TY  - ADVS
@@ -253,4 +254,132 @@ TI  - Team-Based Learning Application
 AB  - For the University of Twente as an adopter of the Twente Educational Model, teams, collaboration and independence are the key elements in a study programme. The Team-Based Learning (TBL) methodology is a highly structured form of small-group learning which is gaining a lot of popularity recently through evidence and positive results. The core of TBL is designed around collaborative work and makes students responsible for their own learning process and therefore UT teachers want to apply TBL in their classes. Having a digital TBL platform integrated within the existing platform (Canvas) is needed, which is exactly what our project offers.
 ER  - 
 
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-15, 15:45, Online
+AU  - R. Hendriks + T. Krijnen + P. Smit + A. Stekelenburg + S. de Witte (BSc TCS Design Project)
+A2  - Arnd Hartmanns (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - A Modest IDE extension
+AB  - We developed an Integrated Development Environment (IDE) extension for the Modest Toolset. Modest is a modelling language that supports the modelling and verification of probabilistic timed and hybrid systems: timed automata, Markov chains and decision processes, stochastic hybrid systems, etc. The developed extension will make it easier to work with the Modest Toolset.Like other IDE extensions it will realise features such as syntax highlighting, brace matching, auto-completion, automatic indentation, and error highlighting when creating models, as well as a visual way to interact with the tools and work with their output. The extension consists of a language server and a Visual Studio Code (VSC) extension.
+LK  - https://www.modestchecker.net
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-15, 16:00, Online
+AU  - Triet Ngo + Yevhen Khavrona + Adrijus Prieskenis + Dylan Koldenhof + Robin Waterval (BSc TCS Design Project)
+A2  - Marieke Huisman (FMT) + Ömer Şakar (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Project Grading Tool
+AB  - Projects constitute an important element of formal education. They offer students the chance to apply theoretical knowledge on practice and collaborate with fellow students to solve interesting problems. Besides offering significant learning benefits, project work presents a lot of challenges to the teaching staff at UT. Grading projects requires considerable amounts of human resources and coordination efforts in order to maintain high quality of grading and provide helpful feedback.\nThe current practices and tools used for grading projects at UT do not scale well to the growing student population and become more and more inefficient and resource-demanding. Teachers and teaching assistants (TAs) have to cope with the arduous management of project grading, perform many activities manually and rely on tools not suitable for large-scale project grading. The application we’ve developed aims to solve these issues by integrating the entire grading process into a single flow within a single app. The flow starts with the app fetching project, submission and user data from Canvas, processing it and storing in the app’s database. Then, the app’s rubric builder helps teachers with creating a grading rubric for a project which TAs (and teachers) can grade by. Once it is time for projects to be graded, teachers can assign TAs to grade certain projects, either manually or randomly. A privilege-based system is used to restrict access to grading data only to the TAs that are involved in the grading process. To conclude the flow, the app can automatically submit grades to Canvas (if needed) and handle sending feedback to students: with the press of a button an email with a predefined body will be sent to the student containing the filled-in rubric. To aid teachers’ management and analysis, the application shows the progress of grading and allows exporting the grading data to an Excel file (which helps teachers with keeping archived records or running additional manual statistical analysis if deemed necessary).\nThe system has been tested with acting TAs and teachers and received positive feedback, thus we believe that it has the potential to greatly enhance the grading experience and make the process more transparent and efficient.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-15, 16:15, Online
+AU  - Ben Willemsen + Dion Ludjen + Jan van der Waal + Jurre van der Schaaf + Martijn Brattinga (BSc TCS Design Project)
+A2  - Tom van Dijk (FMT) + Marieke Huisman (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Sekhmet: Secure chatting during digital examination
+AB  - Partly due to Covid but also to avoid disturbances, it is desirable to have an alternative way of asking questions during digital exams, instead of having to walk through the room. For this, the application "Sekhmet" has been developed where students can chat with teachers. Besides, teachers can create announcements during the test, which can be read by all students. Users sign in to the system by UT single sign on, and it has a connection with Canvas to make it easy for course coordinators to setup exams and assign students and teachers to it.
+LK  - https://sekhmet.apps.utwente.nl/login.html
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-15, 16:30, Online
+AU  - Andrew Heath, Maten Voorberg, Platon Frolov, Jayanshi Tripathi (BSc TCS Design Project)
+A2  - Arend Rensink (FMT) + Tim Kemp (MSc CS)
+ED  - Mohsen Safari (FMT)
+TI  - A Diagramming Tool for Digital Testing
+AB  - The aim of this project was to design and implement a web application for drawing diagrams in digital examinations. The system should be extendable, reliable, intuitive, and user-friendly. An iterative, four-stage requirements gathering approach was taken for the product design. The final product can be deployed in examinations after further usability testing through tutorials.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-22, 15:45, Online
+AU  - Javier Ferreira Gonzalez (Saxion)
+ED  - Mohsen Safari (FMT)
+TI  - Enabling Embedded Intelligence – A vision of the research line of connected embedded systems at Saxion Ambient Intelligence research group
+AB  - The overarching focus of the Ambient Intelligence Connected Embedded Systems (AmI-CES) research line at Saxion University of Applied Sciences is to build up knowledge and experience in areas of embedded software and algorithms, hardware platforms, communication interfaces, sensor technologies as well as general engineering methodologies, tools, and frameworks that will enable quick prototyping as well as enabling translation of feasibility studies (TRL 4) into fully featured systems (higher TRLs 6-7). Paying special focus on embedded intelligence and distributed applications to enable the proliferation of embedded edge intelligent applications.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-04-29, 15:45, Online
+AU  - Gloria Gallego Jiménez (International University La Rioja of Education)
+ED  - Mohsen Safari (FMT)
+TI  - Universal Design Learning in Module 4 (Academic Skills)
+AB  - The concept of universal design (UD) comes from architectural design of buildings that offer access for all who enter them. In Education, the concept is the Universal Design Learning (UDL) framework provides guidance for creating flexible curricula and instructional environments, and for using technology to maximize success for all students. The UDL perspective could be suitable for module 4: "Academic skills". UDL creates a learning culture in which diversity is accepted and embraced, and where all students are encouraged to learn and demonstrate their knowledge in a variety of ways.
+LK  - https://udlguidelines.cast.org
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-05-06, 15:45, Online
+AU  - Peter Lammich (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - The Isabelle Refinement Framework
+AB  - In this talk, we give an overview of the Isabelle Refinement Framework, a framework to verify software with the interactive theorem prover Isabelle/HOL, using a stepwise refinement approach. It's combination of stepwise refinement to structure the proof, powerful automation for canonical but tedious proofs, and interactive proving for the complicated parts of the proof allow for the verification of complex algorithms and software.
+LK  - https://isabelle.in.tum.de
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-05-20, 15:45, Online
+AU  - Robert Deckers (VU)
+A2  - Patricia Lago (VU)
+ED  - Mohsen Safari (FMT)
+TI  - From machines to people: History, Present, and Future of Software Development, and a little bit of how to get there
+AB  - The history of software development is dominated by the computer. Developers have been serving the machine, and their activities are focused on creating executables for user functionality. This paradigm is an important cause of today’s software problems like insufficient quality and inefficient development processes. Software realization should focus more on people instead of on machines. Development tools and methods must support human expertise and cooperation, by enabling people to use their own language, and enabling the integration of their knowledge. This vision seems far away from today’s practice, but some techniques and principles are turning the wheel. This presentation will focus on explaining the vision and at the end introduce the relevant research questions and preliminary results of the ongoing PhD project that is centred around the vision.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-05-27, 15:45, Online
+AU  - Djurre van der Wal (FMT)
+A2  - Mariëlle Stoelinga (FMT) + Arend Rensink (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - On the Analysis of Railway System Designs Using Formal Models
+AB  - Formal models are well-suited for the analysis of railway signalling systems, to which very high safety standards apply. However, obtaining formal models from traditional, textual specifications must be done manually, which is laborious and error-prone. For this reason, among others, railway engineers are making organized efforts to switch to standardized semi-formal languages.\nIn my talk, I will discuss how I and others are working on extracting the benefits to the application of formal methods from EULYNX, a specific semi-formal language, at the behest of ProRail and Deutsche Bahn. Our activities range from interpreting SysML diagrams to automatically testing a third-party simulator, but our approach centers around converting specifications that are expressed in EULYNX to models that are expressed in the mCRL2 language, which is completely formal and accompanied by an advanced analysis tool set. We use the mCRL2 models for two purposes, requirement verification (supported by the tool set) and model-based testing (not truly supported by the tool set yet); this way, we ensure that results from the two methods can be compared. We are currently in the advanced prototype stage of our project.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-06-03, 15:45, Online
+AU  - Lisandro Jimenez-Roa (FMT)
+A2  - Mariëlle Stoelinga (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Growing fault trees from data via multi-objective genetic algorithms
+AB  - Fault Tree Analysis (FTA) is a popular method in reliability engineering for evaluating systems with complex relationships, and allows for the computation of system-level metrics, root cause analysis, and decision support in system design and maintenance. Nevertheless, one of the drawbacks of FTA is the manual construction and validation of the model, which involves several iterations among experts, making the model prone to biases and ignoring complex or hidden relationships.\nIn this presentation, I will show some of our latest results and insights in this direction, where from a big data analytics perspective, we address the main question of how to automatically create an efficient fault tree structure from data. Our current results involve the implementation of a multi-objective genetic algorithms based on the Non-dominated Sorting Genetic Algorithm (NSGA-II) and the Crowding Sorting Distance. In addition, I will show some examples using existing Fault Trees in the literature. At the end, I will briefly conclude with the main results obtained so far and the limitations of the method.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-06-10, 15:45, Online
+AU  - Remco Abraham (MSc CS Final Project)
+A2  - Tom van Dijk (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Symbolic LTL Reactive Synthesis
+AB  - Synthesis is a technique to arrive at provably correct systems by constructing them directly from their specification. We consider the synthesis of reactive systems, which are systems that continuously "react" to events in their environment (e.g. communication protocols, embedded controllers etc.). Unfortunately, reactive synthesis suffers from scalability issues due to the state space explosion problem. Symbolic techniques using binary decision diagrams can be used to improve this scalability. We investigate one symbolic approach in a new prototypical tool Otus and compare it against the current state of the art.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-06-17, 15:45, Online
+AU  - Tom van Dijk (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Recursive tangle learning and beyond
+AB  - In this talk, I present the basic tangle learning algorithm (CAV18), which is defeated by the Two Binary Counters parity game (GandALF19). I then present the recursive tangle learning algorithm and a different parity game that defeats recursive tangle learning. I then present the distraction-free tangle learning algorithm, which is my current focus.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-07-01, 15:45, Online
+AU  - Burcu Kulahcioglu Ozkan (TU Delft)
+ED  - Mohsen Safari (FMT)
+TI  - Testing Distributed Systems
+AB  - Almost all applications we use today run on top of a large-scale distributed system. These distributed systems provide certain guarantees to the application developers, e.g., some transactional isolation guarantees. However, it is difficult to design and implement distributed systems correctly to meet their guarantees. They are error-prone since the developers have to reason about a large number of possible event interleaving’s due to asynchronous message-based communication, arbitrary message delays, message losses, network partitions, and process failures. Testing methods for distributed systems aim at finding errors by exploring the space of event interleaving’s and failures. In this talk, I will briefly introduce the questions in this domain and go over the key ideas in our recent methods for efficient testing of distributed systems.
+ER  - 
 

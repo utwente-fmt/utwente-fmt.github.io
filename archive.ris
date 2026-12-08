@@ -1352,6 +1352,7 @@ DA  - 2021-09-02, Zilverling 4070
 TI  - Teaching Software Verification using Snap! Joint work with Raúl Monti
 AU  - Marieke Huisman (FMT)
 AB  - With the progress in deductive program verification research, new tools and techniques have become available to reason about non-trivial programs written in widely-used programming languages. However, deductive program verification remains an activity for experts, with ample experience in programming, specification and verification. We would like to change this situation, by developing program verification techniques that are available to a larger audience. Therefore, in this presentation, we show how we developed program verification support for Snap!. Snap! is a visual programming language, aiming in particular at high school students. We support both static and dynamic verification of Snap! programs. Moreover, we also outline how program verification in Snap! could be introduced to high school students in a classroom situation.
+ED  - Stefano Nicoletti (FMT)
 C1  - Full Professor (University of Twente)
 ER  - 
 
@@ -1359,9 +1360,10 @@ TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2021-09-16, Zilverling 4070
 TI  - Circuit Composition in Haskell using Category Theory
-AU  - Pieter Staal
+AU  - Pieter Staal (MSc EmSys Capita Selecta)
 AB  - Composing electronic circuits by connecting their open terminals is a very intuitive process. It turns out this intuitive process can be formalized through some complex constructions in category theory. To gain a better understanding of this formalism a Haskell implementation was constructed. This talk will show that there are good reasons to take such a roundabout approach of formalizing a process via category theory.
 A2  - Vadim Zaytsev (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1370,6 +1372,7 @@ DA  - 2021-09-23, Zilverling 4070
 TI  - Software Verification with Lean
 AU  - Bob Rubbens (FMT) + Ömer Şakar (FMT) + Lukas Armborst (FMT)
 AB  - At the end of last year, we took the LoVe (Logical Verification) course at the VU Amsterdam. The course covered the basics of interactive theorem proving, using the Lean prover. We finished the course with a project of our choice. In this colloquium, we give a quick impression of our projects. Bob's Project: Proving lemmas over a small imperative language with pointers Lukas' Project: Complementing a VerCors verification: proving some lemmas that were not yet proved in VerCors, and re-verifying some of the methods. Ömer's project: Proving consistency for Axioms over Maps. The VerCors tool uses an axiomatic Map definition, consisting of a map definition and axioms over it. This project attempts to prove the map axioms correct.
+ED  - Stefano Nicoletti (FMT)
 C1  - PhD Students
 ER  - 
 
@@ -1379,6 +1382,7 @@ DA  - 2021-09-30, Zilverling 4070
 TI  - Contract-based Verification of Hybrid Simulink Models with Differential Dynamic Logic
 AU  - Paula Herber (FMT + WWU Münster)
 AB  - Cyber-physical systems, where digital components interact with a physical environment, are ubiquitous in our everyday lives. Digital devices assist our households, monitor our health, and support our transportation in airplanes, trains, or cars. While the complexity of cyber-physical systems is steadily increasing, a failure in such systems can have serious consequences. Model-driven development provides an approach to cope with the increasing complexity, but has the serious drawback that industrially used modeling languages, such as Matlab/Simulink, have only informally defined semantics. To overcome this problem, we propose to precisely capture the semantics of hybrid Simulink models with an automated transformation into the formally well-defined differential dynamic logic (dL). Our transformation enables us to formally verify crucial safety properties of hybrid Simulink models with the interactive theorem prover KeYmaera X. KeYmaera X enables deductive reasoning and thus has the potential to scale well even for larger systems. However, the interactive verification with KeYmaera X is still expensive in terms of manual effort and required expertise. To reduce the verification effort, we propose to define hybrid contracts, which enable compositional verification, but still have to be defined manually. In this talk, I will summarize our transformation from Simulink to dL, hybrid contracts for compositional verification, and then discuss the idea of using hybrid contract patterns to ease the interactive verification of cyber-physical systems with KeYmaera X.
+ED  - Stefano Nicoletti (FMT)
 C2  - Head of the Embedded Systems Group (WWU Münster) and part-time Professor at FMT
 ER  - 
 
@@ -1389,6 +1393,7 @@ TI  - Analysis of MDP algorithms of planning and model checking
 AU  - Ivan Hop (MSc CS Capita Selecta)
 AB  - Markov Decision Processes (MDP) are used for planning problems and model checking. For MDPs there are many algorithms however these algorithms are spread out over different papers with each a different presentation. In this presentation we present a collection of reachability probability algorithms. We explain the algorithms in a unified way and present an overview of the current state of research regarding the performance and precision guarantees of the algorithms.
 A2  - Arnd Hartmanns (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1398,6 +1403,7 @@ TI  - Efficient External Memory Algorithms for Binary Decision Diagram Manipulat
 AU  - Steffan Sølvsten (Aarhus University)
 AB  - We follow up on the idea of Lars Arge to rephrase the Reduce and Apply procedures of Binary Decision Diagrams (BDDs) as iterative I/O-efficient algorithms. We identify multiple avenues to simplify and improve the performance of his proposed algorithms. Furthermore, we extend the technique to other common BDD operations, many of which are not derivable using Apply operations alone, and we provide asymptotic improvements for the procedures that can be derived using Apply. These algorithms are implemented in a new BDD package, named Adiar. We see very promising results when comparing the performance of Adiar with conventional BDD packages that use recursive depth-first algorithms. For instances larger than 9.5 GiB, our algorithms, in parts using the disk, are 1.47 to 3.7 times slower compared to CUDD and Sylvan, exclusively using main memory. Yet, our proposed techniques can obtain this performance at a fraction of the main memory needed by both other packages to function. Furthermore, with Adiar we can manipulate BDDs that outgrow main memory and so surpass the limits of other BDD packages.
 A2  - Jaco van de Pol (Aarhus University)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1406,6 +1412,7 @@ DA  - 2021-10-14, Zilverling 4070
 TI  - Attack time analysis of attack trees via integer linear programming
 AU  - Milan Lopuhaä-Zwakenberg (FMT)
 AB  - Attack trees (ATs) are a flexible and well-established method of mapping a system's vulnerability against an adversary. An important metric of ATs is min time, the minimum amount of time an adversary needs to compromise the system. Unfortunately, no efficient method to calculate min time exists. In this talk, I will introduce two powerful tools to help calculate min time. First, I show how min time can be found using a novel method based on integer linear programming. Second, I show how modular analysis can split up the calculation into smaller sub-problems, considerably shortening computation time.
+ED  - Stefano Nicoletti (FMT)
 C1  - Postdoc, University of Twente
 ER  - 
 
@@ -1415,6 +1422,7 @@ DA  - 2021-10-21, Zilverling 4070
 TI  - Compiler evolution by in situ incremental lowering
 AU  - Darius Blasband (Raincode)
 AB  - Intermediate representations are common in compiler architectures, as a way of reducing the complexity of the various passes that make these excessively complex pieces of software. This lecture describes the gradual introduction of such an intermediate representation in the YAFL compiler, which was originally designed as a straight syntax-to-output translator, without internal representation of any sort, but where evolutions in the language have made such a primitive approach less and less viable over time.
+ED  - Stefano Nicoletti (FMT)
 C1  - CEO Raincode
 ER  - 
 
@@ -1424,6 +1432,7 @@ DA  - 2021-10-28, Zilverling 4070
 TI  - Your Pythonicity May Vary
 AU  - Aamir Farooq (BSc TCS Research Project) + Vadim Zaytsev (FMT)
 AB  - The popularity of Python can be at least partially attributed to the concept of pythonicity, loosely defined as a combination of good practices accepted within the community. Despite the popularity of both Python itself and the pythonicity of code written in it, this concept has not been studied that well, and the first attempts to define it formally are rather recent. In a recently defended final project paper that received the Best Paper Award at 35TScIT, next steps in exploring this topic were taken by conducting an independent literature review in order to create a catalogue of pythonic idioms, reproduce the results of a recent paper on the usage of pythonic idioms, perform an external direct replication of it by reusing the same open source toolset and dataset, and extend the body of knowledge by also analysing how the use of pythonic idioms evolve over time in open source codebases. The result was reworked into a peer-reviewed paper which was accepted at the International Conference on Software Language Engineering, and presented on 17 October 2021. A corresponding artefact was evaluated and accepted, granting Evaluated and Reproduced badges by ACM. In this colloquium presentation, we explain the details of the project, motivate its contents and sketch possible future research direction in the domain of coding traditions.
+ED  - Stefano Nicoletti (FMT)
 C2  - UT TCS BSc student & UT FMT associate professor
 ER  - 
 
@@ -1434,6 +1443,7 @@ TI  - Using an API for GROOVE in different use cases
 AU  - Dennis Aanstroot (MSc CS Final Project)
 AB  - This study describes an API for a general purpose graph transformation tool set that uses Graph Rewriter, a technique where simple labeled graphs are transformed using transformation rules. The aim of the study is to make the Graph Rewriter interoperable with other system, so these other system can benefit from the complex logic the tool set provides. This study finds requirements for the API and creates an API design that meets those requirements. In order to verify the newly created API, three use cases are worked out to check out the usefulness of the API. The use cases are different in nature, to test the usefulness in different scenarios.
 A2  - Arnd Hartmanns (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1442,6 +1452,7 @@ DA  - 2021-11-09, Zilverling 4070
 TI  - Pyxis: developing an online feedback tool for schools
 AU  - Nicolien Boekhoudt + Manolya Nur Kara + Eliza Stel + Damian Verheijen (BSc TCS Design Project)
 AB  - The mathematics department of Lyceum de Grundel currently uses a paper feedback system, however this system is too time-consuming. With the current system pupils give themselves a score of either red, orange, yellow or green on how well they understand a subject and their work ethic. This system has already proven useful, as it allows pupils to give themselves feedback and see their progress over time, and pupils can see the feedback a teacher gave them. By keeping track of their progress pupils gain more autonomy in their learning and can easily show the teacher what they have learned. However, for the teachers this means that they need to go by every pupil individually to see their feedback. Therefore the head of the mathematics department has requested a digital tool that could replace the paper method and would be easy and quick in use, while still keeping the good parts of the current feedback system. To accomplish this goal we created a website with a connected database where users can login and fill in their feedback. We set weekly goals and kept contact with the client to ensure the website fit the requirements. The mathematics teachers of de Grundel tested the system and were given test scenarios they could follow and a survey in which they could explain what they thought of the website and what should be improved. Here we found that all teachers were enthusiastic about the website, although there are still some improvements to be made, which were mainly extra functionalities the site could have to be more useful. The most urgent improvements have been made. In the future, the other improvements will be made and the website will be put on the school’s server.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1450,6 +1461,7 @@ DA  - 2021-11-10, Zilverling 4070
 TI  - Esports Team Twente Dashboard: An esports replay analysis web app
 AU  - Aamir Farooq + Julian Navarro di Pasquale + and Andrei Raureanu (BSc TCS Design Project)
 AB  - Esports Team Twente is one of the official student teams at the University of Twente. They deal with competitive gaming, also known as esports, with teams for various games that compete in tournaments. They also deal with esports research and data analysis for video games. Currently, their state of the art is made up of various standalone Python scripts that you can run on game replays and get statistics for them or heatmaps. Unfortunately, this isn't very intuitive, and it requires some prerequisite knowledge from coaches or players to run these scrips. Furthermore, the way they can view these statistics is through the command line which doesn't display information in a neat and tidy way. For this Bachelor graduation design project, we have proposed and implemented a web app based dashboard with a backend that allows for easy data analysis pipeline. This dashboard can be used for team bookkeeping, viewing match history along with statistics displayed in a user-friendly manner and the ability to upload match replays that will get processed through data analysis scripts for automatic logging. In this colloquium presentation we explain our design and implementation process of the project using modern development methods and tools.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1458,6 +1470,7 @@ DA  - 2021-11-11, Zilverling 4070
 TI  - Model-based Safety and Security Co-analysis: Survey and Identification of Gaps
 AU  - Christina Kolb
 AB  - In this talk, we present our recent submitted survey paper on the state-of-the-art on model-based formalisms for safety and security analysis, where safety refers to the absence of unintended failures, and  security absence of malicious attacks. We present some of the model-based formalisms of this paper, comparing their modeling principles, the interaction between safety and security, and analysis methods. In each formalism, we model the classical Locked Door Example where possible. Our key finding is that the exact nature of safety-security interaction is still ill-understood. Existing formalisms merge previous safety and security formalisms, without introducing specific constructs to model safety-security interactions, or metrics to analyze trade offs.
+ED  - Stefano Nicoletti (FMT)
 C1  - Researcher (University of Twente)
 ER  - 
 
@@ -1467,6 +1480,7 @@ DA  - 2021-11-18, Zilverling 4070
 TI  - BFL: A Logic to Reason about Fault Trees
 AU  - Stefano Nicoletti (FMT)
 AB  - Our self-driving cars, power plants, and transportation systems must operate in a safe and reliable way. Risk assessment is a key activity to identify, analyze an prioritize the risk in a system, and come up with (cost-)effective countermeasures. Fault trees (FTs) are a widespread formalism used to support risk assessment and fault tree analysis (FTA) is applied to many safety-critical systems: their use is required - for instance - by the Federal Aviation Authority (FAA) and the Nuclear Regulatory Commission (NRC). In spite of their popularity, FTs lack a systematic way to formulate powerful yet understandable analysis queries. In this talk, we discuss a solution for this gap by presenting BFL, a Boolean logic to reason about FTs.
+ED  - Stefano Nicoletti (FMT)
 C1  - PhD Candidate (University of Twente)
 ER  - 
 
@@ -1476,6 +1490,7 @@ DA  - 2021-11-25, Zilverling 4070
 TI  - On the Modeling and Verification of Collective and Cooperative Systems
 AU  - Alessandro Aldini (University of Urbino)
 AB  - The formal description and verification of large networks of cooperative and interacting agents is made difficult by the interplay of several different behavioral patterns, models of communication, scalability issues. In this lecture, we will explore the functionalities and the expressiveness of a general-purpose process algebraic framework for the specification and model checking based analysis of collective and cooperative systems. The proposed syntactic and semantic schemes are general enough to be adapted with small modifications to heterogeneous application domains, including, e.g., crowdsourcing systems and trustworthy networks.
+ED  - Stefano Nicoletti (FMT)
 C2  - Associate Professor in Computer Science, University of Urbino, Italy
 ER  - 
 
@@ -1485,6 +1500,7 @@ DA  - 2021-12-02, Zilverling 4070
 TI  - Optimistic Value Iteration
 AU  - Arnd Hartmanns (FMT)
 AB  - Markov decision processes are widely used for planning and verification in settings that combine controllable or adversarial choices with probabilistic behaviour. The standard analysis algorithm, value iteration, only provides lower bounds on infinite-horizon probabilities and rewards. Two sound variations, which also deliver an upper bound, have recently appeared. In this talk, which is based on joint work with Benjamin L. Kaminski presented at CAV 2020, I will present our new sound approach that leverages value iteration's ability to usually deliver good lower bounds: obtain a lower bound via standard value iteration, use the result to guess an upper bound, and prove the latter's correctness. This optimistic value iteration approach is easy to implement and performs well, as we showed experimentally using our implementation within the mcsta model checker of the Modest Toolset.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1493,6 +1509,7 @@ DA  - 2021-12-09, Zilverling 4070
 TI  - How to write a decent proposal?
 AU  - Mariëlle Stoelinga (FMT)
 AB  - This presentation is specially geared at assistant professors, postdocs and PhD students who strive for an academic career. Of course, everybody is welcome! I will cover 3 topics: - What ingredients should a proposal have? I.e., what do reviewers look for? - How do you approach the writing and preparation process? - Several tips & tricks We will end with a Q&A. If you want me to address some specific is issues / question, please let me know by tomorrow (Tue 7)
+ED  - Stefano Nicoletti (FMT)
 C1  - Full Professor (University of Twente)
 ER  - 
 

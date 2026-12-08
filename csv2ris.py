@@ -220,8 +220,17 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			if author.find('Holidays') > -1 or author.find('Cancelled') > -1:
 				continue
 
-			if not chair and timestamp.startswith('2021') and int(timestamp[5:7])<8:
-				chair = normalise_human('Mohsen Safari')
+			if not chair:
+				if timestamp.startswith('2021'):
+					if int(timestamp[5:7])<8:
+						chair = normalise_human('Mohsen Safari')
+					else:
+						chair = normalise_human('Stefano')
+
+			if timestamp == '2021-09-16':
+				# one time enhancement
+				author += ' (MSc EmSys Capita Selecta)'
+				sup = normalise_human('Vadim')
 
 			ris.write(f'TY  - ADVS\n')
 			ris.write(f'DS  - Stefano’s archive spreadsheet\n')
