@@ -105,7 +105,10 @@ for key in data:
 	text = []
 	for entry in sorted(data[key], key=lambda x:x['DA']):
 		wd = list('☐☐☐☐☐')
-		wd[datetime(int(entry['DA'][:4]),int(entry['DA'][5:7]),int(entry['DA'][8:10])).weekday()] = '■'
+		try:
+			wd[datetime(int(entry['DA'][:4]),int(entry['DA'][5:7]),int(entry['DA'][8:10])).weekday()] = '■'
+		except ValueError:
+			pass
 		wd = ''.join(wd)
 		title = entry['TI'] if 'TI' in entry else 'Untitled'
 		text.append(f'<h3>{wd} <span class="title">{title}</span></h3>')
@@ -131,8 +134,9 @@ for key in data:
 			materials.append('</details>')
 		if materials:
 			text.append(item('Materials', '\n'.join(materials)))
-		# if 'C1' in entry:
-		# 	text.append(item('Note', linkify(entry['C1'])))
+		# comment out the next two lines when deploying HTML
+		if 'C1' in entry:
+			text.append(item('Note', linkify(entry['C1'])))
 		text.append('</ul>')
 
 	with open(f'{key}.html', 'w', encoding='utf-8') as html:

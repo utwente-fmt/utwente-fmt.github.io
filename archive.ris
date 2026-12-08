@@ -1211,3 +1211,622 @@ ED  - Ömer Sayilir (FMT)
 AB  - Fault trees are a standard way to analyze how small failures could lead to a full system failure, but building such fault trees by hand for modern cyber-physical systems can be very slow and error prone. The KG2FT pipeline creates these fault trees from a knowledge graph, containing the structure and the functionalities of a system. This knowledge graph is extracted from MBSE models. This pipeline had only been tested on small examples. In this thesis, we applied the KG2FT pipeline to a Fischertechnik Training Factory, which is a modular factory with five stations controlled by one PLC. Then we improved the pipeline according to the limitations that were found.\nThe first step was to compare the modeling approaches (Arcadia, SysMLv2, SysMLv1, and AADL) using eight criteria derived from the literature and needs of the pipeline. Then we modeled the factory using the two highest-scoring ones, Arcadia (Capella as its tool) and SysMLv2. After modeling, Capella was selected as the primary framework. Three problems arose while validating the generated fault trees. The first was that producers of the same resource type were treated as redundant even when the consumer needed all of them. The second was that dependencies that do not transfer a resource could not be expressed. The third is that the capabilities of different operating modes appeared as redundancies. We addressed these with ontology extensions, together with a SysML v2 adapter, channel failures as basic events, and a BDD-based minimal cut set computation.\nEach result was validated with an indirect procedure, which consists of minimal cut set check, a model coverage check, completeness check and, for uncertain cases, tests on the physical factory. Adding Ports to the ontology to find the real redundancies removed most of the false redundancies. The new Enable relations added the missing capabilities to the main fault tree. The operating modes fixed the remaining false redundancies by separating each operating mode into a fault tree specifically for a configuration of modes. Additionally, in real-world systems, the models might be from separate sources. To support this, we added a feature to merge these models into the same knowledge graph. The results show that KG2FT can be applied to a real industrial demonstrator, now that the modeling vocabulary is rich enough to express the redundancies and dependencies of a system.
 ER  - 
 
+TY  - ADVS
+DA  - 2021-09-02, Zilverling 4070
+TI  - Teaching Software Verification using Snap! Joint work with Raúl Monti
+AU  - Marieke Huisman (FMT)
+AB  - With the progress in deductive program verification research, new tools and techniques have become available to reason about non-trivial programs written in widely-used programming languages. However, deductive program verification remains an activity for experts, with ample experience in programming, specification and verification. We would like to change this situation, by developing program verification techniques that are available to a larger audience. Therefore, in this presentation, we show how we developed program verification support for Snap!. Snap! is a visual programming language, aiming in particular at high school students. We support both static and dynamic verification of Snap! programs. Moreover, we also outline how program verification in Snap! could be introduced to high school students in a classroom situation.
+C1  - Full Professor (University of Twente)
+ER  - 
+
+TY  - ADVS
+DA  - 2021-09-16, Zilverling 4070
+TI  - Circuit Composition in Haskell using Category Theory
+AU  - Pieter Staal
+AB  - Composing electronic circuits by connecting their open terminals is a very intuitive process. It turns out this intuitive process can be formalized through some complex constructions in category theory. To gain a better understanding of this formalism a Haskell implementation was constructed. This talk will show that there are good reasons to take such a roundabout approach of formalizing a process via category theory.
+A2  - Vadim Zaytsev (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2021-09-23, Zilverling 4070
+TI  - Software Verification with Lean
+AU  - Bob Rubbens (FMT) + Ömer Şakar (FMT) + Lukas Armborst (FMT)
+AB  - At the end of last year, we took the LoVe (Logical Verification) course at the VU Amsterdam. The course covered the basics of interactive theorem proving, using the Lean prover. We finished the course with a project of our choice. In this colloquium, we give a quick impression of our projects. Bob's Project: Proving lemmas over a small imperative language with pointers Lukas' Project: Complementing a VerCors verification: proving some lemmas that were not yet proved in VerCors, and re-verifying some of the methods. Ömer's project: Proving consistency for Axioms over Maps. The VerCors tool uses an axiomatic Map definition, consisting of a map definition and axioms over it. This project attempts to prove the map axioms correct.
+C1  - PhD Students
+ER  - 
+
+TY  - ADVS
+DA  - 2021-09-30, Zilverling 4070
+TI  - Contract-based Verification of Hybrid Simulink Models with Differential Dynamic Logic
+AU  - Paula Herber (FMT + WWU Münster)
+AB  - Cyber-physical systems, where digital components interact with a physical environment, are ubiquitous in our everyday lives. Digital devices assist our households, monitor our health, and support our transportation in airplanes, trains, or cars. While the complexity of cyber-physical systems is steadily increasing, a failure in such systems can have serious consequences. Model-driven development provides an approach to cope with the increasing complexity, but has the serious drawback that industrially used modeling languages, such as Matlab/Simulink, have only informally defined semantics. To overcome this problem, we propose to precisely capture the semantics of hybrid Simulink models with an automated transformation into the formally well-defined differential dynamic logic (dL). Our transformation enables us to formally verify crucial safety properties of hybrid Simulink models with the interactive theorem prover KeYmaera X. KeYmaera X enables deductive reasoning and thus has the potential to scale well even for larger systems. However, the interactive verification with KeYmaera X is still expensive in terms of manual effort and required expertise. To reduce the verification effort, we propose to define hybrid contracts, which enable compositional verification, but still have to be defined manually. In this talk, I will summarize our transformation from Simulink to dL, hybrid contracts for compositional verification, and then discuss the idea of using hybrid contract patterns to ease the interactive verification of cyber-physical systems with KeYmaera X.
+C1  - Head of the Embedded Systems Group (WWU Münster) and part-time Professor at FMT
+ER  - 
+
+TY  - ADVS
+DA  - 2021-10-07, Zilverling 4070
+TI  - Analysis of MDP algorithms of planning and model checking
+AU  - Ivan Hop (MSc CS Capita Selecta)
+AB  - Markov Decision Processes (MDP) are used for planning problems and model checking. For MDPs there are many algorithms however these algorithms are spread out over different papers with each a different presentation. In this presentation we present a collection of reachability probability algorithms. We explain the algorithms in a unified way and present an overview of the current state of research regarding the performance and precision guarantees of the algorithms.
+A2  - Arnd Hartemanns
+ER  - 
+
+TY  - ADVS
+DA  - 2021-10-08, Zilverling 4070
+TI  - Efficient External Memory Algorithms for Binary Decision Diagram Manipulation
+AU  - Steffan Sølvsten (Aarhus University)
+AB  -  We follow up on the idea of Lars Arge to rephrase the Reduce and Apply procedures of Binary Decision Diagrams (BDDs) as iterative I/O-efficient algorithms. We identify multiple avenues to simplify and improve the performance of his proposed algorithms. Furthermore, we extend the technique to other common BDD operations, many of which are not derivable using Apply operations alone, and we provide asymptotic improvements for the procedures that can be derived using Apply. These algorithms are implemented in a new BDD package, named Adiar. We see very promising results when comparing the performance of Adiar with conventional BDD packages that use recursive depth-first algorithms. For instances larger than 9.5 GiB, our algorithms, in parts using the disk, are 1.47 to 3.7 times slower compared to CUDD and Sylvan, exclusively using main memory. Yet, our proposed techniques can obtain this performance at a fraction of the main memory needed by both other packages to function. Furthermore, with Adiar we can manipulate BDDs that outgrow main memory and so surpass the limits of other BDD packages.
+A2  - Jaco van de Pol (Aarhus University)
+ER  - 
+
+TY  - ADVS
+DA  - 2021-10-14, Zilverling 4070
+TI  - Attack time analysis of attack trees via integer linear programming
+AU  - Milan Lopuhaä-Zwakenberg (FMT)
+AB  - Attack trees (ATs) are a flexible and well-established method of mapping a system's vulnerability against an adversary. An important metric of ATs is min time, the minimum amount of time an adversary needs to compromise the system. Unfortunately, no efficient method to calculate min time exists. In this talk, I will introduce two powerful tools to help calculate min time. First, I show how min time can be found using a novel method based on integer linear programming. Second, I show how modular analysis can split up the calculation into smaller sub-problems, considerably shortening computation time.
+C1  - Postdoc, University of Twente
+ER  - 
+
+TY  - ADVS
+DA  - 2021-10-21, Zilverling 4070
+TI  - Compiler evolution by in situ incremental lowering
+AU  - Darius Blasband (Raincode)
+AB  - Intermediate representations are common in compiler architectures, as a way of reducing the complexity of the various passes that make these excessively complex pieces of software. This lecture describes the gradual introduction of such an intermediate representation in the YAFL compiler, which was originally designed as a straight syntax-to-output translator, without internal representation of any sort, but where evolutions in the language have made such a primitive approach less and less viable over time.
+C1  - CEO Raincode
+ER  - 
+
+TY  - ADVS
+DA  - 2021-10-28, Zilverling 4070
+TI  - Your Pythonicity May Vary
+AU  - Aamir Farooq (BSc TCS Research Project) + Vadim Zaytsev (FMT)
+AB  - The popularity of Python can be at least partially attributed to the concept of pythonicity, loosely defined as a combination of good practices accepted within the community. Despite the popularity of both Python itself and the pythonicity of code written in it, this concept has not been studied that well, and the first attempts to define it formally are rather recent. In a recently defended final project paper that received the Best Paper Award at 35TScIT, next steps in exploring this topic were taken by conducting an independent literature review in order to create a catalogue of pythonic idioms, reproduce the results of a recent paper on the usage of pythonic idioms, perform an external direct replication of it by reusing the same open source toolset and dataset, and extend the body of knowledge by also analysing how the use of pythonic idioms evolve over time in open source codebases. The result was reworked into a peer-reviewed paper which was accepted at the International Conference on Software Language Engineering, and presented on 17 October 2021. A corresponding artefact was evaluated and accepted, granting Evaluated and Reproduced badges by ACM. In this colloquium presentation, we explain the details of the project, motivate its contents and sketch possible future research direction in the domain of coding traditions.
+C1  - UT TCS BSc student & UT FMT associate professor
+ER  - 
+
+TY  - ADVS
+DA  - 2021-11-04, Zilverling 4070
+TI  - Using an API for GROOVE in different use cases
+AU  - Dennis Aanstroot (MSc CS Final Project)
+AB  - This study describes an API for a general purpose graph transformation tool set that uses Graph Rewriter, a technique where simple labeled graphs are transformed using transformation rules. The aim of the study is to make the Graph Rewriter interoperable with other system, so these other system can benefit from the complex logic the tool set provides. This study finds requirements for the API and creates an API design that meets those requirements. In order to verify the newly created API, three use cases are worked out to check out the usefulness of the API. The use cases are different in nature, to test the usefulness in different scenarios.
+A2  - Arnd Hartmanns (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2021-11-09, Zilverling 4070
+TI  - Pyxis: developing an online feedback tool for schools
+AU  - Nicolien Boekhoudt + Manolya Nur Kara + Eliza Stel + Damian Verheijen (BSc TCS Design Project)
+AB  - The mathematics department of Lyceum de Grundel currently uses a paper feedback system, however this system is too time-consuming. With the current system pupils give themselves a score of either red, orange, yellow or green on how well they understand a subject and their work ethic. This system has already proven useful, as it allows pupils to give themselves feedback and see their progress over time, and pupils can see the feedback a teacher gave them. By keeping track of their progress pupils gain more autonomy in their learning and can easily show the teacher what they have learned. However, for the teachers this means that they need to go by every pupil individually to see their feedback. Therefore the head of the mathematics department has requested a digital tool that could replace the paper method and would be easy and quick in use, while still keeping the good parts of the current feedback system. To accomplish this goal we created a website with a connected database where users can login and fill in their feedback. We set weekly goals and kept contact with the client to ensure the website fit the requirements. The mathematics teachers of de Grundel tested the system and were given test scenarios they could follow and a survey in which they could explain what they thought of the website and what should be improved. Here we found that all teachers were enthusiastic about the website, although there are still some improvements to be made, which were mainly extra functionalities the site could have to be more useful. The most urgent improvements have been made. In the future, the other improvements will be made and the website will be put on the school’s server. 
+ER  - 
+
+TY  - ADVS
+DA  - 2021-11-10, Zilverling 4070
+TI  - Esports Team Twente Dashboard: An esports replay analysis web app
+AU  - Aamir Farooq + Julian Navarro di Pasquale + and Andrei Raureanu (BSc TCS Design Project)
+AB  - Esports Team Twente is one of the official student teams at the University of Twente. They deal with competitive gaming, also known as esports, with teams for various games that compete in tournaments. They also deal with esports research and data analysis for video games. Currently, their state of the art is made up of various standalone Python scripts that you can run on game replays and get statistics for them or heatmaps. Unfortunately, this isn't very intuitive, and it requires some prerequisite knowledge from coaches or players to run these scrips. Furthermore, the way they can view these statistics is through the command line which doesn't display information in a neat and tidy way. For this Bachelor graduation design project, we have proposed and implemented a web app based dashboard with a backend that allows for easy data analysis pipeline. This dashboard can be used for team bookkeeping, viewing match history along with statistics displayed in a user-friendly manner and the ability to upload match replays that will get processed through data analysis scripts for automatic logging. In this colloquium presentation we explain our design and implementation process of the project using modern development methods and tools.
+ER  - 
+
+TY  - ADVS
+DA  - 2021-11-11, Zilverling 4070
+TI  - Model-based Safety and Security Co-analysis: Survey and Identification of Gaps
+AU  - Christina Kolb
+AB  - In this talk, we present our recent submitted survey paper on the state-of-the-art on model-based formalisms for safety and security analysis, where safety refers to the absence of unintended failures, and  security absence of malicious attacks. We present some of the model-based formalisms of this paper, comparing their modeling principles, the interaction between safety and security, and analysis methods. In each formalism, we model the classical Locked Door Example where possible. Our key finding is that the exact nature of safety-security interaction is still ill-understood. Existing formalisms merge previous safety and security formalisms, without introducing specific constructs to model safety-security interactions, or metrics to analyze trade offs.
+C1  - Researcher (University of Twente)
+ER  - 
+
+TY  - ADVS
+DA  - 2021-11-18, Zilverling 4070
+TI  - BFL: A Logic to Reason about Fault Trees
+AU  - Stefano Nicoletti (FMT)
+AB  - Our self-driving cars, power plants, and transportation systems must operate in a safe and reliable way. Risk assessment is a key activity to identify, analyze an prioritize the risk in a system, and come up with (cost-)effective countermeasures. Fault trees (FTs) are a widespread formalism used to support risk assessment and fault tree analysis (FTA) is applied to many safety-critical systems: their use is required - for instance - by the Federal Aviation Authority (FAA) and the Nuclear Regulatory Commission (NRC). In spite of their popularity, FTs lack a systematic way to formulate powerful yet understandable analysis queries. In this talk, we discuss a solution for this gap by presenting BFL, a Boolean logic to reason about FTs. 
+C1  - PhD Candidate (University of Twente)
+ER  - 
+
+TY  - ADVS
+DA  - 2021-11-25, Zilverling 4070
+TI  - On the Modeling and Verification of Collective and Cooperative Systems
+AU  - Alessandro Aldini (University of Urbino)
+AB  - The formal description and verification of large networks of cooperative and interacting agents is made difficult by the interplay of several different behavioral patterns, models of communication, scalability issues. In this lecture, we will explore the functionalities and the expressiveness of a general-purpose process algebraic framework for the specification and model checking based analysis of collective and cooperative systems. The proposed syntactic and semantic schemes are general enough to be adapted with small modifications to heterogeneous application domains, including, e.g., crowdsourcing systems and trustworthy networks.
+C1  - Associate Professor in Computer Science, University of Urbino, Italy
+ER  - 
+
+TY  - ADVS
+DA  - 2021-12-02, Zilverling 4070
+TI  - Optimistic Value Iteration
+AU  - Arnd Hartmanns (FMT)
+AB  - Markov decision processes are widely used for planning and verification in settings that combine controllable or adversarial choices with probabilistic behaviour. The standard analysis algorithm, value iteration, only provides lower bounds on infinite-horizon probabilities and rewards. Two sound variations, which also deliver an upper bound, have recently appeared. In this talk, which is based on joint work with Benjamin L. Kaminski presented at CAV 2020, I will present our new sound approach that leverages value iteration's ability to usually deliver good lower bounds: obtain a lower bound via standard value iteration, use the result to guess an upper bound, and prove the latter's correctness. This optimistic value iteration approach is easy to implement and performs well, as we showed experimentally using our implementation within the mcsta model checker of the Modest Toolset.
+ER  - 
+
+TY  - ADVS
+DA  - 2021-12-09, Zilverling 4070
+TI  - How to write a decent proposal?
+AU  - Mariëlle Stoelinga (FMT)
+AB  - This presentation is specially geared at assistant professors, postdocs and PhD students who strive for an academic career. Of course, everybody is welcome! I will cover 3 topics: - What ingredients should a proposal have? I.e., what do reviewers look for? - How do you approach the writing and preparation process? - Several tips & tricks We will end with a Q&A. If you want me to address some specific is issues / question, please let me know by tomorrow (Tue 7)
+C1  - Full Professor (University of Twente)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-01-13, Zilverling 4070
+TI  - Point cloud segmentation: A case study of railway catenary arches Joint work with: Bram Ton (Saxion), Jeroen Linssen (Saxion), and Students
+AU  - Faizan Ahmed (FMT)
+AB  - Point clouds are sets of spatial data points captured by 3D scanning techniques such as lidar. These point clouds contain many million data points, resulting in 3D representations of the railway environment. Point cloud data can be used to create machine learning models that can classify the object in rail infrastructure automatically. We recently completed a project from Strukton where the objective was to segment point clouds representation of catenary arches. I will talk about the current state of the art, the application/challenges of deep learning models, and the project's overall progress.
+C1  - Lecturer UT
+ER  - 
+
+TY  - ADVS
+DA  - 2022-01-20, Online
+TI  - Redesigning the course "Programming Principles, Patterns, and Processes"
+AU  - Petra van den Bos (FMT)
+AB  - I will present you my ideas for teaching the course "Programming Principles, Patterns, and Processes". It is a core course of the  Software Technology Master's, addressing several topics in software engineering. I will teach it, for the first time, in quartile 4 of this year. During the  presentation, I'm interested in getting some feedback and input from you (note: you don't have to be a teacher, feedback at any level is welcome). This will help me to improve and finish my plans for the course. So please join my presentation if in any way you are interested or curious about this course!
+C1  - Assistant Professor
+ER  - 
+
+TY  - ADVS
+DA  - 2022-01-27, Online
+TI  - Mechanically Finding the Right Probabilities in Markov Models 
+AU  - Joost-Pieter Katoen (FMT + RWTH Aachen)
+AB  - Markov chains are central in performance and dependability analysis, whereas Markov decision processes are key in stochastic decision making and planning in AI. A standard assumption in these models is that all probabilities are precisely known a priori. In many cases, this assumption is too severe. System quantities such as component fault rates, molecule reaction rates, packet loss ratios, etc. are often not, or at best partially, known. This talk surveys the analysis of parametric Markov models whose transitions are labelled with functions over a finite set of parameters. These models are symbolic representations of uncountably many concrete probabilistic models, each obtained by instantiating the parameters. We consider various analysis problems for a given logical specification φ: do all parameter instantiations within a given region of parameter values satisfy φ?, which instantiations satisfy φ and which ones do not?, and how can all such instantiations be characterised, either exactly or approximately? We address theoretical complexity results and describe the main ideas underlying state-of-the-art algorithms that established an impressive leap over the last decade enabling the fully automated analysis of models with millions of states and thousands of parameters. Examples from distributed computing, satellites and AI illustrate the applicability of these parameter synthesis techniques.
+C1  - Professor UT & RWTH Aachen University Germany
+ER  - 
+
+TY  - ADVS
+DA  - 2022-02-03, Zilverling 4070
+AU  - Joost Sessink (MSc CS Capita Selecta)
+A2  - Marieke Huisman (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-02-10, Zilverling 4070
+AU  - Nico Plat
+ER  - 
+
+TY  - ADVS
+DA  - 2022-02-17, Zilverling 4070
+TI  - Refinement of Parallel Algorithms down to LLVM
+AU  - Peter Lammich (FMT)
+AB  - We present a stepwise refinement approach to develop verified parallel algorithms, down to efficient LLVM code. The resulting algorithms' performance is competitive with their counterparts implemented in C/C++. Our approach is backwards compatible with the Isabelle Refinement Framework, such that existing sequential formalizations can easily be adapted or re-used. As case study, we verify a simple parallel sorting algorithm, and show that it performs on par with its C++ implementation, and is competitive to state-of-the-art parallel sorting algorithms.
+C1  - Assistant Professor UTwente
+ER  - 
+
+TY  - ADVS
+DA  - 2022-02-24, Online
+AU  - Pau Comas Herrera
+ER  - 
+
+TY  - ADVS
+DA  - 2022-03-03, Zilverling 4070
+TI  - A Systematic Test Approach for Simultaneous Localization and Mapping
+AU  - Philip Tasche (FMT)
+AB  - To introduce myself to the FMT group, I will talk about my Master's thesis. SLAM is a class of robotics algorithms for mapping an environment. This is vital for autonomous robotics. However, there is currently no well-founded system to SLAM testing. In this Master's thesis, I do my best to develop such a systematic approach.
+ER  - 
+
+TY  - ADVS
+DA  - 2022-03-10
+AU  - Vadim Zaytsev and Marcus Gerhold
+ER  - 
+
+TY  - ADVS
+DA  - 2022-03-17
+AU  - Ömer Şakar (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-03-24
+AU  - Tannaz Zameni (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-03-31
+AU  - Bram Kohlen (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-04-07
+AU  - ETAPS
+ER  - 
+
+TY  - ADVS
+DA  - 2022-04-14, Extra session from 9:50 to 11:30 (4 groups)
+AU  - Design Project Session (Naum Tomov)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-04-14, Design Projects (3 groups)
+AU  - Design Project Session (Irvin Verio, Duc Le)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-04-21
+AU  - Djurre van der Wal
+ER  - 
+
+TY  - ADVS
+DA  - 2022-04-28
+AU  - Carlos Esteban Budde
+ER  - 
+
+TY  - ADVS
+DA  - 2022-05-12
+AU  - Milan Lopuhaä-Zwakenberg (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-05-19
+AU  - Mohammad Mousavi
+AB  - The talk will start with a broad overview of our research philosophy on trust in autonomous systems. We will review some of the ongoing projects at our group in this context. Subsequently, we present a novel notion of doping cleanness for cyber-physical systems. This notion allows for perturbing the inputs and observing the perturbed outputs both in the time- and value-domains. We instantiate our definition using existing techniques for conformance testing and runtime monitoring for cyber-physical systems. We show that our generalised definitions are essential in a data-driven method for doping detection and apply our definitions to a case study concerning diesel emission tests. We report on the doping detection results on the NOx emission of a particular diesel vehicle. The talk is based on joint work with the following people:  Sebastian Biewer (Saarland University), Rayna Dimitrova (CISPA Saarbrücken), Michael Fris (Automotive Powertrain HTW Saar), Maciej Gazda (University of Sheffield), Thomas Heinze (Automotive Powertrain HTW Saar), and Holger Hermanns (Saarland University).
+ER  - 
+
+TY  - ADVS
+DA  - 2022-06-02
+TI  - Formal Specifications Investigated: A Classification and Analysis of Annotations for Deductive Verifiers
+AU  - Sophie Lathouwers
+AB  - Deductive verification can be used to ensure properties about all possible behaviours of a program, even when the program is parameterised and has an unbounded state space. But to achieve this, the user needs to specify what the desired properties are, and often needs to guide the prover with auxiliary annotations. This specification bottleneck makes the process difficult and time-consuming for the user. Researchers therefore often suggest to automatically generate specifications. However, tools that generate specifications are often only evaluated on a limited data set which makes it difficult to understand their impact on the overall verification process. In this talk I will present a taxonomy that provides an overview of the different types of specifications that are needed for deductive verification. We have used this taxonomy to analyse a data set of verified Java programs which shows us how often these different types of specifications are used. Moreover, I show how our results can be used to evaluate the impact of specification generators.
+ER  - 
+
+TY  - ADVS
+DA  - 2022-06-09
+AU  - Month of Education - Closing Conference
+ER  - 
+
+TY  - ADVS
+DA  - 2022-06-14
+AU  - Akshay Dhonthi
+ER  - 
+
+TY  - ADVS
+DA  - 2022-06-16
+ER  - 
+
+TY  - ADVS
+DA  - 2022-06-23
+AU  - Tim Kemp
+ER  - 
+
+TY  - ADVS
+DA  - 2022-06-30
+AU  - Luciano Putruele
+ER  - 
+
+TY  - ADVS
+DA  - 2022-07-01
+AU  - Bram Dekker
+ER  - 
+
+TY  - ADVS
+DA  - 2022-07-07, Zilverling 4070
+TI  - Static verification of Ford-Fulkerson Algorithm for maximum flow
+AU  - Andrej Pistek
+AB  - The Ford-Fulkerson algorithm is a greedy algorithm that computes maximum flow in a flow network. The maximum flow problem involves finding a flow through a flow network that obtains the maximum flow rate. Among others, the applications of maxflow are in bipartite matching, network reliability, image segmentation or network connectivity. Static software verification is a verification performed without executing any program with respect to a given formal specification. In this talk, I will present how the static verification tool VerCors can be used to formally verify the Ford-Fulkerson algorithm.
+ER  - 
+
+TY  - ADVS
+DA  - 2022-07-21, Zilverling 4070
+TI  - Automatic Inference of Fault Trees using Reinforcement Learning
+AU  - Jander Gilbers
+AB  - Fault Tree analysis is a widely used method for dependability evaluation of systems. Fault Trees (FTs) are graphical representations of a system that show how failures of individual parts of a system can cause system failure. To avoid the costly and error-prone manual creation of FTs by human experts, we aim to automatically infer fault trees from data instead. Research in other fields of computer science use machine and deep learning to infer and optimize graph-based models, such as designing convolutional-neural networks. Inspired by those works, we want to explore a new path in automatic FT inference. We present how Reinforcement Learning (RL) can be used to automate the inference of Fault Trees. In this talk, I will show the current state of my Master's thesis project. In particular, I will present how FT inference can be formulated as a RL problem, give an overview of the algorithm, and show some preliminary results.
+ER  - 
+
+TY  - ADVS
+DA  - 2022-08-25, Zilverling 4070
+TI  - Static verification of Ford-Fulkerson Algorithm for maximum flow
+AU  - Andrej Pistek
+AB  - The Ford-Fulkerson algorithm is a greedy algorithm that computes maximum flow in a flow network. The maximum flow problem involves finding a flow through a flow network that obtains the maximum flow rate. Among others, the applications of maxflow are in bipartite matching, network reliability, image segmentation or network connectivity. Static software verification is a verification performed without executing any program with respect to a given formal specification. In this talk, I will present how the static verification tool VerCors can be used to formally verify the Ford-Fulkerson algorithm.
+ER  - 
+
+TY  - ADVS
+DA  - 2022-09-01, Zilverling 4070
+TI  - Correct Probabilistic Model Checking with Floating-Point Arithmetic
+AU  - Arnd Hartmanns (FMT)
+AB  - Probabilistic model checking computes probabilities and expected values related to designated behaviours of interest in Markov models. As a formal verification approach, it is applied to critical systems; thus we trust that probabilistic model checkers deliver correct results. To achieve scalability and performance, however, these tools use finite-precision floating-point numbers to represent and calculate probabilities and other values. As a consequence, their results are affected by rounding errors that may accumulate and interact in hard-to-predict ways. In this presentation, I show how to implement fast *and* correct probabilistic model checking by exploiting the ability of current hardware to control the direction of rounding in floating-point calculations. I outline the complications in achieving correct rounding from higher-level programming languages, describe the implementation as part of the Modest Toolset's mcsta model checker, and exemplify the tradeoffs between performance and correctness based on an extensive experimental evaluation across different operating systems and CPU architectures. This presentation is based on my paper of the same title presented at TACAS 2022.
+ER  - 
+
+TY  - ADVS
+DA  - 2022-09-08
+TI  - Parallel SCC Detection for Model Checking – Model Checking for Parallel SCC detection
+AU  - Jaco van de Pol (Aarhus University)
+AB  - I will remind you of Vincent’s multicore algorithm for the parallel detection of Strongly Connected Components. The algorithm uses a concurrent Union-Find forest to share partial SCCs. As a consequence, we get parallel speedup even if the graph consists of a single SCC. The algorithm works on-the-fly, so it is useful for parallel LTL model checking. Since parallel graph algorithms are error prone, and this one is used in verification tools, we would like to verify it. We will report a first step, modeling the algorithm in TLA+ and model checking it for instances with a few workers and small graphs.
+ER  - 
+
+TY  - ADVS
+DA  - 2022-09-15, Zilverling 4070
+TI  - Sampling-Based Verification of CTMCs with Uncertain Rates
+AU  - Matthias Volk
+AB  - Continuous-time Markov chains (CTMCs) are widely used to model stochastic systems with exponentially distributed delays, such as queueing systems, epidemic models or fault trees. Typically, the transition rates of CTMCs have to be precisely known. We employ uncertain parametric CTMCs with parametric transition rates and a prior on the parameter values. The prior encodes uncertainty about the actual transition rates, while the parameters allow dependencies between transition rates. Sampling the parameter values from the prior distribution then yields a concrete CTMC, for which we may compute relevant reachability probabilities. We provide a principled solution, based on a technique called scenario-optimization, to the following problem: From a finite set of parameter samples and a user-specified confidence level, compute prediction regions on the reachability probabilities. The prediction regions should (with high probability) contain the reachability probabilities of a CTMC induced by any additional sample. To boost the scalability of the approach, we employ standard abstraction techniques and adapt our methodology to support approximate reachability probabilities. Experiments with various well-known benchmarks show the applicability of the approach. This presentation is joint work with Thom Badings, Nils Jansen, Sebastian Junges (all from Radboud University, Nijmegen), and Marielle Stoelinga.
+ER  - 
+
+TY  - ADVS
+DA  - 2022-09-22
+AU  - FMT Group Outing
+ER  - 
+
+TY  - ADVS
+DA  - 2022-09-29
+AU  - Vadim Zaytsev/Capita Selecta Student
+ER  - 
+
+TY  - ADVS
+DA  - 2022-10-06, Zilverling 4070
+AU  - Reinier Stribos
+ER  - 
+
+TY  - ADVS
+DA  - 2022-10-13
+AU  - CS Event
+ER  - 
+
+TY  - ADVS
+DA  - 2022-10-18, https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZGY4NGU5OTYtMmVjNS00MzI3LTlhNWUtNDdkMzVmNTE2YzY3%40thread.v2/0?context=%7b%22Tid%22%3a%22723246a1-c3f5-43c5-acdc-43adb404ac4d%22%2c%22Oid%22%3a%22c3331f15-8009-4938-ad29-c99bbdf8508c%22%7d
+TI  - Inferring assertion-based program specification
+AU  - Nazareno Aguirre
+AB  - Analyzing software reliability requires a specification of the intended behavior of the software under analysis, and at the source code level, such specifications typically take the form of assertions. Unfortunately, software many times lacks such specifications, and thus inferring them from existing software elements such as source code, code comments, or program executions, is important as it can facilitate more effective software analysis. In this talk I will describe our current attempts to tackle specification inference, via techniques that produce program specifications by executing the program’s source code. These techniques: (i) exploit program executions to obtain samples of the current program behavior, (ii) use program/state mutation to get samples that deviate from the program behavior, and (iii) use some generation mechanism to produce assertions capturing the “valid” program executions, while rejecting the “deviating” ones. The techniques differ on how these three components are realized and composed, and in particular, in the approach used for assertion generation; evolutionary search and fuzzing are two specific mechanisms we have recently explored for this latter task. 
+ER  - 
+
+TY  - ADVS
+DA  - 2022-10-20
+ER  - 
+
+TY  - ADVS
+DA  - 2022-10-27
+AU  - Leonardo Diamonte
+ER  - 
+
+TY  - ADVS
+DA  - 2022-11-03
+AU  - Sophie Lathouwers
+ER  - 
+
+TY  - ADVS
+DA  - 2022-11-08, Zilverling 2126
+AU  - Presentations Bachelor Students
+C1  - BSc Students Supervised by Yeray
+ER  - 
+
+TY  - ADVS
+DA  - 2022-11-10, Zilverling 4070
+AU  - Presentation BSc Students + Thomas Stouten
+ED  - Bram Kohlen (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-11-17
+AU  - Joël Ledelay
+ER  - 
+
+TY  - ADVS
+DA  - 2022-11-24
+AU  - Marcus Gerhold (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-12-01
+AU  - Milan Lopuhaä-Zwakenberg (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-12-05, RA2334, 11:00-12:00
+AU  - Azqa Nadeem
+ER  - 
+
+TY  - ADVS
+DA  - 2022-12-08
+AU  - Giuseppe Primiero
+ER  - 
+
+TY  - ADVS
+DA  - 2022-12-13
+AU  - Alexander Stekelenburg (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2022-12-15
+TI  - Program Synthesis for Networks
+AU  - Hossein Hojjat
+AB  - Synthesis is a powerful technique that can dramatically increase the productivity of programmers by automating the construction of complex code. Computer networks is an area where synthesis is particularly promising. This talk will present highlights from recent work using synthesis to generate correct-by-construction network programs.
+ER  - 
+
+TY  - ADVS
+DA  - 2023-01-11, Zilverling 4070 15:45
+AU  - Thomas Stein
+C1  - Capita Selecta Student Marieke
+ER  - 
+
+TY  - ADVS
+DA  - 2023-01-12
+AU  - Bas van den Brink
+ER  - 
+
+TY  - ADVS
+DA  - 2023-01-19, Zilverling 4070
+TI  - Alternating Good-for-MDPs Automata
+AU  - E. Moritz Hahn
+AB  - When omega-regular objectives were first proposed in model-free reinforcement learning (RL) for controlling MDPs, deterministic Rabin automata were used in an attempt to provide a direct translation from their transitions to scalar values. While these translations failed, it has turned out that it is possible to repair them by using good-for-MDPs (GFM) Büchi automata instead. These are nondeterministic Büchi automata with a restricted type of nondeterminism, albeit not as restricted as in good-for-games automata. Indeed, deterministic Rabin automata have a pretty straightforward translation to such GFM automata, which is bi-linear in the number of states and pairs. Interestingly, the same cannot be said for deterministic Streett automata: a translation to nondeterministic Rabin or Büchi automata comes at an exponential cost, even without requiring the target automaton to be good-for-MDPs. Do we have to pay more than that to obtain a good-for-MDPs automaton? The surprising answer is that we have to pay significantly less when we instead expand the good-for-MDPs property to alternating automata: like the nondeterministic GFM automata obtained from deterministic Rabin automata, the alternating good-for-MDPs automata we produce from deterministic Streett automata are bi-linear in the size of the deterministic automaton and its index. They can therefore be exponentially more succinct than the minimal nondeterministic Büchi automaton.
+ER  - 
+
+TY  - ADVS
+DA  - 2023-01-26
+TI  - Comparing Statistical and Analytical Routing Approaches for Delay-Tolerant Networks
+AU  - Arnd Hartmanns (FMT)
+AB  - In delay-tolerant networks (DTNs) with uncertain contact plans, the communication episodes and their reliabilities are known a priori. To maximize the end-to-end delivery probability, a bounded network-wide number of message copies are allowed. The resulting multi-copy routing optimization problem is naturally modelled as a Markov decision process with distributed information. The two state-of-the-art solution approaches are statistical model checking with scheduler sampling, and the analytical RUCoP algorithm based on probabilistic model checking. In this presentation, I provide a comparison of the two approaches. The presentation is based on a QEST 2022 paper with P. D'Argenio, J. Fraire, and F. Raverta, where we used a benchmark set comprising random networks, scalable binomial topologies, and realistic ring-road low Earth orbit satellite networks. We evaluated the obtained message delivery probabilities as well as the computational effort. Our results show that both approaches are suitable tools for obtaining reliable routes in DTN, and expose a trade-off between scalability and solution quality. 
+C1  - (To circulate in DACS group as well)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-02-02
+AU  - Hajo Molegraaf
+ER  - 
+
+TY  - ADVS
+DA  - 2023-02-09
+TI  -  Instances with exponential running time for (symmetric) strategy iteration 
+AU  - Mattew Maat
+AB  - Strategy improvement is an algorithm that can be used to solve parity games. Symmetric strategy improvement is a version of strategy improvement where both players improve their strategy simultaneously. I present a family of parity games for which this algorithm shows exponential running time. Moreover, an adapted version of this family also shows exponential running time for generalizations of symmetric strategy improvement. A nice property of strategy iteration is that this technique can be applied to other games, and it is also related to the simplex algorithm for linear programming. I discuss a new way to relate strategy iteration with the simplex algorithm and illustrate this with some examples. 
+ER  - 
+
+TY  - ADVS
+DA  - 2023-02-16
+TI  - The complexity of spanning tree problems involving graphical indices
+AU  - Yanni Dong (FMT)
+AB  - We consider the computational complexity of spanning tree problems involving the graphical function-index. We present a number of unified approaches to determine the NP-completeness and  APX-completeness of maximum and minimum spanning tree problems involving this index. We give many examples of well-studied topological indices for which the associated complexity questions are covered by our results.
+C1  - (Chaired by Bram)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-02-23
+TI  - VeyMont: Parallelising Verified Programs instead of Verifying Parallel Programs
+AU  - Petra van den Bos (FMT)
+AB  - We present VeyMont: a deductive verification tool that aims to make reasoning about functional correctness and deadlock freedom of parallel programs (relatively complex) as easy as that of sequential programs (relatively simple). The novelty of VeyMont is that it “inverts the workflow”: it supports a new ethod to parallelise verified programs, in contrast to existing methods to verify parallel programs. Inspired by methods for distributed systems, VeyMont targets coarse-grained parallelism among threads (i.e., whole-program parallelisation) instead of fine-grained parallelism among tasks (e.g., loop parallelisation).
+C1  - (Chaired by Djurre)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-03-02
+TI  - Backdoor Mitigation in Deep Neural Networks via Strategic Retraining
+AU  - Akshay Dhonthi
+AB  - Deep Neural Networks (DNN) are becoming increasingly more important in assisted and automated driving. Using such entities which are obtained using machine learning is inevitable: tasks such as recognizing traffic signs cannot be developed reasonably using traditional software development methods. DNN however do have the problem that they are mostly black boxes and therefore hard to understand and debug. One particular problem is that they are prone to hidden backdoors. This means that the DNN misclassifies its input, because it considers properties that should not be decisive for the output. Backdoors may either be introduced by malicious attackers or by inappropriate training. In any case, detecting and removing them is important in the automotive area, as they might lead to safety violations with potentially severe consequences. In this paper, we introduce a novel method to remove backdoors. Our method works for both intentional as well as unintentional backdoors. We also do not require prior knowledge about the shape or distribution of backdoors. Experimental evidence shows that our method performs well on several medium-sized examples.
+ER  - 
+
+TY  - ADVS
+DA  - 2023-03-09
+AU  - Cancelled
+C1  - (Chaired by Bram)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-03-16
+AU  - Matthias Volk
+ER  - 
+
+TY  - ADVS
+DA  - 2023-03-23
+AU  - PhDs & Postdocs Roundtable
+ER  - 
+
+TY  - ADVS
+DA  - 2023-03-30
+AU  - Bob Rubbens (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-04-04
+TI  - On the main distance-based entropies: the eccentricity- and Wiener-entropy 
+AU  - Yanni Dong (FMT)
+AB  - We define the Wiener-entropy, which is together with the eccentricity-entropy one of the most natural distance-based graph entropies. By deriving the (asymptotic) extremal behaviour, we conclude that the Wiener-entropy of graphs of a given order is more spread than is the case for the eccentricity-entropy. We solve three conjectures on the eccentricity-entropy and give a conjecture on the Wiener-entropy related to some surprising behaviour on the graph minimizing it.
+ER  - 
+
+TY  - ADVS
+DA  - 2023-04-06
+TI  - Automatic Grammar Repair
+AU  - Bernd Fischer
+AB  - Grammars are software too, but like other software they can contain bugs, too. How can we automatically find, and more importantly, fix these bugs? This talk describes gfixr, the first tool that automatically repairs faults in context-free grammars: given a grammar that fails some tests in a test suite, it iteratively and gradually transforms the grammar until all tests pass. Our core idea is to use spectrum-based fault localization to identify promising repair sites, and to apply grammar patches at these sites whenever they satisfy explicitly formulated pre-conditions necessary to potentially improve the grammar. In passive repair, we only repair against a fixed input test suite as target.In active repair, we exploit an oracle in the form of a black-box parser for the target language to incorporate a test suite enrichment into the repair process. We generate additional tests from each repair candidate and use the oracle to ascertain the outcome of each of these tests. We show that both variants are effective in fixing real faults in grammars but that active repair is more precise than passive repair. Joint work with Moeketsi Raselimo.
+C1  - Bernd Fischer obtained his MSc in Computer Science at TU Braunschweig, Germany, in 1990 and worked there afterwards as a Research and Teaching Assistant. He obtained his PhD in Computer Science at U Passau, Germany, in 2001. From 1998 to 2006, he was a researcher with RIACS at the NASA Ames Research Center in Mountain View, California. In 2006, he was appointed as Senior Lecturer at the University of Southampton, UK. Since 2013, he has been at Stellenbosch University, South Africa, where he suffered as Head of Division from 2018 to 2021. Fischer seems to be incapable of making up his mind. He has worked on logic-based component retrieval, template-based program synthesis, verification of generated code, SMT-based bounded model checking, concurrency verification via sequentialization, domain-specific languages, concept-based data exploration, grammar-based testing, grammar repair and learning, and spectrum-based fault localization. Along the way, he has graduated 10 PhD and 6 MSc research students, and written about 100 papers.
+ER  - 
+
+TY  - ADVS
+DA  - 2023-04-12
+TI  - Verification of Resource Sharing Protocol Implementations -- A Case Study in RTEMS
+AU  - Kuan-Hsun Chen
+AB  - To avoid race conditions and ensure data integrity, resource sharing protocols have been widely studied in real-time systems for decades. However, the corresponding realization is often based on assumed abstractions and necessary adaptions in each real-time operating system. The theoretically proven properties of such a protocol may not be delivered properly, leading to serious mismatches. This talk will go through our experience in verifying official implementation of the immediate ceiling priority protocol (ICPP) and the multiprocessor resource sharing protocol (MrsP) in RTEMS, resulting in the discovery of long-stayed mismatches.
+C1  - (From 11:00), free from 10:45 to prep.
+ER  - 
+
+TY  - ADVS
+DA  - 2023-04-13
+AU  - Tannaz Zameni (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-04-17
+AU  - Design project students
+C1  - (From 13:00), free from 12:45 to 14:30
+ER  - 
+
+TY  - ADVS
+DA  - 2023-04-20
+AU  - Design project students
+ER  - 
+
+TY  - ADVS
+DA  - 2023-04-27
+AU  - Koningsdag
+ER  - 
+
+TY  - ADVS
+DA  - 2023-05-04
+AU  - Zhen Zhang
+ER  - 
+
+TY  - ADVS
+DA  - 2023-05-11
+AU  - Nele Budde
+ER  - 
+
+TY  - ADVS
+DA  - 2023-05-12
+AU  - Ed Brinksma
+C1  - (From 11:00) free from 10:45, chaired by Marijn
+ER  - 
+
+TY  - ADVS
+DA  - 2023-05-18
+AU  - Ascension day
+ER  - 
+
+TY  - ADVS
+DA  - 2023-05-25
+TI  - Separation Logic in the Light of Substitutions
+AU  - Hans-Dieter Hiep
+AB  -  In this talk, a new logical foundation of separation logic is presented that is based on a novel theory of substitutions which yield weakest preconditions for all four types of the basic instructions of separation logic: look-up, mutation, allocation, and dispose. These substitutions describe the effect of the instructions compositionally in terms of the logical structure of the given postcondition. As a consequence, in contrast to the standard axiomatization in separation logic, these substitutions do not generate additional complexity measured by the maximal depth of nested separating conjunctions and separating implications.
+ER  - 
+
+TY  - ADVS
+DA  - 2023-06-01
+TI  - Capita Selecta students
+AU  - Aimé Ntagengerwa (FMT)
+AB  -  Crossover: Towards Compiler-enabled COBOL-C Interoperability
+ER  - 
+
+TY  - ADVS
+DA  - 2023-06-02
+AU  - Famke Driessen
+C1  - 9:40 till 11:00, start at 10:00 (Chaired by Marijn)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-06-08
+AU  - Iman Hemati
+C1  - (Chaired by Nhat)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-06-14
+AU  - Petra van den Bos (FMT)
+C1  - free from 10:30, starts at 11:00 till 12:00 (Chaired by Bram)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-06-15
+AU  - MISSION Project
+C1  - (Chaired by Bram)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-06-22
+AU  - Tom van Dijk (FMT)
+ER  - 
+
+TY  - ADVS
+DA  - 2023-06-29
+AU  - Ellen Wittingen & Dylan Janssen
+C1  - Capita Selecta student, sup. by Vadim and by Marieke
+ER  - 
+
+TY  - ADVS
+DA  - 2023-07-06
+AU  - Pepijn Visser
+C1  - Start 15:00, room open 14:45! Student supervised by Vadim
+ER  - 
+
+TY  - ADVS
+DA  - 2023-07-13
+AU  - Cas Widdershoven
+ER  - 
+

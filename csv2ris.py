@@ -27,6 +27,10 @@ def normalise_abstract(x):
 	return '\\n'.join(map(lambda z:z.strip(), x.split('\n'))).replace('\\n\\n', '\\n')
 
 def normalise_location(x):
+	if x.startswith('Hybrid'):
+		x = x.replace('Hybrid','').replace('(','').replace(')','').strip()
+	if x.startswith('in '):
+		x = x[3:]
 	if x.startswith('CI '):
 		return 'Citadel ' + x[3:]
 	if x.startswith('CR '):
@@ -57,6 +61,15 @@ def normalise_time_place(d, t, l):
 		date += ', ' + normalise_location(l)
 	return date
 
+def produce_timestamp(y, d):
+	if not d:
+		return y
+	months = {'January':'01','February':'02','March':'03','April':'04','May':'05','June':'06','July':'07','August':'08','September':'09','October':'10','November':'11','December':'12'}
+	m, d = d.split()
+	if len(d) == 1:
+		d = '0'+d
+	return f'{y}-{months[m]}-{d}'
+
 with open('people.csv', 'r', encoding='utf-8') as people:
 	for line in people:
 		if line.startswith(' ') or line.startswith('-'):
@@ -67,99 +80,184 @@ with open('people.csv', 'r', encoding='utf-8') as people:
 		for aka in values[3:]:
 			alias[aka] = values[0]
 
-with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='utf-8') as ris:
-	xlsreader = csv.reader(csvfile, delimiter=';')
-	header = True
-	for row in xlsreader:
-		if header:
-			header = not header
-			continue
-		if not row[0]:
-			continue
-		if row[12] == 'TRUE':
-			print(f'[SKIP] {row[0]} {row[1]} — cancelled')
-			continue
-		if row[13] == 'TRUE':
-			print(f'[SKIP] {row[0]} {row[1]} — skipped')
-			continue
+with open('archive.ris', 'w', encoding='utf-8') as ris:
+	with open('archive1.csv', 'r') as csvfile:
+		xlsreader = csv.reader(csvfile, delimiter=';')
+		header = True
+		for row in xlsreader:
+			if header:
+				header = not header
+				continue
+			if not row[0]:
+				continue
+			if row[12] == 'TRUE':
+				# print(f'[SKIP] {row[0]} {row[1]} — cancelled')
+				continue
+			if row[13] == 'TRUE':
+				# print(f'[SKIP] {row[0]} {row[1]} — skipped')
+				continue
 
-		author = row[1]
-		if author == '[reserved for IWD event]':
-			continue
-		if row[0] in ('2026-04-01', '2026-04-30', '2026-05-07', '2026-06-25', '2026-07-02'):
-			# handled manually
-			continue
+			author = row[1]
+			if author == '[reserved for IWD event]':
+				continue
+			if row[0] in ('2026-04-01', '2026-04-30', '2026-05-07', '2026-06-25', '2026-07-02'):
+				# handled manually
+				continue
 
-		# NB: CURRENT
-		if row[0] in ('2027-01-07', '2027-01-21', '2027-01-28'):
-			# not yet ready for publication
-			continue
+			# NB: CURRENT
+			if row[0] in ('2027-01-07', '2027-01-21', '2027-01-28'):
+				# not yet ready for publication
+				continue
 
-		sup = ''
-		note = row[8]
-		# Milan's Capita Selecta student
-		if note.find('Capita Selecta student') > 0:
-			one, two = row[8].split("'")
-			sup = normalise_human(one)
-			author += ' (MSc CS Capita Selecta)'
-			note = ''
-		if note.startswith("CapSel "):
-			author += ' (MSc CS Capita Selecta)'
-			sup = normalise_human(note.split()[-1])
-			note = ''
-		if note == 'MSc Milan':
-			note = "Milan's Master's student"
-		if note.endswith("'s Master's student"):
-			author += ' (MSc CS Final Project)'
-			sup = normalise_human(note.split("'s")[0])
-			note = ''
-		if note.find("Design Project Group") > 0:
-			author += ' (BSc TCS Design Project)'
-			sup = normalise_human(note.split("'s")[0])
-			note = ''
-		if note == "Intro. by Lisandro, Master's student":
-			author += ' (MSc CS Final Project)'
-			note = ''
-			sup = normalise_human('Lisandro')
-		if note == "Intro. by Ömer Şakar, practice for SEFM":
-			author += ' (MSc CS Final Project)'
-			note = ''
-			sup = normalise_human('Ömer Şakar')
-		if note.endswith("'s student"):
-			# NB: we don't say which programme or level
-			sup = normalise_human(note.split("'")[0])
-			note = ''
-		if note == 'Students Georgiana':
-			note = ''
-			sup = normalise_human('Georgiana')
-		if note == 'Student Milan and Stefano':
-			note = ''
-			sup = normalise_human('Milan + Stefano')
-		author = normalise_human(author)
+			sup = ''
+			note = row[8]
+			# Milan's Capita Selecta student
+			if note.find('Capita Selecta student') > 0:
+				one, two = row[8].split("'")
+				sup = normalise_human(one)
+				author += ' (MSc CS Capita Selecta)'
+				note = ''
+			if note.startswith("CapSel "):
+				author += ' (MSc CS Capita Selecta)'
+				sup = normalise_human(note.split()[-1])
+				note = ''
+			if note == 'MSc Milan':
+				note = "Milan's Master's student"
+			if note.endswith("'s Master's student"):
+				author += ' (MSc CS Final Project)'
+				sup = normalise_human(note.split("'s")[0])
+				note = ''
+			if note.find("Design Project Group") > 0:
+				author += ' (BSc TCS Design Project)'
+				sup = normalise_human(note.split("'s")[0])
+				note = ''
+			if note == "Intro. by Lisandro, Master's student":
+				author += ' (MSc CS Final Project)'
+				note = ''
+				sup = normalise_human('Lisandro')
+			if note == "Intro. by Ömer Şakar, practice for SEFM":
+				author += ' (MSc CS Final Project)'
+				note = ''
+				sup = normalise_human('Ömer Şakar')
+			if note.endswith("'s student"):
+				# NB: we don't say which programme or level
+				sup = normalise_human(note.split("'")[0])
+				note = ''
+			if note == 'Students Georgiana':
+				note = ''
+				sup = normalise_human('Georgiana')
+			if note == 'Student Milan and Stefano':
+				note = ''
+				sup = normalise_human('Milan + Stefano')
+			author = normalise_human(author)
 
-		editor = row[7]
-		# fixing a one-time bug
-		if editor == 'Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink':
-			editor = 'Arend Rensink'
-			note = ''
-		editor = normalise_human(editor)
+			editor = row[7]
+			# fixing a one-time bug
+			if editor == 'Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink':
+				editor = 'Arend Rensink'
+				note = ''
+			editor = normalise_human(editor)
 
-		print(f'[PORT] {row[0]} {row[1]}')
-		ris.write(f'TY  - ADVS\n')
-		if row[9]:
-			ris.write(f'TI  - {row[9]}\n')
-		ris.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
-		if author:
-			ris.write(f'AU  - {author}\n')
-		if sup:
-			ris.write(f'A2  - {sup}\n')
-		if editor:
-			ris.write(f'ED  - {editor}\n')
-		if row[10]:
-			ris.write(f'AB  - {normalise_abstract(row[10])}\n')
-		if note:
-			ris.write(f'C1  - {note}\n')
-		if row[11]:
-			ris.write(f'C2  - {normalise_abstract(row[11])}\n')
-		ris.write(f'ER  - \n')
-		ris.write('\n')
+			# print(f'[PORT] {row[0]} {row[1]}')
+			ris.write(f'TY  - ADVS\n')
+			if row[9]:
+				ris.write(f'TI  - {row[9]}\n')
+			ris.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
+			if author:
+				ris.write(f'AU  - {author}\n')
+			if sup:
+				ris.write(f'A2  - {sup}\n')
+			if editor:
+				ris.write(f'ED  - {editor}\n')
+			if row[10]:
+				ris.write(f'AB  - {normalise_abstract(row[10])}\n')
+			if note:
+				ris.write(f'C1  - {note}\n')
+			if row[11]:
+				ris.write(f'C2  - {normalise_abstract(row[11])}\n')
+			ris.write(f'ER  - \n')
+			ris.write('\n')
+	with open('archive2.csv', 'r') as csvfile:
+		xlsreader = csv.reader(csvfile, delimiter=';')
+		header = True
+		for row in xlsreader:
+			if header:
+				header = not header
+				continue
+			if not row[0]:
+				continue
+			dt = normalise_time_place(produce_timestamp(row[0], row[1]),"",row[8])
+			timestamp = dt.split(', ')[0]
+			title = row[6]
+			abstract = row[7]
+			editor = ''
+
+			if timestamp in ('2021-09-09', '2021-12-16'):
+				# cancelled or handled manually
+				continue
+			if not title and timestamp in ('2021-11-10',):
+				# not relevant
+				continue
+
+			if dt.find('chaired by') > -1:
+				editor = normalise_human(dt.split('chaired by ')[-1])
+				dt = dt.split(', chaired by')[0]
+
+			sup = ''
+			author = row[2]
+			if author == 'Bob, Ömer and Lukas':
+				author = 'Bob + Ömer Şakar + Lukas'
+			if author == "Aamir Farooq & Vadim Zaytsev (Universiteit Twente)":
+				author = 'Aamir Farooq (BSc TCS Research Project) + Vadim Zaytsev'
+			author = normalise_human(author)
+
+			if author.find('Holidays') > -1:
+				continue
+
+			ris.write(f'TY  - ADVS\n')
+			ris.write(f'DA  - {dt}\n')
+			note = row[4]
+			print(f'[NOTE] {note}')
+			if note == "Student (supervised by Vadim)":
+				sup = normalise_human('Vadim')
+				note = ''
+			if note == "Master's Student (supervised by Arnd)":
+				author += ' (MSc CS Final Project)'
+				sup = normalise_human('Arnd')
+				note = ''
+			if note.startswith("Master's student Capita Selecta supervised by"):
+				author += ' (MSc CS Capita Selecta)'
+				sup = normalise_human(note.split(' by ')[-1])
+				note = ''
+			if note == "PhD Student at Aarhus University, supervised by Jaco van de Pol":
+				author += ' (Aarhus University)'
+				sup = normalise_human('Jaco van de Pol')
+				note = ''
+			if note == 'Bachelor design project' or note == 'Bachelor students' and dt.startswith('2021-11-10'):
+				author = normalise_human(author.replace(', ', ' + ')) + ' (BSc TCS Design Project)'
+				note = ''
+
+
+			if len(title) > 60 and not abstract:
+				abstract = title
+				title = note
+				note = ''
+
+			if title:
+				ris.write(f'TI  - {title}\n')
+			if row[2]:
+				ris.write(f'AU  - {author}\n')
+			if abstract:
+				ris.write(f'AB  - {abstract}\n')
+			if sup:
+				ris.write(f'A2  - {sup}\n')
+			if editor:
+				ris.write(f'ED  - {editor}\n')
+			# if row[10]:
+			# 	ris.write(f'AB  - {normalise_abstract(row[10])}\n')
+			if note:
+				ris.write(f'C1  - {note}\n')
+			# if row[11]:
+			# 	ris.write(f'C2  - {normalise_abstract(row[11])}\n')
+			ris.write(f'ER  - \n')
+			ris.write('\n')

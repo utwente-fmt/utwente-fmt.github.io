@@ -59,3 +59,11 @@ C1  - Guest Fernando
 AB  - Global sustainability goals from the United Nations highlight the urgent need to reduce the carbon footprint of ICT systems. To address this, the Green Team Alarcos, my research group, developed a physical hardware-based measurement device to measure software energy consumption. Building on these measurement foundations, my research focuses on identifying energy-intensive software components and optimizing them. We also introduce the AI-driven side of optimization by specifically investigating the energy usage of agent-based software development workflows to automate sustainable coding practices.
 ER  - 
 
+TY  - ADVS
+DA  - 2021-12-16, 15:45, Zilverling 4070
+AU  - Lisandro Jimenez-Roa (FMT)
+C1  - PhD Candidate (University of Twente)
+ED  - Stefano Nicoletti (FMT)
+TI  - Model degradation of sewer pipe networks via survival analysis
+AB  - Sewer pipe networks are engineering systems of vital importance for public health in urban areas. These types of systems have several dependencies (e.g., structural, with other systems, economic, etc.) that if not considered, could lead existing models to be inaccurate in predicting future performance. Part of our research is to evaluate the impact of considering these dependencies in the calculation of prognostic metrics, reliability, and maintenance strategies.\nWe build our models based on real-world inspection data and therefore need appropriate techniques that consider the requirements imposed by our dataset. One of these techniques is Survival Analysis (SA), which is a statistical approach used to investigate the time-to-event through a so-called survival function, which represents the probability of an event of interest (typically a failure) to occur beyond a certain time in the future. SA is useful when dealing with censored data, the latter corresponds to data sets where for some individuals the event is not observed within a study period.\nIn this presentation, I will (i) describe my case study and associated data set, (ii) explain the general concepts used in SA, (iii) show some preliminary results, and (iv) discuss potential directions that address the limitations we have so far encountered.
+ER  - 
