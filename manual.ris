@@ -383,3 +383,42 @@ TI  - Testing Distributed Systems
 AB  - Almost all applications we use today run on top of a large-scale distributed system. These distributed systems provide certain guarantees to the application developers, e.g., some transactional isolation guarantees. However, it is difficult to design and implement distributed systems correctly to meet their guarantees. They are error-prone since the developers have to reason about a large number of possible event interleaving’s due to asynchronous message-based communication, arbitrary message delays, message losses, network partitions, and process failures. Testing methods for distributed systems aim at finding errors by exploring the space of event interleaving’s and failures. In this talk, I will briefly introduce the questions in this domain and go over the key ideas in our recent methods for efficient testing of distributed systems.
 ER  - 
 
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-02-03, 15:45, Zilverling 4070
+AU  - Joost Sessink (MSc CS Capita Selecta)
+A2  - Marieke Huisman (FMT)
+ED  - Bram Kohlen (FMT)
+TI  - Adding support for the Java ArrayList Class in VerCors
+AB  - I will talk about the project I have done with VerCors for my Capita Selecta course. I used VerCors to verify a dummy implementation of the Java class ArrayList.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-02-10, 15:45, Zilverling 4070
+AU  - Nico Plat (FMT guest researcher)
+ED  - Stefano Nicoletti (FMT)
+TI  - Formal methods revisited
+AB  - In this talk I will introduce myself to the FMT group. Although not my main focus, formal methods have always been of interest to me, and have almost continuously played a role in my professional career, be it to a limited extend. Aim is to identify common subjects of interest that can benefit most from my experience, knowledge and skills.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-02-24, 15:45, Online
+AU  - Pau Comas Herrera (Universitat Autònoma de Barcelona)
+ED  - Djurre van der Wal (FMT)
+TI  - Training Futsal AIs in Unity with Reinforcement Learning
+AB  - Reinforcement learning is a modern unsupervised learning approach that allows to create intelligent players for game theory scenarios. With Unity ML-Agents Toolkit, developers can create games in the Unity game IDE that support the application of state-of-the-art machine learning algorithms for AI player trainings. In this project, we create different Futsal based game environments, design and train RL intelligent models and assess different RL techniques. This work contributes to the Unity and RL community with a methodology to create games that support the toolkit, research and results of different test configurations for agent's trainings and an open repository of the work that can be freely accessed and used.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-03-10, 15:45, Zilverling 4070
+AU  - Vadim Zaytsev (FMT)
+A3  - Marcus Gerhold (FMT)
+ED  - Milan Lopuhaä-Zwakenberg (FMT)
+TI  - WAG at the FMT
+AB  - Assigning probabilities to production rules of context-free grammars has proven to be a successful method to introduce consistent ordering on the set of parse trees, and therefore employ efficient filtering mechanisms at the parsing or generating stage. There have been a number of known applications of probabilistic and weighted context-free grammars in many domains like natural language processing, computer vision, biosequence processing, password cracking, constraint solving, equation discovery, reinforcement learning, etc.\nHowever, there are limitations in the expressiveness of weighted context-free grammars, which are inherent to their definition and linked to the possibility to prove their desired properties. We have observed that at least some of these shortcomings can be addressed by proposing a new class of grammars that combine explicit ordering of derivations with attributes assigned to nonterminal symbols.\nIn this colloquium presentation we will introduce the audience to the concept, propose a formalisation and present a selection of points of attention of our currently ongoing research.
+LK  - https://circus.github.io/wag/
+ER  - 
+

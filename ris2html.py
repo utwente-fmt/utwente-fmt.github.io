@@ -121,6 +121,8 @@ for key in data:
 			text.append(item('Speaker', linkify(entry['AU'])))
 		if 'A2' in entry:
 			text.append(item('Supervisor', linkify(entry['A2'])))
+		if 'A3' in entry:
+			text.append(item('Joint work with', linkify(entry['A3'])))
 		if 'ED' in entry:
 			text.append(item('Chair', linkify(entry['ED'])))
 		materials = []

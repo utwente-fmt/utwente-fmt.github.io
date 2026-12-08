@@ -664,6 +664,7 @@ DS  - Nhat/Ömer’s spreadsheet
 DA  - 2024-12-12, 14:00, Ravelijn 2503
 TI  - Nested Conditions
 AU  - Arend Rensink (FMT)
+A3  - Andrea Corradini (University of Pisa)
 ED  - Nhat Bui (FMT)
 AB  - Nested conditions are a graph-based way to express first-order formulas, which integrates well with the modelling formalism of Graph Transformation. In the degenerate case where the nested conditions are just single graphs (meaning there is actually no nesting), morphisms between them provide a sound and complete "syntactic" characterisation of implication within the corresponding - quite restricted - fragment of FOL. In this presentation I will discuss an expressively equivalent variant of nested conditions in which morphisms cover a larger subset of FOL implication, and pose the hypothesis that it may be possible to come to a complete characterisation for the full logic.\nThis is joint work with Andrea Corradini, University of Pisa; part of it was published in the recent Festschrift of J.P. Katoen.
 C1  - FMT member
@@ -1516,9 +1517,11 @@ ER  -
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-01-13, Zilverling 4070
-TI  - Point cloud segmentation: A case study of railway catenary arches Joint work with: Bram Ton (Saxion), Jeroen Linssen (Saxion), and Students
+TI  - Point cloud segmentation: A case study of railway catenary arches
 AU  - Faizan Ahmed (FMT)
 AB  - Point clouds are sets of spatial data points captured by 3D scanning techniques such as lidar. These point clouds contain many million data points, resulting in 3D representations of the railway environment. Point cloud data can be used to create machine learning models that can classify the object in rail infrastructure automatically. We recently completed a project from Strukton where the objective was to segment point clouds representation of catenary arches. I will talk about the current state of the art, the application/challenges of deep learning models, and the project's overall progress.
+A3  - Bram Ton (Saxion) + Jeroen Linssen (Saxion) + and Students
+ED  - Stefano Nicoletti (FMT)
 C1  - Lecturer UT
 ER  - 
 
@@ -1528,6 +1531,7 @@ DA  - 2022-01-20, Online
 TI  - Redesigning the course "Programming Principles, Patterns, and Processes"
 AU  - Petra van den Bos (FMT)
 AB  - I will present you my ideas for teaching the course "Programming Principles, Patterns, and Processes". It is a core course of the  Software Technology Master's, addressing several topics in software engineering. I will teach it, for the first time, in quartile 4 of this year. During the  presentation, I'm interested in getting some feedback and input from you (note: you don't have to be a teacher, feedback at any level is welcome). This will help me to improve and finish my plans for the course. So please join my presentation if in any way you are interested or curious about this course!
+ED  - Stefano Nicoletti (FMT)
 C1  - Assistant Professor
 ER  - 
 
@@ -1537,20 +1541,8 @@ DA  - 2022-01-27, Online
 TI  - Mechanically Finding the Right Probabilities in Markov Models 
 AU  - Joost-Pieter Katoen (FMT + RWTH Aachen)
 AB  - Markov chains are central in performance and dependability analysis, whereas Markov decision processes are key in stochastic decision making and planning in AI. A standard assumption in these models is that all probabilities are precisely known a priori. In many cases, this assumption is too severe. System quantities such as component fault rates, molecule reaction rates, packet loss ratios, etc. are often not, or at best partially, known. This talk surveys the analysis of parametric Markov models whose transitions are labelled with functions over a finite set of parameters. These models are symbolic representations of uncountably many concrete probabilistic models, each obtained by instantiating the parameters. We consider various analysis problems for a given logical specification φ: do all parameter instantiations within a given region of parameter values satisfy φ?, which instantiations satisfy φ and which ones do not?, and how can all such instantiations be characterised, either exactly or approximately? We address theoretical complexity results and describe the main ideas underlying state-of-the-art algorithms that established an impressive leap over the last decade enabling the fully automated analysis of models with millions of states and thousands of parameters. Examples from distributed computing, satellites and AI illustrate the applicability of these parameter synthesis techniques.
+ED  - Stefano Nicoletti (FMT)
 C2  - Professor UT & RWTH Aachen University Germany
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-02-03, Zilverling 4070
-AU  - Joost Sessink (MSc CS Capita Selecta)
-A2  - Marieke Huisman (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-02-10, Zilverling 4070
-AU  - Nico Plat
 ER  - 
 
 TY  - ADVS
@@ -1559,13 +1551,8 @@ DA  - 2022-02-17, Zilverling 4070
 TI  - Refinement of Parallel Algorithms down to LLVM
 AU  - Peter Lammich (FMT)
 AB  - We present a stepwise refinement approach to develop verified parallel algorithms, down to efficient LLVM code. The resulting algorithms' performance is competitive with their counterparts implemented in C/C++. Our approach is backwards compatible with the Isabelle Refinement Framework, such that existing sequential formalizations can easily be adapted or re-used. As case study, we verify a simple parallel sorting algorithm, and show that it performs on par with its C++ implementation, and is competitive to state-of-the-art parallel sorting algorithms.
+ED  - Stefano Nicoletti (FMT)
 C1  - Assistant Professor UTwente
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-02-24, Online
-AU  - Pau Comas Herrera
 ER  - 
 
 TY  - ADVS
@@ -1574,66 +1561,70 @@ DA  - 2022-03-03, Zilverling 4070
 TI  - A Systematic Test Approach for Simultaneous Localization and Mapping
 AU  - Philip Tasche (FMT)
 AB  - To introduce myself to the FMT group, I will talk about my Master's thesis. SLAM is a class of robotics algorithms for mapping an environment. This is vital for autonomous robotics. However, there is currently no well-founded system to SLAM testing. In this Master's thesis, I do my best to develop such a systematic approach.
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-03-10
-AU  - Vadim Zaytsev and Marcus Gerhold
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-03-17
 AU  - Ömer Şakar (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-03-24
 AU  - Tannaz Zameni (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-03-31
 AU  - Bram Kohlen (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-04-07
 AU  - ETAPS
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-04-14, Extra session from 9:50 to 11:30 (4 groups)
 AU  - Design Project Session (Naum Tomov)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-04-14, Design Projects (3 groups)
 AU  - Design Project Session (Irvin Verio, Duc Le)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-04-21
 AU  - Djurre van der Wal (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-04-28
 AU  - Carlos Esteban Budde
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-05-12
 AU  - Milan Lopuhaä-Zwakenberg (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1641,6 +1632,7 @@ DS  - Stefano’s archive spreadsheet
 DA  - 2022-05-19
 AU  - Mohammad Mousavi
 AB  - The talk will start with a broad overview of our research philosophy on trust in autonomous systems. We will review some of the ongoing projects at our group in this context. Subsequently, we present a novel notion of doping cleanness for cyber-physical systems. This notion allows for perturbing the inputs and observing the perturbed outputs both in the time- and value-domains. We instantiate our definition using existing techniques for conformance testing and runtime monitoring for cyber-physical systems. We show that our generalised definitions are essential in a data-driven method for doping detection and apply our definitions to a case study concerning diesel emission tests. We report on the doping detection results on the NOx emission of a particular diesel vehicle. The talk is based on joint work with the following people:  Sebastian Biewer (Saarland University), Rayna Dimitrova (CISPA Saarbrücken), Michael Fris (Automotive Powertrain HTW Saar), Maciej Gazda (University of Sheffield), Thomas Heinze (Automotive Powertrain HTW Saar), and Holger Hermanns (Saarland University).
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1649,41 +1641,48 @@ DA  - 2022-06-02
 TI  - Formal Specifications Investigated: A Classification and Analysis of Annotations for Deductive Verifiers
 AU  - Sophie Lathouwers (FMT)
 AB  - Deductive verification can be used to ensure properties about all possible behaviours of a program, even when the program is parameterised and has an unbounded state space. But to achieve this, the user needs to specify what the desired properties are, and often needs to guide the prover with auxiliary annotations. This specification bottleneck makes the process difficult and time-consuming for the user. Researchers therefore often suggest to automatically generate specifications. However, tools that generate specifications are often only evaluated on a limited data set which makes it difficult to understand their impact on the overall verification process. In this talk I will present a taxonomy that provides an overview of the different types of specifications that are needed for deductive verification. We have used this taxonomy to analyse a data set of verified Java programs which shows us how often these different types of specifications are used. Moreover, I show how our results can be used to evaluate the impact of specification generators.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-06-09
 AU  - Month of Education - Closing Conference
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-06-14
 AU  - Akshay Dhonthi
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-06-16
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-06-23
 AU  - Tim Kemp
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-06-30
 AU  - Luciano Putruele
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-07-01
 AU  - Bram Dekker
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1692,6 +1691,7 @@ DA  - 2022-07-07, Zilverling 4070
 TI  - Static verification of Ford-Fulkerson Algorithm for maximum flow
 AU  - Andrej Pistek
 AB  - The Ford-Fulkerson algorithm is a greedy algorithm that computes maximum flow in a flow network. The maximum flow problem involves finding a flow through a flow network that obtains the maximum flow rate. Among others, the applications of maxflow are in bipartite matching, network reliability, image segmentation or network connectivity. Static software verification is a verification performed without executing any program with respect to a given formal specification. In this talk, I will present how the static verification tool VerCors can be used to formally verify the Ford-Fulkerson algorithm.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1700,6 +1700,7 @@ DA  - 2022-07-21, Zilverling 4070
 TI  - Automatic Inference of Fault Trees using Reinforcement Learning
 AU  - Jander Gilbers
 AB  - Fault Tree analysis is a widely used method for dependability evaluation of systems. Fault Trees (FTs) are graphical representations of a system that show how failures of individual parts of a system can cause system failure. To avoid the costly and error-prone manual creation of FTs by human experts, we aim to automatically infer fault trees from data instead. Research in other fields of computer science use machine and deep learning to infer and optimize graph-based models, such as designing convolutional-neural networks. Inspired by those works, we want to explore a new path in automatic FT inference. We present how Reinforcement Learning (RL) can be used to automate the inference of Fault Trees. In this talk, I will show the current state of my Master's thesis project. In particular, I will present how FT inference can be formulated as a RL problem, give an overview of the algorithm, and show some preliminary results.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1708,6 +1709,7 @@ DA  - 2022-08-25, Zilverling 4070
 TI  - Static verification of Ford-Fulkerson Algorithm for maximum flow
 AU  - Andrej Pistek
 AB  - The Ford-Fulkerson algorithm is a greedy algorithm that computes maximum flow in a flow network. The maximum flow problem involves finding a flow through a flow network that obtains the maximum flow rate. Among others, the applications of maxflow are in bipartite matching, network reliability, image segmentation or network connectivity. Static software verification is a verification performed without executing any program with respect to a given formal specification. In this talk, I will present how the static verification tool VerCors can be used to formally verify the Ford-Fulkerson algorithm.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1716,6 +1718,7 @@ DA  - 2022-09-01, Zilverling 4070
 TI  - Correct Probabilistic Model Checking with Floating-Point Arithmetic
 AU  - Arnd Hartmanns (FMT)
 AB  - Probabilistic model checking computes probabilities and expected values related to designated behaviours of interest in Markov models. As a formal verification approach, it is applied to critical systems; thus we trust that probabilistic model checkers deliver correct results. To achieve scalability and performance, however, these tools use finite-precision floating-point numbers to represent and calculate probabilities and other values. As a consequence, their results are affected by rounding errors that may accumulate and interact in hard-to-predict ways. In this presentation, I show how to implement fast *and* correct probabilistic model checking by exploiting the ability of current hardware to control the direction of rounding in floating-point calculations. I outline the complications in achieving correct rounding from higher-level programming languages, describe the implementation as part of the Modest Toolset's mcsta model checker, and exemplify the tradeoffs between performance and correctness based on an extensive experimental evaluation across different operating systems and CPU architectures. This presentation is based on my paper of the same title presented at TACAS 2022.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1724,6 +1727,7 @@ DA  - 2022-09-08
 TI  - Parallel SCC Detection for Model Checking – Model Checking for Parallel SCC detection
 AU  - Jaco van de Pol (Aarhus University)
 AB  - I will remind you of Vincent’s multicore algorithm for the parallel detection of Strongly Connected Components. The algorithm uses a concurrent Union-Find forest to share partial SCCs. As a consequence, we get parallel speedup even if the graph consists of a single SCC. The algorithm works on-the-fly, so it is useful for parallel LTL model checking. Since parallel graph algorithms are error prone, and this one is used in verification tools, we would like to verify it. We will report a first step, modeling the algorithm in TLA+ and model checking it for instances with a few workers and small graphs.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1732,30 +1736,35 @@ DA  - 2022-09-15, Zilverling 4070
 TI  - Sampling-Based Verification of CTMCs with Uncertain Rates
 AU  - Matthias Volk (FMT)
 AB  - Continuous-time Markov chains (CTMCs) are widely used to model stochastic systems with exponentially distributed delays, such as queueing systems, epidemic models or fault trees. Typically, the transition rates of CTMCs have to be precisely known. We employ uncertain parametric CTMCs with parametric transition rates and a prior on the parameter values. The prior encodes uncertainty about the actual transition rates, while the parameters allow dependencies between transition rates. Sampling the parameter values from the prior distribution then yields a concrete CTMC, for which we may compute relevant reachability probabilities. We provide a principled solution, based on a technique called scenario-optimization, to the following problem: From a finite set of parameter samples and a user-specified confidence level, compute prediction regions on the reachability probabilities. The prediction regions should (with high probability) contain the reachability probabilities of a CTMC induced by any additional sample. To boost the scalability of the approach, we employ standard abstraction techniques and adapt our methodology to support approximate reachability probabilities. Experiments with various well-known benchmarks show the applicability of the approach. This presentation is joint work with Thom Badings, Nils Jansen, Sebastian Junges (all from Radboud University, Nijmegen), and Marielle Stoelinga.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-09-22
 AU  - FMT Group Outing
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-09-29
 AU  - Vadim Zaytsev/Capita Selecta Student
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-10-06, Zilverling 4070
 AU  - Reinier Stribos
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-10-13
 AU  - CS Event
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1764,29 +1773,34 @@ DA  - 2022-10-18, https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZGY4NGU
 TI  - Inferring assertion-based program specification
 AU  - Nazareno Aguirre
 AB  - Analyzing software reliability requires a specification of the intended behavior of the software under analysis, and at the source code level, such specifications typically take the form of assertions. Unfortunately, software many times lacks such specifications, and thus inferring them from existing software elements such as source code, code comments, or program executions, is important as it can facilitate more effective software analysis. In this talk I will describe our current attempts to tackle specification inference, via techniques that produce program specifications by executing the program’s source code. These techniques: (i) exploit program executions to obtain samples of the current program behavior, (ii) use program/state mutation to get samples that deviate from the program behavior, and (iii) use some generation mechanism to produce assertions capturing the “valid” program executions, while rejecting the “deviating” ones. The techniques differ on how these three components are realized and composed, and in particular, in the approach used for assertion generation; evolutionary search and fuzzing are two specific mechanisms we have recently explored for this latter task.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-10-20
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-10-27
 AU  - Leonardo Diamonte
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-11-03
 AU  - Sophie Lathouwers (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-11-08, Zilverling 2126
 AU  - Presentations Bachelor Students
+ED  - Stefano Nicoletti (FMT)
 C1  - BSc Students Supervised by Yeray
 ER  - 
 
@@ -1801,36 +1815,42 @@ TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-11-17
 AU  - Joël Ledelay
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-11-24
 AU  - Marcus Gerhold (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-12-01
 AU  - Milan Lopuhaä-Zwakenberg (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-12-05, RA2334, 11:00-12:00
 AU  - Azqa Nadeem
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-12-08
 AU  - Giuseppe Primiero
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2022-12-13
 AU  - Alexander Stekelenburg (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1839,6 +1859,7 @@ DA  - 2022-12-15
 TI  - Program Synthesis for Networks
 AU  - Hossein Hojjat
 AB  - Synthesis is a powerful technique that can dramatically increase the productivity of programmers by automating the construction of complex code. Computer networks is an area where synthesis is particularly promising. This talk will present highlights from recent work using synthesis to generate correct-by-construction network programs.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1942,7 +1963,8 @@ DS  - Stefano’s archive spreadsheet
 DA  - 2023-04-06
 TI  - Automatic Grammar Repair
 AU  - Bernd Fischer (Stellenbosch University)
-AB  - Grammars are software too, but like other software they can contain bugs, too. How can we automatically find, and more importantly, fix these bugs? This talk describes gfixr, the first tool that automatically repairs faults in context-free grammars: given a grammar that fails some tests in a test suite, it iteratively and gradually transforms the grammar until all tests pass. Our core idea is to use spectrum-based fault localization to identify promising repair sites, and to apply grammar patches at these sites whenever they satisfy explicitly formulated pre-conditions necessary to potentially improve the grammar. In passive repair, we only repair against a fixed input test suite as target.In active repair, we exploit an oracle in the form of a black-box parser for the target language to incorporate a test suite enrichment into the repair process. We generate additional tests from each repair candidate and use the oracle to ascertain the outcome of each of these tests. We show that both variants are effective in fixing real faults in grammars but that active repair is more precise than passive repair. Joint work with Moeketsi Raselimo.
+AB  - Grammars are software too, but like other software they can contain bugs, too. How can we automatically find, and more importantly, fix these bugs? This talk describes gfixr, the first tool that automatically repairs faults in context-free grammars: given a grammar that fails some tests in a test suite, it iteratively and gradually transforms the grammar until all tests pass. Our core idea is to use spectrum-based fault localization to identify promising repair sites, and to apply grammar patches at these sites whenever they satisfy explicitly formulated pre-conditions necessary to potentially improve the grammar. In passive repair, we only repair against a fixed input test suite as target.In active repair, we exploit an oracle in the form of a black-box parser for the target language to incorporate a test suite enrichment into the repair process. We generate additional tests from each repair candidate and use the oracle to ascertain the outcome of each of these tests. We show that both variants are effective in fixing real faults in grammars but that active repair is more precise than passive repair.
+A3  - Moeketsi Raselimo
 C2  - Bernd Fischer obtained his MSc in Computer Science at TU Braunschweig, Germany, in 1990 and worked there afterwards as a Research and Teaching Assistant. He obtained his PhD in Computer Science at U Passau, Germany, in 2001. From 1998 to 2006, he was a researcher with RIACS at the NASA Ames Research Center in Mountain View, California. In 2006, he was appointed as Senior Lecturer at the University of Southampton, UK. Since 2013, he has been at Stellenbosch University, South Africa, where he suffered as Head of Division from 2018 to 2021. Fischer seems to be incapable of making up his mind. He has worked on logic-based component retrieval, template-based program synthesis, verification of generated code, SMT-based bounded model checking, concurrency verification via sequentialization, domain-specific languages, concept-based data exploration, grammar-based testing, grammar repair and learning, and spectrum-based fault localization. Along the way, he has graduated 10 PhD and 6 MSc research students, and written about 100 papers.
 ER  - 
 

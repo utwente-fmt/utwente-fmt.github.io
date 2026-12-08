@@ -98,6 +98,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				continue
 
 			author = row[1]
+			joint = ''
 			if author == '[reserved for IWD event]':
 				continue
 			if row[0] in ('2026-04-01', '2026-04-30', '2026-05-07', '2026-06-25', '2026-07-02'):
@@ -158,6 +159,11 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				note = ''
 			chair = normalise_human(chair)
 
+			abstract = normalise_abstract(row[10])
+			if abstract.find('This is joint work with Andrea Corradini, University of Pisa')>-1:
+				# one time "fix"
+				joint = 'Andrea Corradini (University of Pisa)'
+
 			# print(f'[PORT] {row[0]} {row[1]}')
 			ris.write(f'TY  - ADVS\n')
 			ris.write(f'DS  - Nhat/Ömer’s spreadsheet\n')
@@ -168,10 +174,12 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				ris.write(f'AU  - {author}\n')
 			if sup:
 				ris.write(f'A2  - {sup}\n')
+			if joint:
+				ris.write(f'A3  - {joint}\n')
 			if chair:
 				ris.write(f'ED  - {chair}\n')
-			if row[10]:
-				ris.write(f'AB  - {normalise_abstract(row[10])}\n')
+			if abstract:
+				ris.write(f'AB  - {abstract}\n')
 			if note:
 				ris.write(f'C1  - {note}\n')
 			if row[11]:
@@ -190,12 +198,13 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			dt = normalise_time_place(produce_timestamp(row[0], row[1]),"",row[8])
 			timestamp = dt.split(', ')[0]
 			title = row[6]
-			abstract = row[7]
+			abstract = normalise_abstract(row[7])
 			chair = ''
 			bio = ''
+			joint = ''
 			note = row[4]
 
-			if timestamp in ('2021-09-09', '2021-12-16'):
+			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10'):
 				# cancelled or handled manually
 				continue
 			if not title and timestamp in ('2021-11-10',):
@@ -226,11 +235,24 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 						chair = normalise_human('Mohsen Safari')
 					else:
 						chair = normalise_human('Stefano')
+				if timestamp.startswith('2022'):
+					chair = normalise_human('Stefano')
 
 			if timestamp == '2021-09-16':
 				# one time enhancement
 				author += ' (MSc EmSys Capita Selecta)'
 				sup = normalise_human('Vadim')
+
+			if title.find('Joint work with:') > -1:
+				a,b = title.split('Joint work with:')
+				title = a.strip()
+				joint = b.strip().replace(', ', ' + ')
+			if abstract.find('Joint work with') > -1:
+				a,b = abstract.split('Joint work with')
+				abstract = a.strip()
+				joint = b.strip().replace(', ', ' + ')
+				if joint.endswith('.'):
+					joint = joint[:-1]
 
 			ris.write(f'TY  - ADVS\n')
 			ris.write(f'DS  - Stefano’s archive spreadsheet\n')
@@ -272,6 +294,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				ris.write(f'AB  - {normalise_abstract(abstract)}\n')
 			if sup:
 				ris.write(f'A2  - {sup}\n')
+			if joint:
+				ris.write(f'A3  - {joint}\n')
 			if chair:
 				ris.write(f'ED  - {chair}\n')
 			if note:
