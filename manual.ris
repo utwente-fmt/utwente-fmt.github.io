@@ -1,14 +1,16 @@
 TY  - ADVS
-TI  - From Reliability Block Diagrams to Quantitative Analysis
+DS  - Vadim’s email archive
 DA  - 2026-04-01, 14:00, Zilverling 2126
+TI  - From Reliability Block Diagrams to Quantitative Analysis
 AU  - Agus Viglianco
 ED  - Nhat Bui (FMT)
 AB  - Reliability Block Diagrams (RBDs) are a widely used formalism for modeling system reliability at a high level of abstraction. However, their informal nature limits the kinds of analyses that can be performed in a principled and automated way.\nIn this talk, I present a formal semantics for an extended class of RBDs, capturing both functional structure and dependency relations between components. The semantics is given in terms of Input/Output Stochastic Automata with urgency (IOSA), ensuring well-defined behavior through weak determinism.\nBuilding on this foundation, I introduce a translation into the JANI modeling language, enabling quantitative analysis using the Modest Toolset. This allows us to compute reliability metrics such as failure probabilities and expected time to failure.\nThe overall approach provides a systematic path from intuitive reliability models to formally analyzable stochastic systems.
 ER  - 
 
 TY  - ADVS
-TI  - Motorbike Optimisation Simulator and Live Driver Coaching
+DS  - Vadim’s email archive
 DA  - 2026-04-13, 14:30, Ravelijn 4237
+TI  - Motorbike Optimisation Simulator and Live Driver Coaching
 AU  - ? (BSc TCS Design Project)
 A2  - Faizan Ahmed (FMT)
 ED  - Ömer Sayilir (FMT)
@@ -16,8 +18,9 @@ AB  - The project is a high-performance simulation designed to aid the integrati
 ER  - 
 
 TY  - ADVS
-TI  - Learning Path Trajectory
+DS  - Vadim’s email archive
 DA  - 2026-04-13, 14:45, Ravelijn 4237
+TI  - Learning Path Trajectory
 AU  - ? (BSc TCS Design Project)
 A2  - Faizan Ahmed (FMT)
 ED  - Ömer Sayilir (FMT)
@@ -25,8 +28,9 @@ AB  - This is a project about implementing a trajectory for students to receive 
 ER  - 
 
 TY  - ADVS
-TI  - Taking UTML to the next level
+DS  - Vadim’s email archive
 DA  - 2026-04-13, 15:00, Ravelijn 4237
+TI  - Taking UTML to the next level
 AU  - ? (BSc TCS Design Project)
 A2  - Ernst Moritz Hahn (FMT) + David Huistra (FMT)
 ED  - Ömer Sayilir (FMT)
@@ -34,8 +38,9 @@ AB  - UTML is a webapp used in various courses at the UT to create UML diagrams.
 ER  - 
 
 TY  - ADVS
-TI  - BrickSyncer: syncing bricks to stores for bricks
+DS  - Vadim’s email archive
 DA  - 2026-04-13, 15:15, Ravelijn 4237
+TI  - BrickSyncer: syncing bricks to stores for bricks
 AU  - ? (BSc TCS Design Project)
 A2  - Vadim Zaytsev (FMT)
 ED  - Ömer Sayilir (FMT)
@@ -43,16 +48,18 @@ AB  - Brickworkz (Unbrickable) is a social enterprise that operates an online LE
 ER  - 
 
 TY  - ADVS
-TI  - An Actual Causality Calculus for Process Algebra
+DS  - Vadim’s email archive
 DA  - 2026-06-25, 14:00, Ravelijn 4237
+TI  - An Actual Causality Calculus for Process Algebra
 AU  - Nadine Muller (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - Understanding not only how systems behave, but also why certain behaviours arise is a central challenge in formal methods. Process algebras provide well-established frameworks for modelling concurrent systems, with behavioural equivalences such as bisimilarity capturing observable actions. However, these notions abstract away from the variables that define system behaviour. In contrast, the theory of actual causality (AC) by Joseph Halpern and Judea Pearl (H&P) defines causality via counterfactual reasoning, where interventions act directly on variables. In this work, we introduce a causal calculus for process algebras that enables reasoning about causes of behavioural properties. The calculus combines (Hennessy-Milner) logical formulae, variable-level tests, and intervention operators, expressing causal statements over process-algebraic specifications. A key insight is that variables must be treated as first-class entities: interventions correspond to syntactic redefinitions of process variables. As a consequence, bisimilar systems may differ under counterfactual analysis, due to differences in their internal structure! Our approach yields a multi-layered framework bridging process algebra, modal logic, and causality, enabling reasoning about causal statements, in accordance with the modified H&P notion of causality.
 ER  - 
 
 TY  - ADVS
-TI  - Environment for the identification, analysis and refactoring of energy-intensive software components
+DS  - Vadim’s email archive
 DA  - 2026-07-02, 14:00, Ravelijn 4237
+TI  - Environment for the identification, analysis and refactoring of energy-intensive software components
 AU  - Carlos Pulido Hernández (Universidad de Castilla-La Mancha)
 ED  - Ömer Sayilir (FMT)
 C1  - Guest Fernando
@@ -60,10 +67,22 @@ AB  - Global sustainability goals from the United Nations highlight the urgent n
 ER  - 
 
 TY  - ADVS
+DS  - Vadim’s email archive
 DA  - 2021-12-16, 15:45, Zilverling 4070
 AU  - Lisandro Jimenez-Roa (FMT)
 C1  - PhD Candidate (University of Twente)
 ED  - Stefano Nicoletti (FMT)
 TI  - Model degradation of sewer pipe networks via survival analysis
 AB  - Sewer pipe networks are engineering systems of vital importance for public health in urban areas. These types of systems have several dependencies (e.g., structural, with other systems, economic, etc.) that if not considered, could lead existing models to be inaccurate in predicting future performance. Part of our research is to evaluate the impact of considering these dependencies in the calculation of prognostic metrics, reliability, and maintenance strategies.\nWe build our models based on real-world inspection data and therefore need appropriate techniques that consider the requirements imposed by our dataset. One of these techniques is Survival Analysis (SA), which is a statistical approach used to investigate the time-to-event through a so-called survival function, which represents the probability of an event of interest (typically a failure) to occur beyond a certain time in the future. SA is useful when dealing with censored data, the latter corresponds to data sets where for some individuals the event is not observed within a study period.\nIn this presentation, I will (i) describe my case study and associated data set, (ii) explain the general concepts used in SA, (iii) show some preliminary results, and (iv) discuss potential directions that address the limitations we have so far encountered.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2021-01-07, 15:45, Online
+AU  - Hans-Dieter Hiep
+A2  - Frank de Boer
+C1  - PhD Student (Leiden University and Centrum Wiskunde & Informatica)
+ED  - Mohsen Safari (FMT)
+TI  - History-based Specification and Verification of Java Collections
+AB  - In this feasibility study we discuss reasoning about the correctness of Java interfaces using histories, with a particular application to Java's Collection interface. We introduce a new specification method (in the KeY theorem prover) using histories, that record method invocations and their parameters on an interface. We outline the challenges of proving client code correct with respect to arbitrary implementations, and describe a practical specification and verification effort of part of the Collection interface using KeY.\n(This is an extended version of the talk given at iFM2020.) Joint work with: Jinting Bian, Frank de Boer, Stijn de Gouw
 ER  - 

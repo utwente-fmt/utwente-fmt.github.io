@@ -106,7 +106,8 @@ for key in data:
 	for entry in sorted(data[key], key=lambda x:x['DA']):
 		wd = list('☐☐☐☐☐')
 		try:
-			wd[datetime(int(entry['DA'][:4]),int(entry['DA'][5:7]),int(entry['DA'][8:10])).weekday()] = '■'
+			tmp = datetime(int(entry['DA'][:4]),int(entry['DA'][5:7]),int(entry['DA'][8:10]))
+			wd[tmp.weekday()] = f'<span title="{tmp.strftime("%A")}">■</span>'
 		except ValueError:
 			pass
 		wd = ''.join(wd)

@@ -151,24 +151,25 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				sup = normalise_human('Milan + Stefano')
 			author = normalise_human(author)
 
-			editor = row[7]
+			chair = row[7]
 			# fixing a one-time bug
-			if editor == 'Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink':
-				editor = 'Arend Rensink'
+			if chair == 'Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink':
+				chair = 'Arend Rensink'
 				note = ''
-			editor = normalise_human(editor)
+			chair = normalise_human(chair)
 
 			# print(f'[PORT] {row[0]} {row[1]}')
 			ris.write(f'TY  - ADVS\n')
+			ris.write(f'DS  - Ömer/Nhat’s spreadsheet\n')
+			ris.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
 			if row[9]:
 				ris.write(f'TI  - {row[9]}\n')
-			ris.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
 			if author:
 				ris.write(f'AU  - {author}\n')
 			if sup:
 				ris.write(f'A2  - {sup}\n')
-			if editor:
-				ris.write(f'ED  - {editor}\n')
+			if chair:
+				ris.write(f'ED  - {chair}\n')
 			if row[10]:
 				ris.write(f'AB  - {normalise_abstract(row[10])}\n')
 			if note:
@@ -190,7 +191,9 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			timestamp = dt.split(', ')[0]
 			title = row[6]
 			abstract = row[7]
-			editor = ''
+			chair = ''
+			bio = ''
+			note = row[4]
 
 			if timestamp in ('2021-09-09', '2021-12-16'):
 				# cancelled or handled manually
@@ -200,8 +203,11 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				continue
 
 			if dt.find('chaired by') > -1:
-				editor = normalise_human(dt.split('chaired by ')[-1])
+				chair = normalise_human(dt.split('chaired by ')[-1])
 				dt = dt.split(', chaired by')[0]
+			if note.find('Chaired by') > -1:
+				chair = normalise_human(note.split('Chaired by ')[-1].replace(')',''))
+				note = ''
 
 			sup = ''
 			author = row[2]
@@ -211,12 +217,15 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				author = 'Aamir Farooq (BSc TCS Research Project) + Vadim Zaytsev'
 			author = normalise_human(author)
 
-			if author.find('Holidays') > -1:
+			if author.find('Holidays') > -1 or author.find('Cancelled') > -1:
 				continue
 
+			if not chair and timestamp.startswith('2021') and int(timestamp[5:7])<8:
+				chair = normalise_human('Mohsen Safari')
+
 			ris.write(f'TY  - ADVS\n')
+			ris.write(f'DS  - Nhat/Stefano’s archive spreadsheet\n')
 			ris.write(f'DA  - {dt}\n')
-			note = row[4]
 			print(f'[NOTE] {note}')
 			if note == "Student (supervised by Vadim)":
 				sup = normalise_human('Vadim')
@@ -242,22 +251,23 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				abstract = title
 				title = note
 				note = ''
+			if not bio and len(note) > 40:
+				bio = note
+				note = ''
 
 			if title:
 				ris.write(f'TI  - {title}\n')
 			if row[2]:
 				ris.write(f'AU  - {author}\n')
 			if abstract:
-				ris.write(f'AB  - {abstract}\n')
+				ris.write(f'AB  - {normalise_abstract(abstract)}\n')
 			if sup:
 				ris.write(f'A2  - {sup}\n')
-			if editor:
-				ris.write(f'ED  - {editor}\n')
-			# if row[10]:
-			# 	ris.write(f'AB  - {normalise_abstract(row[10])}\n')
+			if chair:
+				ris.write(f'ED  - {chair}\n')
 			if note:
 				ris.write(f'C1  - {note}\n')
-			# if row[11]:
-			# 	ris.write(f'C2  - {normalise_abstract(row[11])}\n')
+			if bio:
+				ris.write(f'C2  - {normalise_abstract(bio)}\n')
 			ris.write(f'ER  - \n')
 			ris.write('\n')
