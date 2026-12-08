@@ -17,21 +17,6 @@ def normalise_sup(x):
 	if x in where:
 		return f'{x} ({where[x]})'
 	return x
-	match x:
-		case 'Arnd':
-			return 'Arnd Hartmanns (FMT)'
-		case 'Iman':
-			return 'Iman Hemati Moghadam (FMT)'
-		case 'Marieke':
-			return 'Marieke Huisman (FMT)'
-		case 'Marcus':
-			return 'Marcus Gerhold (FMT)'
-		case 'Milan':
-			return 'Milan Lopuhaä-Zwakenberg (FMT)'
-		case 'Vadim':
-			return 'Vadim Zaytsev (FMT)'
-		case _:
-			return f'{x} (FMT)' if x in fmt else x
 
 def normalise_abstract(x):
 	x = x.strip()
@@ -113,18 +98,23 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			author += ' (MSc CS Capita Selecta)'
 			note = ''
 			sup = normalise_sup('Vadim Zaytsev')
-		if note == "Tom's Master's student":
+		if note.endswith("'s Master's student"):
 			author += ' (MSc CS Final Project)'
+			sup = normalise_sup(note.split("'s")[0])
 			note = ''
-			sup = normalise_sup('Tom van Dijk')
-		if note == "(Tom + Peter)'s Master's student":
-			author += ' (MSc CS Final Project)'
-			note = ''
-			sup = normalise_sup('Tom van Dijk + Peter Lammich')
+		# if note == "Tom's Master's student":
+		# 	author += ' (MSc CS Final Project)'
+		# 	note = ''
+		# 	sup = normalise_sup('Tom van Dijk')
+		# if note == "(Tom + Peter)'s Master's student":
+		# 	author += ' (MSc CS Final Project)'
+		# 	note = ''
+		# 	sup = normalise_sup('Tom van Dijk + Peter Lammich')
 		if note == "Intro. by Lisandro, Master's student":
 			author += ' (MSc CS Final Project)'
 			note = ''
 			sup = normalise_sup('Lisandro')
+		# Marieke's Design Project Group
 		author = normalise_sup(author)
 
 		editor = row[7]

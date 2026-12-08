@@ -425,10 +425,10 @@ ER  -
 TY  - ADVS
 TI  - Extensibility Of Domain-Specific Languages: A Case Study of an Industrial DSL
 DA  - 2024-06-13, 16:00, Ravelijn 2503
-AU  - Naum Tomov
+AU  - Naum Tomov (MSc CS Final Project)
+A2  - Vadim Zaytsev (FMT) + Nhat Bui (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Domain-specific languages (DSLs) provide an interface for domain experts to write expressive, yet readable code for a certain domain. One major disadvantage of designing and developing DSLs in an industrial context is the cost of maintenance and evolution of the language. A DSL needs to evolve to reflect changes in the domain it represents, to provide new functionality, and to address end-user demands. A mature DSL from the industry is examined to understand how to enable the frictionless evolution of software languages. This thesis explores what factors are important for extensibility, what the challenges in extending languages are and what extension guidelines for sustainable language implementations can be synthesized.
-C1  - (Vadim + Nhat)'s Master's student
 ER  - 
 
 TY  - ADVS
@@ -552,7 +552,7 @@ TY  - ADVS
 TI  - An overview of Graph Isomorphism in quasi-polynomial time
 DA  - 2024-11-15, 14:00, Ravelijn 2231
 AU  - Joep Vorage (MSc CS Capita Selecta)
-A2  - Tom
+A2  - Tom van Dijk (FMT)
 ED  - Nhat Bui (FMT)
 AB  - In 2015, Laszlo Babai published his proof for Graph Isomorphism being solvable in quasi-polynomial time. This proof relies on a group theoretic approach of the Graph Isomorphism problem, using several new insights to build upon Eugene Luks' paper from 1982. This presentation will give a bird's eye view of the structure of Babai's proof, explaining the key concepts and providing intuition for the algorithms and their complexity.
 ER  - 
@@ -605,10 +605,10 @@ ER  -
 TY  - ADVS
 TI  - Efficient Deductive Synthesis of Programs with Pointers
 DA  - 2025-01-09, 14:00, Ravelijn 4231
-AU  - Serge Johanns
+AU  - Serge Johanns (MSc CS Final Project)
+A2  - Tom van Dijk (FMT) + Marieke Huisman (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - This project builds on existing methods of "Deductive Synthesis", the automatic generation of a program satisfying a given specification, by investigating efficient and versatile synthesis algorithms. We investigate algorithms based on heuristic rules and machine learning techniques to synthesize programs more efficiently, and evaluate approaches for synthesizing broader classes of programs.
-C1  - (Tom + Marieke)'s Master's student
 ER  - 
 
 TY  - ADVS
@@ -677,19 +677,19 @@ ER  -
 TY  - ADVS
 TI  - Improving robustness of a verification toolset using fuzz testing
 DA  - 2025-03-06, 14:00, Citadel T100
-AU  - Wander Nauta
+AU  - Wander Nauta (MSc CS Final Project)
+A2  - Marieke Huisman (FMT)
 ED  - Nhat Bui (FMT)
 AB  - The VerCors toolset can show the correctness of annotated programs written in a variety of programming languages. VerCors cannot yet be used to verify itself: it is written in Scala, which is not one of the supported languages. Instead, a suite of automated tests, largely written by VerCors experts, is used to increase confidence in its correctness and robustness, and so confidence in its results. By its nature, the test suite does not contain many inputs that are faulty in unexpected ways, or that use combinations of features never envisioned by the toolset developers.\nI am investigating whether adding a grammar-based, coverage-guided fuzzer to the VerCors testing strategy could aid in finding robustness issues in VerCors itself, specifically crashes in the face of unexpected inputs, such as those that may be attempted by beginning users not yet familiar with the toolset. I will discuss the different approaches I am comparing, characterize the findings collected thus far, and share some early conclusions.
-C1  - Marieke's Master's student
 ER  - 
 
 TY  - ADVS
 TI  - Building a Grammar: Generating samples for Weighted Attribute Grammars.
 DA  - 2025-03-13, 14:00, Carré 2H
-AU  - Nick Wolters
+AU  - Nick Wolters (MSc CS Final Project)
+A2  - Vadim Zaytsev (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Grammar is used in our daily lives, and provides rules to our languages, may they be Natural Languages, Programming Languages, and Domain Specific Languages(DSLs). But imagine there is a case in which you want to perform analyses/classification on grammar through the use of a neural network or want to train a model that transforms from one grammar to another. Samples of multiple grammars are needed to be able to train these networks or can be used as input to confirm whether the resulting language is valid. It is common to find examples of language and code generation, such as convolutional neural networks(CNNs), transformer networks, or generating text through encoder/decoder networks. However, it is seldom that these generational techniques are applied to grammar. This thesis researches four different generational techniques and compares each of the results, on two subjects: grammatical correctness, and contextual representation i.e. meaning. The results are that both Transformer networks and Evolutionary Grammar should be explored further since a combination of both could potentially preserve both grammatical correctness and meaning.
-C1  - Vadim's Master's student
 ER  - 
 
 TY  - ADVS
