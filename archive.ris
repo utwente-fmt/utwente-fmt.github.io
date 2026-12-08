@@ -1586,7 +1586,7 @@ DA  - 2022-07-21, Zilverling 4070
 TI  - Automatic Inference of Fault Trees using Reinforcement Learning
 AU  - Jander Gilbers
 AB  - Fault Tree analysis is a widely used method for dependability evaluation of systems. Fault Trees (FTs) are graphical representations of a system that show how failures of individual parts of a system can cause system failure. To avoid the costly and error-prone manual creation of FTs by human experts, we aim to automatically infer fault trees from data instead. Research in other fields of computer science use machine and deep learning to infer and optimize graph-based models, such as designing convolutional-neural networks. Inspired by those works, we want to explore a new path in automatic FT inference. We present how Reinforcement Learning (RL) can be used to automate the inference of Fault Trees. In this talk, I will show the current state of my Master's thesis project. In particular, I will present how FT inference can be formulated as a RL problem, give an overview of the algorithm, and show some preliminary results.
-ED  - Stefano Nicoletti (FMT)
+ED  - Djurre van der Wal (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1613,7 +1613,7 @@ DA  - 2022-09-08
 TI  - Parallel SCC Detection for Model Checking – Model Checking for Parallel SCC detection
 AU  - Jaco van de Pol (Aarhus University)
 AB  - I will remind you of Vincent’s multicore algorithm for the parallel detection of Strongly Connected Components. The algorithm uses a concurrent Union-Find forest to share partial SCCs. As a consequence, we get parallel speedup even if the graph consists of a single SCC. The algorithm works on-the-fly, so it is useful for parallel LTL model checking. Since parallel graph algorithms are error prone, and this one is used in verification tools, we would like to verify it. We will report a first step, modeling the algorithm in TLA+ and model checking it for instances with a few workers and small graphs.
-ED  - Stefano Nicoletti (FMT)
+ED  - Bram Kohlen (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1622,7 +1622,7 @@ DA  - 2022-09-15, Zilverling 4070
 TI  - Sampling-Based Verification of CTMCs with Uncertain Rates
 AU  - Matthias Volk (FMT)
 AB  - Continuous-time Markov chains (CTMCs) are widely used to model stochastic systems with exponentially distributed delays, such as queueing systems, epidemic models or fault trees. Typically, the transition rates of CTMCs have to be precisely known. We employ uncertain parametric CTMCs with parametric transition rates and a prior on the parameter values. The prior encodes uncertainty about the actual transition rates, while the parameters allow dependencies between transition rates. Sampling the parameter values from the prior distribution then yields a concrete CTMC, for which we may compute relevant reachability probabilities. We provide a principled solution, based on a technique called scenario-optimization, to the following problem: From a finite set of parameter samples and a user-specified confidence level, compute prediction regions on the reachability probabilities. The prediction regions should (with high probability) contain the reachability probabilities of a CTMC induced by any additional sample. To boost the scalability of the approach, we employ standard abstraction techniques and adapt our methodology to support approximate reachability probabilities. Experiments with various well-known benchmarks show the applicability of the approach. This presentation is joint work with Thom Badings, Nils Jansen, Sebastian Junges (all from Radboud University, Nijmegen), and Marielle Stoelinga.
-ED  - Stefano Nicoletti (FMT)
+ED  - Djurre van der Wal (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1636,69 +1636,6 @@ ER  -
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
-DA  - 2022-10-20
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-10-27
-AU  - Leonardo Diamonte
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-11-03
-AU  - Sophie Lathouwers (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-11-08, Zilverling 2126
-AU  - Presentations Bachelor Students
-ED  - Stefano Nicoletti (FMT)
-C1  - BSc Students Supervised by Yeray
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-11-10, Zilverling 4070
-AU  - Presentation BSc Students + Thomas Stouten
-ED  - Bram Kohlen (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-11-17
-AU  - Joël Ledelay
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-11-24
-AU  - Marcus Gerhold (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-12-01
-AU  - Milan Lopuhaä-Zwakenberg (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-12-05, RA2334, 11:00-12:00
-AU  - Azqa Nadeem
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
 DA  - 2022-12-08
 AU  - Giuseppe Primiero
 ED  - Stefano Nicoletti (FMT)
@@ -1706,16 +1643,9 @@ ER  -
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
-DA  - 2022-12-13
-AU  - Alexander Stekelenburg (FMT)
-ED  - Stefano Nicoletti (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2022-12-15
+DA  - 2022-12-15, 15:45, Ravelijn 1501
 TI  - Program Synthesis for Networks
-AU  - Hossein Hojjat
+AU  - Hossein Hojjat (Khatam University)
 AB  - Synthesis is a powerful technique that can dramatically increase the productivity of programmers by automating the construction of complex code. Computer networks is an area where synthesis is particularly promising. This talk will present highlights from recent work using synthesis to generate correct-by-construction network programs.
 ED  - Stefano Nicoletti (FMT)
 ER  - 

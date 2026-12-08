@@ -206,12 +206,14 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			joint = ''
 			note = row[4]
 
-			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10', '2022-03-17', '2022-03-24', '2022-03-31', '2022-04-07', '2022-04-14', '2022-04-21', '2022-04-28', '2022-05-19', '2022-06-09', '2022-06-14', '2022-06-16', '2022-06-23', '2022-06-30', '2022-07-01', '2022-07-07', '2022-09-22', '2022-09-29', '2022-10-06', '2022-10-13'):
+			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10', '2022-03-17', '2022-03-24', '2022-03-31', '2022-04-07', '2022-04-14', '2022-04-21', '2022-04-28', '2022-05-19', '2022-06-09', '2022-06-14', '2022-06-16', '2022-06-23', '2022-06-30', '2022-07-01', '2022-07-07', '2022-09-22', '2022-09-29', '2022-10-06', '2022-10-13', '2022-10-20', '2022-10-27', '2022-11-03', '2022-11-08', '2022-11-10', '2022-12-13', '2022-12-05', '2022-12-01', '2022-11-24', '2022-11-17'):
 				# cancelled or handled manually
 				continue
 			if not title and timestamp in ('2021-11-10',):
 				# not relevant
 				continue
+			if timestamp == '2022-12-15':
+				dt += ', 15:45, Ravelijn 1501'
 
 			if dt.find('chaired by') > -1:
 				chair = normalise_human(dt.split('chaired by ')[-1])
@@ -232,12 +234,14 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				continue
 
 			if not chair:
-				if timestamp.startswith('2021'):
+				if row[9].startswith('Chaired by'):
+					chair = normalise_human(row[9].split('Chaired by')[-1].strip())
+				elif timestamp.startswith('2021'):
 					if int(timestamp[5:7])<8:
 						chair = normalise_human('Mohsen Safari')
 					else:
 						chair = normalise_human('Stefano')
-				if timestamp.startswith('2022'):
+				elif timestamp.startswith('2022'):
 					chair = normalise_human('Stefano')
 
 			if timestamp == '2021-09-16':

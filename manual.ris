@@ -574,3 +574,122 @@ ED  - Stefano Nicoletti (FMT)
 TI  - Image Based Anomaly Detection with applications on Re-Coater Streaking in a Laser Powder Bed Fusion Additive Manufacturing Process
 AB  - Additive manufacturing, the process of producing parts from 3D models, has seen an enormous growth in recent years. However, consistently producing high quality part remains challenging. One possible anomaly affecting the output quality during the printing process is re-coater streaking. Different detection models have been proposed in literature with varying levels of proficiency. However, a thorough comparison of these models is lacking. Moreover, every model is only tested and tailored to their own specific data sets. In this research, these different detection models will be implemented and compared against each other to get a better overview of the advantages and disadvantages of each model.
 ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-10-27, 15:45, Zilverling 4070
+AU  - Leonardo Diamonte (Invap SE)
+ED  - Stefano Nicoletti (FMT)
+TI  - Search of optimising spares inventories with RAM techniques
+AB  - An explanation of how the spares parts inventories are established at Invap today, what are the challenges we face and what we expect to achieve with the extension of the RAM models in determining those inventories.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-11-03, 15:45, Zilverling 4070
+AU  - Sophie Lathouwers (FMT)
+A3  - Vadim Zaytsev (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Modelling Program Verification Tools for Software Engineers
+AB  - There are many different types of program verification techniques which provide different correctness guarantees. We investigate the different types of program verification tools that exist, and present a concise megamodel to distinguish them. We also present a data set of over 350 program verification tools. This data set includes the type of verification tool according to our megamodel, practical information such as input/output format, repository links, and more. The categorisation makes it easier to find similar tools and compare them. Our data set can be used by software engineers to enter the world of program verification and find a verification tool based on their needs and wants.
+LK  - https://slebok.github.io/proverb/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-11-08, 15:45, Zilverling 2126
+AU  - ? (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - PetPro: The smart pet monitor
+AB  - The PetPro team is offering to ease the lives of exotic pet owners. Through our PetPro Food Dispenser and Animal Monitor systems, we provide greater oversight and confidence to pet owners that their pets are living their best life! For our customers to be able to maximally enjoy their pets we provide systems that are meant to reduce the burdens of pet ownership. Many exotic pet owners will know that exotic pet ownership requires them to take constant care of their pets. PetPro products are able to reduce their stress by continuously monitoring  conditions in exotic animal habitats and informing pet owners whenever their pets are in need of some help. Some PetPro products will even take care of feeding your pet for you!
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-11-08, 16:05, Zilverling 2126
+AU  - ? (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - SmartTeam Webapp for creating effective teams
+AB  - Throughout life, especially in the academic environment, people are part of tens, maybe hundreds of teams. Every team is created with the purpose of achieving a common goal that is shared between its members. The ideal team will be able to take advantage of each member’s strong points and make up for their weak ones, so team diversity and completeness is essential for achieving a desired outcome. How good the chemistry of the team is depends on various criteria such as their nationality, spoken languages or their natural team role (such as Belbin role). In order to not just randomly assign students randomly in teams, teachers have to put considerable effort in creating teams with students that they consider to be compatible. Such a task is very time-consuming on top of the fact that not all teachers are experts in maximizing team compatibility. An app that can successfully compute  students teams with maximizing effectiveness in mind can prove to be a big help for plenty of teachers.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-11-08, 16:25, Zilverling 2126
+AU  - ? (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Blue&GO! - Gamifying Education (Improved version)
+AB  - Blue&GO! is a product to help gamify lectures. It is designed to be fun for teachers and students with little preparation time. Gamification in education has been done before, the most famous example being Kahoot. However, Kahoot requires a long preparation time in advance, which is undesirable for teachers who already have a lot of preparation to do for classes. Another benefit of Blue&GO! is that it has a physical aspect. Indeed, to answer a question, the student must be the fastest to smash their button. Like Kahoot, Blue&GO! has a website that displays the leaderboard during games. This brings competition between students and engages them more, increasing participation. Thus, the main objective of Blue&GO! is to encourage the students to participate more during lectures, while having minimal preparation time for the teachers. Classes must be fun for both the students and the teachers. Therefore, we also introduce physical buttons for teachers. They can be used to start and end rounds, as well as mark questions.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-11-10, 15:45, TechnoHal 3138
+AU  - Samuel Coste + Hans Goor + Tim Koree + Ronan Oostveen + Reinout Vos (BSc TCS Design Project)
+A2  - Vadim Zaytsev (FMT)
+ED  - Bram Kohlen (FMT)
+TI  - Computer Science: Open Days - Gamification of Programmatic Thinking
+AB  - The CS: Open Days project explores the use of gamification to intuitively teach programmatic thinking. The application aims to guide, entice, and teach prospective students about creating their own computationally intensive solutions and help them interact with Teaching Assistants during the open days. Its UX- and UI interaction are focused on occupying the user for half an hour, giving them the opportunity to learn about the University of Twente through a fun and engaging workshop. Using technologies such as NextJS, Typescript, Tailwind CSS and GSAP, the application creates a strong foundation for future developers to build upon.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/7CMOogak/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-11-10, 16:10, TechnoHal 3138
+AU  - Thomas Stouten (MSc CS)
+A2  - Arnd Hartmanns (FMT)
+ED  - Bram Kohlen (FMT)
+TI  - Linear programming versus value iteration: A quantitative research for the usability of LP solvers in probabilistic model checking
+AB  - Free to use open-source linear programming solvers are unfit due to worse scaling compared to value iteration. This belief has been put under the loop by running 53 benchmark instances for five different linear programming solvers and a value iteration algorithm spread over two model checkers. A discussion about the method, results and whether or not the belief still holds.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-11-17, 15:45, Cubicus C238
+AU  - Joël Ledelay (MSc CS)
+ED  - Stefano Nicoletti (FMT)
+TI  - Verification of a ReentrantLock using VerCors
+AB  - In a world where many critical systems rely on the correctness of software, it is insufficient to give an intuition on whether a piece of software should work or not. More robust measures are required in order to inspire confidence in the correctness of the program. This is where formal verification comes into play. VerCors is a formal verification tool which employs deductive verification to reason about concurrent software, proving properties related to data-race freedom, memory safety and functional correctness.\nIn this report, VerCors is used to verify functional correctness of a lock implementation which is a simplified version of Java 6’s ReentrantLock. This implementation has previously been verified using VerCors, though the specification has since become outdated, as newer versions of VerCors were released which changed the syntax and/or semantics of some constructs used in the specification.\nThis report aims to remedy this, by updating the specification to work with the newest version of VerCors, while staying as close as possible to the original specification. The annotated code is then analysed by VerCors to verify these properties.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-11-24, 15:45, Ravelijn 1501
+AU  - Marcus Gerhold (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - The Dilemma Game
+AB  - Like in any profession, scientists are frequently faced with dilemmas: Can I exclude particular observations from my research? Can I use exactly the same data set for multiple papers? Should I agree on a colleague being a co-author on a paper to which she has not made a significant contribution? <a href="https://www.eur.nl/en/about-eur/policy-and-regulations/integrity/research-integrity/dilemma-game">The Dilemma Game</a> confronts researchers with difficult dilemmas in the context of a critical dialogue, supporting them in further developing their own 'moral compass'.\nIn this colloquium we play the Dilemma Game, so don't forget to bring your smartphones to vote for your preferred course of action to the presented Dilemmas. I'll prepare a wide selection of dillemmas that focus on Master and PhD students.
+LK  - https://www.eur.nl/en/about-university/policy-and-regulations/integrity/research-integrity/dilemma-game
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-12-01, 15:45, Cubicus C238
+AU  - Milan Lopuhaä-Zwakenberg (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Robust optimization in privacy
+AB  - Privacy-preserving data aggregation can be used in machine learning to prevent a ML model from taking over the biases of (for example) sexist training data. However, there is a tradeoff between the level of privacy provided, and the usefulness of the anonymized data. This is compounded by the fact that both these factors depend on the data distribution, which may not always be known exactly. In this talk, We show how to provide optimal utility at a given privacy level, even if the data distribution is only approximately known.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-12-05, 11:00, Ravelijn 2334
+AU  - Azqa Nadeem
+ED  - Stefano Nicoletti (FMT)
+TI  - Alert-driven attack graph generation using S-PDFA
+AB  - Attack graphs (AG) are insightful models of attacker strategies that show the paths followed by attackers to penetrate a network. Existing work on AG generation requires expensive expert knowledge and published vulnerability reports, which do not exist yet for unreported vulnerabilities. However, there exists an abundance of intrusion alerts from prior security incidents that analysts struggle to investigate.\nIn this talk, I introduce Alert-driven Attack Graphs (AGs) that are learned purely from intrusion alerts, without a priori expert knowledge. The method exploits the temporal and probabilistic dependence between alerts in a Suffix-based Probabilistic Deterministic Finite Automaton (S-PDFA) — a model that brings infrequent severe alerts into the spotlight and summarizes paths to contextually-similar severe alerts. Then, AGs are extracted from the model on a per-objective, per-victim basis. The AGs are succinct, interpretable and provide actionable intelligence about attack progression, such as strategic differences and overlapping attack paths. They even show that attackers tend to follow shorter paths after they have discovered a longer one.
+C2  - Azqa is a PhD candidate and junior lecturer at the TU Delft cybersecurity group working under the supervision of Dr. Sicco Verwer. Her research interests lie at the intersection of explainability and defensive network security. During her PhD, she has developed several explainable sequential machine learning pipelines that extract actionable intelligence from large volumes of cyber data and visualize them to reduce the workload of security practitioners.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2022-12-13, 15:45, Zilverling 4070
+AU  - Alexander Stekelenburg (MSc CS Capita Selecta)
+A2  - Tom van Dijk (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Understanding the Ordered Progress Measures algorithm for solving parity games
+AB  - For my capita selecta I made an effort to understand how the quasi-polynomial ordered progress measures algorithm for solving parity games works. After figuring out why the algorithm works, I determined how it's specific rules can be derived from the definition of it's core concept.  (witnesses of chains of even vertices) Finally, I modified Tom van Dijk's implementation of the algorithm in several ways to test whether these rules can be modified. Specifically whether or not it is strictly necessary to throw away information as is done in the algorithm as described in the original paper. In this presentation I present an overview of the working of the algorithm and my experimental findings.
+ER  - 
