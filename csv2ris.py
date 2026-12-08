@@ -5,13 +5,15 @@ import csv
 where = dict()
 alias = dict()
 
-def normalise_sup(x):
+def normalise_human(x):
 	global alias, where
 	x = x.strip()
 	if x.startswith('(') and x.endswith(')'):
 		x = x[1:-1].strip()
+	if x.startswith('@'):
+		x = x[1:]
 	if x.find(' + ') > 0:
-		return ' + '.join([normalise_sup(sup) for sup in x.split(' + ')])
+		return ' + '.join([normalise_human(sup) for sup in x.split(' + ')])
 	if x in alias:
 		x = alias[x]
 	if x in where:
@@ -82,47 +84,62 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			continue
 
 		author = row[1]
+		if author == '[reserved for IWD event]':
+			continue
+		if row[0] in ('2026-04-01', '2026-04-30', '2026-05-07', '2026-06-25', '2026-07-02'):
+			# handled manually
+			continue
+
 		sup = ''
 		note = row[8]
 		# Milan's Capita Selecta student
 		if note.find('Capita Selecta student') > 0:
 			one, two = row[8].split("'")
-			sup = normalise_sup(one)
+			sup = normalise_human(one)
 			author += ' (MSc CS Capita Selecta)'
 			note = ''
-		if note == 'CapSel student Tom':
+		if note.startswith("CapSel "):
 			author += ' (MSc CS Capita Selecta)'
+			sup = normalise_human(note.split()[-1])
 			note = ''
-			sup = normalise_sup('Tom van Dijk')
-		if note == 'CapSel Vadim':
-			author += ' (MSc CS Capita Selecta)'
-			note = ''
-			sup = normalise_sup('Vadim Zaytsev')
+		if note == 'MSc Milan':
+			note = "Milan's Master's student"
 		if note.endswith("'s Master's student"):
 			author += ' (MSc CS Final Project)'
-			sup = normalise_sup(note.split("'s")[0])
+			sup = normalise_human(note.split("'s")[0])
 			note = ''
-		# if note == "Tom's Master's student":
-		# 	author += ' (MSc CS Final Project)'
-		# 	note = ''
-		# 	sup = normalise_sup('Tom van Dijk')
-		# if note == "(Tom + Peter)'s Master's student":
-		# 	author += ' (MSc CS Final Project)'
-		# 	note = ''
-		# 	sup = normalise_sup('Tom van Dijk + Peter Lammich')
+		if note == "Arend's M11 Design Project Group 15":
+			note = "Arend's Design Project Group"
+		if note.endswith("'s Design Project Group") or note.endswith("'s M11 Design Project Group"):
+			author += ' (BSc TCS Design Project)'
+			sup = normalise_human(note.split("'s")[0])
+			note = ''
 		if note == "Intro. by Lisandro, Master's student":
 			author += ' (MSc CS Final Project)'
 			note = ''
-			sup = normalise_sup('Lisandro')
-		# Marieke's Design Project Group
-		author = normalise_sup(author)
+			sup = normalise_human('Lisandro')
+		if note == "Intro. by Ömer Şakar, practice for SEFM":
+			author += ' (MSc CS Final Project)'
+			note = ''
+			sup = normalise_human('Ömer Şakar')
+		if note.endswith("'s student"):
+			# NB: we don't say which programme or level
+			sup = normalise_human(note.split("'")[0])
+			note = ''
+		if note == 'Students Georgiana':
+			note = ''
+			sup = normalise_human('Georgiana')
+		if note == 'Student Milan and Stefano':
+			note = ''
+			sup = normalise_human('Milan + Stefano')
+		author = normalise_human(author)
 
 		editor = row[7]
 		# fixing a one-time bug
 		if editor == 'Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink':
 			editor = 'Arend Rensink'
 			note = ''
-		editor = normalise_sup(editor)
+		editor = normalise_human(editor)
 
 		print(f'[PORT] {row[0]} {row[1]}')
 		ris.write(f'TY  - ADVS\n')

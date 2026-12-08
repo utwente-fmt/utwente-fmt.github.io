@@ -48,10 +48,10 @@ template = '''<!DOCTYPE html>
         {1}
     </div>
     <h2>
-      List of presentations in {0} (latest first)
+      List of presentations ({3}) in {0} (latest first)
     </h2>
     <hr>
-    {3}
+    {4}
     <hr>
     <div class="footer">
       Page generated on {2}.
@@ -72,8 +72,12 @@ with open('people.csv', 'r', encoding='utf-8') as people:
 		values = line.strip().split(';')
 		people_links[values[0]] = values[2]
 
-with open('archive.ris', 'r', encoding='utf-8') as ris:
-	lines = [line.strip() for line in ris.readlines()]
+with open('archive.ris', 'r', encoding='utf-8') as ris1, open('manual.ris', 'r', encoding='utf-8') as ris2:
+	lines = []
+	for line in ris1.readlines():
+		lines.append(line.strip())
+	for line in ris2.readlines():
+		lines.append(line.strip())
 
 i = 0
 while i < len(lines):
@@ -99,7 +103,7 @@ for key in sorted(data.keys()):
 for key in data:
 	print(f'Y{key} has {len(data[key])} entries')
 	text = []
-	for entry in data[key]:
+	for entry in sorted(data[key], key=lambda x:x['DA']):
 		wd = list('☐☐☐☐☐')
 		wd[datetime(int(entry['DA'][:4]),int(entry['DA'][5:7]),int(entry['DA'][8:10])).weekday()] = '■'
 		wd = ''.join(wd)
@@ -132,4 +136,4 @@ for key in data:
 		text.append('</ul>')
 
 	with open(f'{key}.html', 'w', encoding='utf-8') as html:
-		html.write(template.format(key, nav, today, '\n'.join(text) + f'(TODO {len(data[key])} entries skipped)'))
+		html.write(template.format(key, nav, today, len(data[key]), '\n'.join(text)))
