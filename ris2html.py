@@ -131,8 +131,8 @@ for key in data:
 			materials.append('</details>')
 		if materials:
 			text.append(item('Materials', '\n'.join(materials)))
-		if 'C1' in entry:
-			text.append(item('Note', linkify(entry['C1'])))
+		# if 'C1' in entry:
+		# 	text.append(item('Note', linkify(entry['C1'])))
 		text.append('</ul>')
 
 	with open(f'{key}.html', 'w', encoding='utf-8') as html:

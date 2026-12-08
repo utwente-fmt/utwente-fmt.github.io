@@ -71,7 +71,6 @@ During the development process, refactorings are often applied. Being able to fi
 <summary>Abstract</summary>
 Quantum Layout Synthesis is a step in the compilation of quantum circuits. Here a circuit design with “logical qubits” has to be mapped to the physical qubits of a particular quantum platform. An important restriction is that binary operations on gates can only be applied on physical qubits that are connected. This may require inserting swap-gates between connected qubits. The goal is to minimize the number of required swaps, while preserving the functionality. We formulate the problem as a classical planning problem, in order to use planner tools to find the optimal layout for small circuits. We will also demonstrate how a direct encoding in SAT based on parallel plans can solve larger problem instances.
 </details></li>
-<li><span class="title">Note</span>: Former head of FMT</li>
 </ul>
 <h3>☐☐☐■☐ <span class="title">Deductive Synthesis of programs with pointers</span></h3>
 <ul>
@@ -93,7 +92,6 @@ Deductive Verification allows programmers to prove the correctness of a computer
 <summary>Abstract</summary>
 Incorrectness logic and Hoare Logic are the two faces of a coin. They show us that we can prove a program correct or incorrect by logic alone. Moreover we can prove soundness of our proof systems to have strong guarantees on our (in)correctness results. For correctness reasoning this means that a correct program does not go wrong but for incorrectness reasoning this means that a proof of incorrectness is linked to a true bug. Incorrectness Separation Logic is the marriage of Separation Logic and Incorrectness Logic and allows us to reason about incorrectness of programs manipulating the heap. We will see one possible mechanization of Incorrectness Separation Logic and explain the differences between reasoning about correctness and reasoning about incorrectness. We will also see, at the implementation level, how incorrectness reasoning can be implemented and why we have to switch to use the strongest-postcondition. We will prove a "no-false-positives" soundness theorem for our system and show how to prove an example program incorrect.
 </details></li>
-<li><span class="title">Note</span>: Newly joined Ph.D. student</li>
 </ul>
 <h3>☐☐☐■☐ <span class="title">Applying Deep Learning to Learn Python Versions</span></h3>
 <ul>
@@ -119,7 +117,6 @@ The VALU3S project aimed to improve workflows and tools for verification and val
 <summary>Bio</summary>
 Rosemary Monahan is a professor in the Department of Computer Science and an affiliate of the Hamilton Institute at Maynooth University, Ireland. She has expertise in the modelling, analysis and verification of software, working with international academics and industry to develop and employ techniques increasing the dependability of software systems. Prof. Monahan is co-founder of the international VerifyThis competition series, bringing together both academic and industrial users of tools which guarantee the correctness and reliability of software. She is currently funded by Science Foundation Ireland Frontiers for the Future to verify AI based-systems (MAIVV, 2021-2025) and Enterprise Ireland and H2020 ESCEL JU programme to improve workflows and tools for verification and validation of aircraft engine controllers (VALU3S, 2020-2023). Prof. Monahan is also PI on two Science Foundation Ireland Discover projects, producing educational resources that teach the science of problem-solving through computational thinking (InSPECT, 2019-2022) and (CoCoA, 2021-2023).
 </details></li>
-<li><span class="title">Note</span>: Intro. by Marieke, from Maynooth Uni.</li>
 </ul>
 <h3>☐☐☐■☐ <span class="title">Sharp bounds for Laplacian energy of digraphs with a fixed dichromatic number</span></h3>
 <ul>
@@ -130,7 +127,6 @@ Rosemary Monahan is a professor in the Department of Computer Science and an aff
 <summary>Abstract</summary>
 The Laplacian energy of a digraph $G$ is defined as $\sum_{i=1}^n \lambda_i^2$ by using the spectral moment, where $\lambda_i$ are the eigenvalues of the Laplacian matrix of $G$. We characterize the digraphs which attain the minimal and maximal Laplacian energy within classes of digraphs with a fixed dichromatic number.
 </details></li>
-<li><span class="title">Note</span>: FMT Ph.D. Student</li>
 </ul>
 <h3>☐☐☐■☐ <span class="title">Joining Forces! Reusing Contracts for Deductive Verifiers through Automatic Translation</span></h3>
 <ul>
@@ -141,7 +137,6 @@ The Laplacian energy of a digraph $G$ is defined as $\sum_{i=1}^n \lambda_i^2$ b
 <summary>Abstract</summary>
 Deductive verifiers can be used to prove the correctness of programs by specifying the program’s intended behaviour using annotations such as pre- and postconditions. Unfortunately, most verifiers use their own unique specification language for those contract-based annotations. While many of them have similar concepts and syntax, there are numerous semantic differences and subtleties that make it very difficult to reuse specifications between verifiers. But reusing specifications could help overcome one of the bottlenecks of deductive verification, namely writing specifications. Therefore, we present the Specification Translator, a tool to automatically translate annotations for deductive verifiers. It currently supports Java programs annotated for OpenJML, Krakatoa and VerCors. Using the Specification Translator, we show that we can reuse 81% of the annotations, which would otherwise need to be manually translated. Moreover, it allows to reuse tools such as Daikon that generate annotations only in the syntax of one specific tool.
 </details></li>
-<li><span class="title">Note</span>: iFM paper with Sophie and Marieke</li>
 </ul>
 <h3>☐☐☐☐■ <span class="title">Developing a web-based solution for the Time Registration system of the Batavierenrace</span></h3>
 <ul>
@@ -207,7 +202,6 @@ For our design project we created a local LLM that will be used by the company T
 <summary>Abstract</summary>
 The Hamilton problem is very important in the research field of graph theory.  There are few results concerning the precise value of the minimum or maximum number of Hamilton cycles of graphs in a special class with a prescribed order. We count the minimum number of Hamilton cycles and paths in some threshold and difference graphs, respectively.
 </details></li>
-<li><span class="title">Note</span>: Former FMT Ph.D. Student / Newly joined Postdoc</li>
 </ul>
 <h3>☐☐☐■☐ <span class="title">Efficient and Verified Non-Terminating Programs with Isabelle-LLVM</span></h3>
 <ul>
@@ -218,7 +212,6 @@ The Hamilton problem is very important in the research field of graph theory.  T
 <summary>Abstract</summary>
 Non-termination is an essential behavior of many computer programs. For example, interactive software employs end-less loops to react to various user's inputs, and these loops only terminate when an exit command is received. In particular, stream processing systems are non-terminating programs widely used in the data-processing industry. Despite their popularity, stream processing systems are notorious for correctness issues, and the most common countermeasure in the stream processing community is testing. Formal verification is an approach that can do better than testing because it is about proving the absence of certain classes of bugs.<br><br>My PhD project aims for formal verification of stream processing. I have accomplished a basic model of verified stream processing using Isabelle/HOL, which I will outline in this talk. But this model is not efficient: it relies on immutable inefficient data structures, and the code generation to purely functional code. My next research step is to use the Isabelle-LLVM framework to generate efficient code from my formalization. But to do that, the Isabelle-LLVM framework must be extended to support reasoning about non-terminating programs, which is the focus of my research during my stay in the University of Twente. In this talk, I will explain Isabelle-LLVM and the challenges of this next step.
 </details></li>
-<li><span class="title">Note</span>: Intro. by Peter Lammich, from Uni. of Copenhagen</li>
 </ul>
 <h3>☐☐☐☐■ <span class="title">Infinitary cut-elimination via finite approximations</span></h3>
 <ul>
@@ -229,7 +222,6 @@ Non-termination is an essential behavior of many computer programs. For example,
 <summary>Abstract</summary>
 We investigate non-wellfounded proof systems based on parsimonious logic, a weaker variant of linear logic where the exponential modality ! is interpreted as a constructor for streams over finite data. Logical consistency is maintained at a global level by adapting a standard progressing criterion. We present an infinitary version of cut-elimination based on finite approximations, and we prove that, in presence of the progressing criterion, it returns well-defined non-wellfounded proofs at its limit. Furthermore, we show that cut-elimination preserves the progressive criterion and various regularity conditions internalizing degrees of proof-theoretical uniformity. Finally, we provide a denotational semantics for our systems based on the relational model.
 </details></li>
-<li><span class="title">Note</span>: Intro. by Stefano, from Uni. of Birmingham & Gothenburg</li>
 </ul>
 <h3>☐■☐☐☐ <span class="title">Graph Rewriting in Teaching, Software Engineering and Machine Learning</span></h3>
 <ul>
@@ -240,7 +232,6 @@ We investigate non-wellfounded proof systems based on parsimonious logic, a weak
 <summary>Abstract</summary>
 Graphs are an essential data and conceptual model across computer science, and often we are interested in how they evolve or can be transformed. Graph rewriting, the rule-based transformation of graphs, provides a set of concepts and languages, theories and tools to support the transformation of graphs and the analysis of the resulting systems.<br><br>This talk aims to highlight applications of graph rewriting in three different areas:<br><br>- Pointer structures: Teaching C pointer manipulation, by visualising the evolution of graphs representing pointer structures;<br><br>- Software Verification: Developing role-based access control policies for smart contracts, by modelling policies as graph rewrite systems and model checking them;<br><br>- Graph Neural Networks: Modelling incremental updates in heterogeneous GNNs, by representing them as typed attributed graph rewrite systems<br><br>Apart from discussing the applications at a general level we will illustrate them in the Groove, Twente’s very own graph rewriting tool.
 </details></li>
-<li><span class="title">Note</span>: Intro. by Arend, from Uni. of Leicester</li>
 </ul>
 <h3>☐☐☐■☐ <span class="title">Combining Progress Measures and Tangle Learning</span></h3>
 <ul>
