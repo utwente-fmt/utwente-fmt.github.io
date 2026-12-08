@@ -113,9 +113,7 @@ with open('archive1.csv', 'r') as csvfile, open('archive.ris', 'w', encoding='ut
 			author += ' (MSc CS Final Project)'
 			sup = normalise_human(note.split("'s")[0])
 			note = ''
-		if note == "Arend's M11 Design Project Group 15":
-			note = "Arend's Design Project Group"
-		if note.endswith("'s Design Project Group") or note.endswith("'s M11 Design Project Group"):
+		if note.find("Design Project Group") > 0:
 			author += ' (BSc TCS Design Project)'
 			sup = normalise_human(note.split("'s")[0])
 			note = ''
