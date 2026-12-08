@@ -27,7 +27,7 @@
       </h2>
     </div>
     <h2>
-      List of presentations (37) in 2026
+      List of presentations (39) in 2026
     </h2>
     <hr>
     <h3 id="2026-01-15-Wijk"><a href="#2026-01-15-Wijk">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Multi-Objective Statistical Model Checking using Lightweight Strategy Sampling</span></h3>
@@ -339,12 +339,16 @@ Software engineering is full of languages: programming languages, modeling langu
 The classical definition of discrete-time Markov chains maps pairs of states to transition probabilities. An alternative, proposed in the context of path abstraction in probabilistic counterexample refinement, is to view them as a transition kernel on the free monoid on the state space, mapping paths directly to path probabilities. We extend the free monoid view and path abstraction algorithm to cumulative rewards on Markov reward models. We then use Isabelle/HOL to formalise Markov chains and reward models in this view, exploiting the discrete finite-prefix semantics to work with Isabelle's standard HOL-Analysis library. We mechanise the path abstraction algorithm and its key correctness properties of well-definedness and monotonic absorption, establishing the preservation of reachability probabilities and expected rewards. Proving the convergence of these quantities on relevant path sets is aided by our use of the lightweight free monoid semantics in place of the standard measure-theoretic one used in established Isabelle formalisations of Markov models. We obtain a verified abstract implementation of path abstraction in Isabelle/HOL, providing a foundation for refinement to efficient executable code and integration with probabilistic model checkers.
 </details></li>
 </ul>
-<h3 id="2026-11-12-Damink"><a href="#2026-11-12-Damink">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2026-11-12-Damink"><a href="#2026-11-12-Damink">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">From Specification to System: Two Approaches to LTL Controller Synthesis</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2026-11-12, 14:00, Carré 3H</li>
 <li><span class="title">Speaker</span>: Niek Damink (MSc CS Capita Selecta)</li>
 <li><span class="title">Supervisor</span>: <a href="https://www.tvandijk.nl/">Tom van Dijk</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/o.f.sayilir">Ömer Sayilir</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Linear Temporal Logic (LTL) provides a formal way to specify the desired behavior of reactive systems over time. LTL synthesis aims to automatically construct a controller that satisfies a given specification, offering a systematic approach to the development of correct-by-design systems. Two approaches to LTL controller synthesis are explored. The first is the classical automata-theoretic approach, which translates an LTL specification into a nondeterministic Büchi automaton, transforms it into a deterministic parity automaton, and solves the corresponding parity game. A winning strategy can then be extracted and represented as a controller. The second approach is based on COCOA, which separates the specification into safety and liveness components. It constructs a symbolic game graph for the safety requirements and uses a chain of good-for-games co-Büchi automata (COCOA) to represent the liveness requirements. These components are then combined, and a fixpoint algorithm is used to determine whether a suitable controller can be synthesized.
+</details></li>
 </ul>
 <h3 id="2026-11-23-Heide"><a href="#2026-11-23-Heide">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">E-values: a new language for statistical evidence</span></h3>
 <ul>
@@ -377,14 +381,49 @@ Programmable logic controller (PLC) projects combine textual statements, graphic
 Software testing is important in safety-critical systems, where failures can have serious consequences. Risk-based testing aims to address the limitations of testing resources by using risk information to guide testing activities towards safety-relevant functionality and behaviours.<br><br>This presentation discusses the findings of a systematic literature review that investigates risk-based software testing in safety-critical systems, with particular attention given to medical device software. Based on 13 primary studies, the review identifies four main categories of approaches: safety-analysis-driven testing, model-based and hazard-based testing, risk-driven scenario generation and prioritisation, and statistical risk-based allocation of testing effort.<br><br>The findings show how risk information can influence test generation, selection, prioritisation and resource allocation. Although the reviewed studies report promising results, the available evidence varies considerably in its evaluation methods and demonstrated effectiveness. In particular, only two studies directly address medical device software, focusing on the relationship between risk assessment and verification activities.<br><br>The presentation concludes by discussing the limitations of the existing evidence and identifying opportunities for further research, particularly regarding comparative evaluations and the application of risk-based testing in medical device development.
 </details></li>
 </ul>
-<h3 id="2026-12-03-Hernández"><a href="#2026-12-03-Hernández">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026</span></h3>
+<h3 id="2026-12-03-Solovyeva"><a href="#2026-12-03-Solovyeva">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Does Confusing Code Confuse LLMs? A Pilot Study on C++ (FMT@BENEVOL2026)</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2026-12-03, 14:00, Carré 3C</li>
-<li><span class="title">Speaker</span>: Lola Solovyeva, Ömer Sayilir, and Carlos Pulido Hernández</li>
+<li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/o.solovyeva">Lola Solovyeva</a> (FMT)</li>
+<li><span class="title">Joint work with</span>: Tim van de Wetering + <a href="https://people.utwente.nl/f.castor">Fernando Castor de Lima Filho</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/o.f.sayilir">Ömer Sayilir</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
-FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026 Last week, the 25th Belgium-Netherlands Software Evolution Workshop (BENEVOL 2026) took place in Madrid, Spain. Three of the papers presented there were (co-)authored by FMT members. All three papers will be presented again at this colloquium, in the following order: 14:00-14:15 Does Confusing Code Confuse LLMs? A Pilot Study on C++ presented by: Lola Solovyeva 14:15 – 14:30 Towards Incremental Migration of Industrial Mathematical Models presented by: Ömer Sayilir 14:30 – 14:50 Towards Energy-Aware Software Evolution: A Rule-Based Approach to Source-Code Transformation with an Initial Comparison to LLMs presented by: Carlos Pulido Hernández
+FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026<br><br>Last week, the 25th Belgium-Netherlands Software Evolution Workshop (BENEVOL 2026) took place in Madrid, Spain. Three of the papers presented there were (co-)authored by FMT members. All three papers will be presented again at this colloquium.<br><br>Large language models (LLMs) are increasingly deployed for software maintenance tasks that depend heavily on code comprehension. While atoms of confusion, minimal code patterns empirically shown to impair human program comprehension, are well studied, it remains unclear whether these same patterns affect LLMs, and whether their impact varies across maintenance tasks. We present a pilot study evaluating the impact of atoms of confusion on LLM performance on C++ code drawn from three production libraries, using ChatGPT and GitHub Copilot on three software development tasks: atom injection and removal, output prediction, and code explanation. Our results reveal three preliminary findings: (i) the impact of atoms on LLMs is strongly task-dependent; (ii) atoms requiring reasoning about surrounding code are the most resistant to transformation, while localized syntactic atoms are handled reliably; and (iii) LLMs remove atoms of confusion more reliably than they inject them, suggesting that removal succeeds through pattern matching while injection requires deeper comprehension.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://benevol.github.io/2026/papers/BENEVOL2026_paper__27.pdf">https://benevol.github.io/2026/papers/BENEVOL2026_paper__27.pdf</a>
+</details></li>
+</ul>
+<h3 id="2026-12-03-Sayilir"><a href="#2026-12-03-Sayilir">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Towards Incremental Migration of Industrial Mathematical Models (FMT@BENEVOL2026)</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2026-12-03, 14:20, Carré 3C</li>
+<li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/o.f.sayilir">Ömer Sayilir</a> (FMT)</li>
+<li><span class="title">Joint work with</span>: <a href="https://mgerhold.personalweb.utwente.nl/">Marcus Gerhold</a> (FMT) + Martijn Riemeijer (TFS) + <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://people.utwente.nl/o.f.sayilir">Ömer Sayilir</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026<br><br>Last week, the 25th Belgium-Netherlands Software Evolution Workshop (BENEVOL 2026) took place in Madrid, Spain. Three of the papers presented there were (co-)authored by FMT members. All three papers will be presented again at this colloquium.<br><br>Tools for building mathematical models vary widely across fields and industries, creating communication chal- lenges even between domain experts who rely on different tools within the same company or department. In this paper we showcase a prototype for a multidirectional transformation among mathematical models built in (subsets of) Python, R, and Excel. We introduce a canonical intermediate representation called MIMIR, intended as the single source of truth regarding the details of a mathematical model instance. Changes made in one model type can be synchronised with this intermediate representation, which in turn are propagated to the others.<br><br>This prototype is a first step in an ongoing collaboration with Thermo Fisher Scientific to migrate existing executable behaviour models towards a domain-specific language co-designed with domain experts. We illustrate transformations and successive edits across three supported formats, and discuss the restrictions imposed by the prototype’s input contracts. These observations inform the ongoing language design and the intended transition from existing modelling artefacts to a shared representation.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://benevol.github.io/2026/papers/BENEVOL2026_paper__28.pdf">https://benevol.github.io/2026/papers/BENEVOL2026_paper__28.pdf</a>
+</details></li>
+</ul>
+<h3 id="2026-12-03-Hernández"><a href="#2026-12-03-Hernández">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Towards Energy-Aware Software Evolution: A Rule-Based Approach to Source-Code Transformation with an Initial Comparison to LLMs (FMT@BENEVOL2026)</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2026-12-03, 14:40, Carré 3C</li>
+<li><span class="title">Speaker</span>: <a href="https://orcid.org/0009-0008-8122-3500">Carlos Pulido Hernández</a> (Universidad de Castilla-La Mancha)</li>
+<li><span class="title">Joint work with</span>: Ángeles Moraga (Universidad de Castilla-La Mancha) + Félix García (Universidad de Castilla-La Mancha) + <a href="https://people.utwente.nl/f.castor">Fernando Castor de Lima Filho</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://people.utwente.nl/o.f.sayilir">Ömer Sayilir</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026<br><br>Last week, the 25th Belgium-Netherlands Software Evolution Workshop (BENEVOL 2026) took place in Madrid, Spain. Three of the papers presented there were (co-)authored by FMT members. All three papers will be presented again at this colloquium.<br><br>Empirical studies have shown that source-code transformations can have a significant impact on software energy consumption. However, identifying transformations that are beneficial for energy efficiency is only the first step. This knowledge must also be made actionable so that developers can apply these transformations during software evolution. Recent advances in Artificial Intelligence (AI), particularly Large Language Models (LLMs), offer new possibilities for automating source-code transformations. However, many energy-oriented transformations are relatively simple and well-defined, which raises the question of whether the use of generative models is justified given their additional computational and energy costs. Moreover, since LLMs generate code based on probabilistic predictions, their outputs may vary across executions, making it difficult to ensure controlled, predictable, and reproducible transformations. In this work, we propose a rule-based approach for automatically applying empirically motivated source-code micro-transformations. The approach detects transformation opportunities, applies the corresponding transformations, and verifies the correctness of the resulting code. The current implementation supports two transformations, Dead Code Elimination and Remove Exception Handling, selected based on their positive energy impact reported in a previous empirical study. We also conduct an initial comparison with an LLM-based approach for applying the same transformations, analyzing transformation correctness, completeness, and the computational resources required by the generative approach. Across 30 independent LLM executions, all produced valid results, although two contained an incomplete Dead Code Elimination transformation. The LLM-based approach also required additional token and energy consumption, whereas the rule-based approach applied the transformations deterministically and reproducibly.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://benevol.github.io/2026/papers/BENEVOL2026_paper__24.pdf">https://benevol.github.io/2026/papers/BENEVOL2026_paper__24.pdf</a>
 </details></li>
 </ul>
 <h3 id="2026-12-10-Posthuma"><a href="#2026-12-10-Posthuma">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Actual Causality in fault trees with limited intervenability.</span></h3>

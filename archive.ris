@@ -1274,14 +1274,6 @@ ER  -
 
 TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
-DA  - 2026-11-12, 14:00, Carré 3H
-AU  - Niek Damink (MSc CS Capita Selecta)
-A2  - Tom van Dijk (FMT)
-ED  - Ömer Sayilir (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Nhat/Ömer’s spreadsheet
 DA  - 2026-11-23, 13:00, Zilverling 4070
 TI  - E-values: a new language for statistical evidence
 AU  - Rianne de Heide
@@ -1308,16 +1300,6 @@ AU  - Alexia Balotescu
 ED  - Ömer Sayilir (FMT)
 AB  - Software testing is important in safety-critical systems, where failures can have serious consequences. Risk-based testing aims to address the limitations of testing resources by using risk information to guide testing activities towards safety-relevant functionality and behaviours.\nThis presentation discusses the findings of a systematic literature review that investigates risk-based software testing in safety-critical systems, with particular attention given to medical device software. Based on 13 primary studies, the review identifies four main categories of approaches: safety-analysis-driven testing, model-based and hazard-based testing, risk-driven scenario generation and prioritisation, and statistical risk-based allocation of testing effort.\nThe findings show how risk information can influence test generation, selection, prioritisation and resource allocation. Although the reviewed studies report promising results, the available evidence varies considerably in its evaluation methods and demonstrated effectiveness. In particular, only two studies directly address medical device software, focusing on the relationship between risk assessment and verification activities.\nThe presentation concludes by discussing the limitations of the existing evidence and identifying opportunities for further research, particularly regarding comparative evaluations and the application of risk-based testing in medical device development.
 C1  - Capsel Moritz
-ER  - 
-
-TY  - ADVS
-DS  - Nhat/Ömer’s spreadsheet
-DA  - 2026-12-03, 14:00, Carré 3C
-TI  - FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026
-AU  - Lola Solovyeva, Ömer Sayilir, and Carlos Pulido Hernández
-ED  - Ömer Sayilir (FMT)
-AB  - FMT@BENEVOL – a Collection of FMT Submissions Presented at BENEVOL 2026 Last week, the 25th Belgium-Netherlands Software Evolution Workshop (BENEVOL 2026) took place in Madrid, Spain. Three of the papers presented there were (co-)authored by FMT members. All three papers will be presented again at this colloquium, in the following order: 14:00-14:15 Does Confusing Code Confuse LLMs? A Pilot Study on C++ presented by: Lola Solovyeva 14:15 – 14:30 Towards Incremental Migration of Industrial Mathematical Models presented by: Ömer Sayilir 14:30 – 14:50 Towards Energy-Aware Software Evolution: A Rule-Based Approach to Source-Code Transformation with an Initial Comparison to LLMs presented by: Carlos Pulido Hernández
-C1  - FMT Member
 ER  - 
 
 TY  - ADVS
