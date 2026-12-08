@@ -46,6 +46,7 @@ template = '''<!DOCTYPE html>
           Upcoming
         </a>
         {1}
+      </h2>
     </div>
     <h2>
       List of presentations ({3}) in {0} (latest first)
