@@ -9,6 +9,7 @@
       h1 { margin-top: -.9em; }
       li .title { font-weight: bolder; }
       h3 .title { font-style: italic; color: #AF362F; }
+      h3 .kind { color: #148315; }
       a:link, a:visited { color: #4893B7; text-decoration: none; }
       body { background-color: #f0f1f2; font-family: Arial, Helvetica, sans-serif; }
     </style>
@@ -27,23 +28,25 @@
       </h2>
     </div>
     <h2>
-      List of presentations (54) in 2023
+      List of presentations (55) in 2023
     </h2>
     <hr>
-    <h3 id="2023-01-11-Stein"><a href="#2023-01-11-Stein">⚓</a> ☐☐<span title="Wednesday">■</span>☐☐ <span class="title">Untitled</span></h3>
+    <h3 id="2023-01-11-Stein"><a href="#2023-01-11-Stein">⚓</a> ☐☐<span title="Wednesday">■</span>☐☐ <span class="title">Syntactic and semantic type soundness in Rust</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-01-11, Zilverling 4070 15:45</li>
-<li><span class="title">Speaker</span>: Thomas Stein</li>
-</ul>
-<h3 id="2023-01-12-Brink"><a href="#2023-01-12-Brink">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-01-12</li>
-<li><span class="title">Speaker</span>: Bas van den Brink</li>
+<li><span class="title">Time and place</span>: 2023-01-11, 15:45, Zilverling 4070</li>
+<li><span class="title">Speaker</span>: <a href="https://www.linkedin.com/in/thomas-stein-9a502a286">Thomas Stein</a> (MSc CS Capita Selecta)</li>
+<li><span class="title">Supervisor</span>: <a href="https://mariekehuisman.personalweb.utwente.nl/">Marieke Huisman</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+The Rust programming language makes some ambitious guarantees about the correctness of programs written in it i.e. no data races, use-after-frees and more. This presentation is about the work of Ralf Jung in the RustBelt project to prove these guarantees by showing the type soundness of this language, touching on both syntactic and semantic type soundness.
+</details></li>
 </ul>
 <h3 id="2023-01-19-Hahn"><a href="#2023-01-19-Hahn">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Alternating Good-for-MDPs Automata</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-01-19, Zilverling 4070</li>
 <li><span class="title">Speaker</span>: <a href="https://emhahn.de/">Ernst Moritz Hahn</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 When omega-regular objectives were first proposed in model-free reinforcement learning (RL) for controlling MDPs, deterministic Rabin automata were used in an attempt to provide a direct translation from their transitions to scalar values. While these translations failed, it has turned out that it is possible to repair them by using good-for-MDPs (GFM) Büchi automata instead. These are nondeterministic Büchi automata with a restricted type of nondeterminism, albeit not as restricted as in good-for-games automata. Indeed, deterministic Rabin automata have a pretty straightforward translation to such GFM automata, which is bi-linear in the number of states and pairs. Interestingly, the same cannot be said for deterministic Streett automata: a translation to nondeterministic Rabin or Büchi automata comes at an exponential cost, even without requiring the target automaton to be good-for-MDPs. Do we have to pay more than that to obtain a good-for-MDPs automaton? The surprising answer is that we have to pay significantly less when we instead expand the good-for-MDPs property to alternating automata: like the nondeterministic GFM automata obtained from deterministic Rabin automata, the alternating good-for-MDPs automata we produce from deterministic Streett automata are bi-linear in the size of the deterministic automaton and its index. They can therefore be exponentially more succinct than the minimal nondeterministic Büchi automaton.
@@ -53,20 +56,27 @@ When omega-regular objectives were first proposed in model-free reinforcement le
 <ul>
 <li><span class="title">Time and place</span>: 2023-01-26</li>
 <li><span class="title">Speaker</span>: <a href="https://arnd.hartmanns.name/">Arnd Hartmanns</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 In delay-tolerant networks (DTNs) with uncertain contact plans, the communication episodes and their reliabilities are known a priori. To maximize the end-to-end delivery probability, a bounded network-wide number of message copies are allowed. The resulting multi-copy routing optimization problem is naturally modelled as a Markov decision process with distributed information. The two state-of-the-art solution approaches are statistical model checking with scheduler sampling, and the analytical RUCoP algorithm based on probabilistic model checking. In this presentation, I provide a comparison of the two approaches. The presentation is based on a QEST 2022 paper with P. D'Argenio, J. Fraire, and F. Raverta, where we used a benchmark set comprising random networks, scalable binomial topologies, and realistic ring-road low Earth orbit satellite networks. We evaluated the obtained message delivery probabilities as well as the computational effort. Our results show that both approaches are suitable tools for obtaining reliable routes in DTN, and expose a trade-off between scalability and solution quality.
 </details></li>
 </ul>
-<h3 id="2023-02-02-Molegraaf"><a href="#2023-02-02-Molegraaf">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-02-02-Molegraaf"><a href="#2023-02-02-Molegraaf">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Calculating the optimal maintenance moment of pipe assets. A risk based approach</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-02-02</li>
-<li><span class="title">Speaker</span>: Hajo Molegraaf</li>
+<li><span class="title">Time and place</span>: 2023-02-02, 15:45, Carré 2K</li>
+<li><span class="title">Speaker</span>: <a href="https://research.utwente.nl/en/persons/hajo-molegraaf/">Hajo Molegraaf</a> (FMT guest researcher)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+I will present the methods that we developed to calculate the optimal maintenance and replacement moments for water pipes and sewer pipes. These methods are actively used by water companies and communities to determine a maintenance schedule for each pipe in their network. Based on historical data of pipe inspections and actual failures we use a Markov Chain analysis and other methods to develop a degradation model for the pipes. The environment of the pipe is taken into account to determine the importance of the pipe for the overall functioning of the pipe network. The resulting degradation curves and failure rates are combined with the environment of the pipes to calculate a risk based maintenance and replacement schedule for each pipe individually. The main criterion for determining an actual maintenance action is that the Whole Life Cost of the asset must be minimal. We then use a Monte Carlo simulation to determine the uncertainty in the maintenance action moment. I will discuss the methods that we currently use and I will propose several research topics to further develop or improve our methods.
+</details></li>
 </ul>
 <h3 id="2023-02-09-Maat"><a href="#2023-02-09-Maat">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title"> Instances with exponential running time for (symmetric) strategy iteration</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-02-09</li>
 <li><span class="title">Speaker</span>: Mattew Maat</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 Strategy improvement is an algorithm that can be used to solve parity games. Symmetric strategy improvement is a version of strategy improvement where both players improve their strategy simultaneously. I present a family of parity games for which this algorithm shows exponential running time. Moreover, an adapted version of this family also shows exponential running time for generalizations of symmetric strategy improvement. A nice property of strategy iteration is that this technique can be applied to other games, and it is also related to the simplex algorithm for linear programming. I discuss a new way to relate strategy iteration with the simplex algorithm and illustrate this with some examples.
@@ -96,30 +106,37 @@ We present VeyMont: a deductive verification tool that aims to make reasoning ab
 <ul>
 <li><span class="title">Time and place</span>: 2023-03-02</li>
 <li><span class="title">Speaker</span>: <a href="https://scholar.google.com/citations?user=dfsp_r8AAAAJ">Akshay Dhonthi</a> (FMT + Audi AG)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 Deep Neural Networks (DNN) are becoming increasingly more important in assisted and automated driving. Using such entities which are obtained using machine learning is inevitable: tasks such as recognizing traffic signs cannot be developed reasonably using traditional software development methods. DNN however do have the problem that they are mostly black boxes and therefore hard to understand and debug. One particular problem is that they are prone to hidden backdoors. This means that the DNN misclassifies its input, because it considers properties that should not be decisive for the output. Backdoors may either be introduced by malicious attackers or by inappropriate training. In any case, detecting and removing them is important in the automotive area, as they might lead to safety violations with potentially severe consequences. In this paper, we introduce a novel method to remove backdoors. Our method works for both intentional as well as unintentional backdoors. We also do not require prior knowledge about the shape or distribution of backdoors. Experimental evidence shows that our method performs well on several medium-sized examples.
 </details></li>
 </ul>
-<h3 id="2023-03-16-Volk"><a href="#2023-03-16-Volk">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-03-16-Volk"><a href="#2023-03-16-Volk">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">SAFEST: the static and dynamic fault tree analysis tool</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-03-16</li>
+<li><span class="title">Time and place</span>: 2023-03-16, 15:45, Carré 3H</li>
 <li><span class="title">Speaker</span>: <a href="https://www.tue.nl/en/research/researchers/matthias-volk">Matthias Volk</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+We present SAFEST, the new Static And dynamic Fault trEe analySis Tool.<br><br>SAFEST is a web-based graphical user interface for modelling and analysing both static and dynamic fault trees. In this talk we will provide glimpses into the variety of features of the SAFEST tool. We will show how the modelling of fault trees is supported by among others a graphical editor, user-defined metrics of interest and an interactive simulator. SAFEST also provides a rich back-end of various analysis techniques based on Markov chains and BDDs as well as approximation approaches. Finally, we will also show SAFEST in action in a short tool demo.
+</details></li>
 </ul>
-<h3 id="2023-03-23-Roundtable"><a href="#2023-03-23-Roundtable">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-03-30-Rubbens"><a href="#2023-03-30-Rubbens">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">JavaBIP meets VerCors: Towards the Safety of Concurrent Software Systems in Java</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-03-23</li>
-<li><span class="title">Speaker</span>: PhDs & Postdocs Roundtable</li>
-</ul>
-<h3 id="2023-03-30-Rubbens"><a href="#2023-03-30-Rubbens">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-03-30</li>
+<li><span class="title">Time and place</span>: 2023-03-30, 15:45, Ravelijn 2503</li>
 <li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/r.b.rubbens">Bob Rubbens</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+"Verified JavaBIP" is a tool set for the verification of JavaBIP models. A JavaBIP model is a Java program where classes are considered as components, their behaviour described by finite state machine and synchronization annotations. While JavaBIP guarantees execution progresses according to the indicated state machines, it does not guarantee properties of the data exchanged between components. It also does not provide verification support to check whether the behaviour of the resulting concurrent program is as (safe as) expected. This paper addresses this by extending the JavaBIP engine with run-time verification support, and by extending the program verifier VerCors to verify JavaBIP models deductively. These two techniques complement each other: feedback from run-time verification allows quicker prototyping of contracts, and deductive verification can reduce the overhead of run-time verification. We demonstrate our approach on the "Solidity Casino" case study, known from the VerifyThis Collaborative Long Term Challenge.
+</details></li>
 </ul>
 <h3 id="2023-04-04-Dong"><a href="#2023-04-04-Dong">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">On the main distance-based entropies: the eccentricity- and Wiener-entropy</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-04-04</li>
 <li><span class="title">Speaker</span>: <a href="https://www.universiteitleiden.nl/en/staffmembers/yanni-dong">Yanni Dong</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 We define the Wiener-entropy, which is together with the eccentricity-entropy one of the most natural distance-based graph entropies. By deriving the (asymptotic) extremal behaviour, we conclude that the Wiener-entropy of graphs of a given order is more spread than is the case for the eccentricity-entropy. We solve three conjectures on the eccentricity-entropy and give a conjecture on the Wiener-entropy related to some surprising behaviour on the graph minimizing it.
@@ -130,6 +147,7 @@ We define the Wiener-entropy, which is together with the eccentricity-entropy on
 <li><span class="title">Time and place</span>: 2023-04-06</li>
 <li><span class="title">Speaker</span>: <a href="https://bfischer.pages.cs.sun.ac.za/index.html">Bernd Fischer</a> (Stellenbosch University)</li>
 <li><span class="title">Joint work with</span>: <a href="https://www.moeketsi.me/">Moeketsi Raselimo</a></li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 Grammars are software too, but like other software they can contain bugs, too. How can we automatically find, and more importantly, fix these bugs? This talk describes gfixr, the first tool that automatically repairs faults in context-free grammars: given a grammar that fails some tests in a test suite, it iteratively and gradually transforms the grammar until all tests pass. Our core idea is to use spectrum-based fault localization to identify promising repair sites, and to apply grammar patches at these sites whenever they satisfy explicitly formulated pre-conditions necessary to potentially improve the grammar. In passive repair, we only repair against a fixed input test suite as target.In active repair, we exploit an oracle in the form of a black-box parser for the target language to incorporate a test suite enrichment into the repair process. We generate additional tests from each repair candidate and use the oracle to ascertain the outcome of each of these tests. We show that both variants are effective in fixing real faults in grammars but that active repair is more precise than passive repair.
@@ -141,126 +159,285 @@ Bernd Fischer obtained his MSc in Computer Science at TU Braunschweig, Germany, 
 </ul>
 <h3 id="2023-04-12-Chen"><a href="#2023-04-12-Chen">⚓</a> ☐☐<span title="Wednesday">■</span>☐☐ <span class="title">Verification of Resource Sharing Protocol Implementations -- A Case Study in RTEMS</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-04-12</li>
+<li><span class="title">Time and place</span>: 2023-04-12, 11:00</li>
 <li><span class="title">Speaker</span>: <a href="https://khchen.eu/">Kuan-Hsun Chen</a> (CAES)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 To avoid race conditions and ensure data integrity, resource sharing protocols have been widely studied in real-time systems for decades. However, the corresponding realization is often based on assumed abstractions and necessary adaptions in each real-time operating system. The theoretically proven properties of such a protocol may not be delivered properly, leading to serious mismatches. This talk will go through our experience in verifying official implementation of the immediate ceiling priority protocol (ICPP) and the multiprocessor resource sharing protocol (MrsP) in RTEMS, resulting in the discovery of long-stayed mismatches.
+</details>
+<details>
+<summary>Bio</summary>
+Kuan-Hsun Chen is an assistant professor in the Computer Architecture and Embedded Systems group at the University of Twente. From Aug. 2019 to Aug. 2021, he was a Postdoc at TU Dortmund University in Germany, where he also earned his Ph.D. degree in Computer Science. His research focus is mainly embedded system software. He has previously worked in many areas of computer systems, such as fault-tolerance, operating systems, emerging memory architectures, efficient tree-based ensemble inference, and worst-case timing analysis.
 </details></li>
 </ul>
-<h3 id="2023-04-13-Zameni"><a href="#2023-04-13-Zameni">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-04-13-Zameni"><a href="#2023-04-13-Zameni">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">From BDD Scenarios to Test Case Generation</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-04-13</li>
 <li><span class="title">Speaker</span>: <a href="https://scholar.google.com/citations?user=u4cnkPAAAAAJ">Tannaz Zameni</a> (FMT)</li>
-</ul>
-<h3 id="2023-04-17-students"><a href="#2023-04-17-students">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-04-17</li>
-<li><span class="title">Speaker</span>: Design project students</li>
-</ul>
-<h3 id="2023-04-20-students"><a href="#2023-04-20-students">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-04-20</li>
-<li><span class="title">Speaker</span>: Design project students</li>
-</ul>
-<h3 id="2023-04-27-Koningsdag"><a href="#2023-04-27-Koningsdag">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-04-27</li>
-<li><span class="title">Speaker</span>: Koningsdag</li>
-</ul>
-<h3 id="2023-05-04-Zhang"><a href="#2023-05-04-Zhang">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-05-04</li>
-<li><span class="title">Speaker</span>: Zhen Zhang</li>
-</ul>
-<h3 id="2023-05-11-Budde"><a href="#2023-05-11-Budde">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-05-11</li>
-<li><span class="title">Speaker</span>: Nele Budde</li>
-</ul>
-<h3 id="2023-05-12-Brinksma"><a href="#2023-05-12-Brinksma">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-05-12</li>
-<li><span class="title">Speaker</span>: Ed Brinksma</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
-<summary>Bio</summary>
-(From 11:00) free from 10:45, chaired by Marijn
+<summary>Abstract</summary>
+Model-based testing (MBT) offers the possibility of automatic generation and execution of tests. However, it is not yet widely used in industry due to the difficulty in creating and maintaining models. On the other hand, Behaviour Driven Development (BDD) is becoming more popular in the agile development process to achieve a common understanding of the system under development among stakeholders and to automate testing. However, BDD scenarios are written in human language and are usually not precise enough. Moreover, tests extracted from BDD scenarios are too short and incomplete; they only cover a very small part of the system. Our goal is to combine these two approaches to benefit from the usability of BDD and the test automation capabilities of MBT. In this approach, we first define a formal model of scenarios that we call BDD Transition Systems, second, we create more complete tests by composing scenarios (model composition), and finally, we generate and execute tests automatically. We demonstrate the applicability of this approach in a real-world example: an industrial printer.
 </details></li>
 </ul>
-<h3 id="2023-05-18-day"><a href="#2023-05-18-day">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-04-17-Michaylov"><a href="#2023-04-17-Michaylov">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Conference Support System</span> (<span class="kind">M11</span>)</h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-05-18</li>
-<li><span class="title">Speaker</span>: Ascension day</li>
+<li><span class="title">Time and place</span>: 2023-04-17, 14:00, Ravelijn 3237</li>
+<li><span class="title">Speaker</span>: Aleksandar Petrov + Benjamin Othmer + Daniel Mocanu + Jiayi Tan + Kristiyan Michaylov (BSc TCS Design Project)</li>
+<li><span class="title">Supervisor</span>: <a href="https://mariekehuisman.personalweb.utwente.nl/">Marieke Huisman</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Conference support systems are applications that facilitate the organization of joint conferences. The European joint conferences on theory and practice of software (ETAPS) are a yearly event comprised of multiple conferences occurring simultaneously over a period of several days. The chairs of the individual conferences as well as the overall steering chair of the joint conferences are responsible for organizing and planning the conference schedule and selection of the individual conference committees. The overall steering committee chair of ETAPS has the responsibility to outline the schedule and finalize (and publish) the schedule and committees after verifying that no presenters are scheduled to present in two conferences at the same time and day and that committee members are exclusive to a single conference. Our client provided us with the project to create an application that will facilitate this process, since the procedure and information exchange was conducted using Google Sheets, which does not meet the requirements for an ideal exchange of information and therefore costs manual effort for both the overall steering committee chair and the chairs of the conferences. Our solution is a RESTful web-application, tailored to the specifications and requirements of the stakeholders. Additionally, to outlining, scheduling, and proposing committee members, the web-application features the functionality to import CSV-files from the EasyChair website, export data in a proprietary YAML format (for displaying the schedule on the ETAPS website) and mechanisms to assist the steering committee chair in finalizing the schedules and committees by indicating possible issues (such as members being in multiple timeslots and committees).
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/GmKdBbLI/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/GmKdBbLI/</a>
+</details></li>
+</ul>
+<h3 id="2023-04-17-Guo"><a href="#2023-04-17-Guo">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Peer Review Scheduler</span> (<span class="kind">M11</span>)</h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-04-17, 14:15, Ravelijn 3237</li>
+<li><span class="title">Speaker</span>: Boxuan Wang + Ferhat Ege Darici + Ibrahim Teymurlu + Salih Eren Yuceturk + Zheyu Dong + Zinan Guo (BSc TCS Design Project)</li>
+<li><span class="title">Supervisor</span>: <a href="https://personen.utwente.nl/p.vandenbos">Petra van den Bos</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Our project aims to develop a tool that facilitates the scheduling of peer reviews for team projects in the Programming Principles, Patterns and Processes master course. The tool utilizes an algorithm that ensures review team diversity and coordinated time slots. It also allows for easy editing of team, timeslot, and room names, and provides options for refreshing results and downloading schedules.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/CsIPd3Qj/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/CsIPd3Qj/</a>
+</details></li>
+</ul>
+<h3 id="2023-04-17-Wu"><a href="#2023-04-17-Wu">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">High Performance Data Processing Using Rust</span> (<span class="kind">M11</span>)</h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-04-17, 14:30, Ravelijn 3237</li>
+<li><span class="title">Speaker</span>: Alex Hesson + Anthony Irokosu + Batu Budin + Julian Adamse + Xianzhi Wu (BSc TCS Design Project)</li>
+<li><span class="title">Supervisor</span>: Raúl Monti (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Our project involves implementing a pipes and filters design pattern, which is similar to the one used by Rosen for data processing, using the Rust programming language
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/pucoQFwG/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/pucoQFwG/</a>
+</details></li>
+</ul>
+<h3 id="2023-04-20-Albertsson"><a href="#2023-04-20-Albertsson">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Blue&GO! Portable system for gamification in lectures</span> (<span class="kind">M11</span>)</h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-04-20, 15:45, Carré 3H</li>
+<li><span class="title">Speaker</span>: Duc Duc Tran + Fulvio Nardi Dei Da Filicaia Dotti + Phuoc Ho + Thalis Stavropoulos + Vincent Albertsson (BSc TCS Design Project)</li>
+<li><span class="title">Supervisor</span>: <a href="https://personen.utwente.nl/y.d.c.barriosfleitas">Yeray Barrios Fleitas</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+In recent years, the concept of gamification has been introduced in education for the purpose of increasing student engagement. For that reason, several products have been created for such uses within education. However, they often lack certain features desir able by academics or they are overwhelming with numerous features, resulting in a lot of preparation before their use. In this paper, we document the features, planning, and development process of Blue&Go. Blue&Go is a game designed for students and teachers to increase the engagement of a lecture. With Blue&Go students can compete against each other using a button to answer a question from the lecturer during a live quiz session. The focus of Blue&Go is its simple, fun, and intuitive design that other off-the-shelf gamification products in the domain of academia do not offer.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/TbP4msev/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/TbP4msev/</a>
+</details></li>
+</ul>
+<h3 id="2023-04-20-Horneț"><a href="#2023-04-20-Horneț">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">WeTeam</span> (<span class="kind">M11</span>)</h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-04-20, 16:00, Carré 3H</li>
+<li><span class="title">Speaker</span>: Frank Bruggink + Nicolae Mihălache + Nicolae Rusnac + Sandu-Victor Mintuș + Victor Horneț (BSc TCS Design Project)</li>
+<li><span class="title">Supervisor</span>: <a href="https://personen.utwente.nl/y.d.c.barriosfleitas">Yeray Barrios Fleitas</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+The formation of effective teams is critical for completing a successful project, especially in an academic environment. However, this is a complex task because there are a lot of variables to take into consideration. Teachers have a difficult time forming the teams themselves, since often they do not possess the necessary information such as: background information about the students, preferences of students and knowledge about best practices for forming teams. Likewise, if students are given the opportunity to form the teams, they face the same challenges. This report describes an application that aims to facilitate the team formation process. It gives the teachers the opportunity to use a set of criteria that will be used to form the teams. Then, students complete a profile where they provide information about themselves, according to the set criteria. Our application suggests teams to the students based on their information, but also gives them the opportunity to form the team themselves. Hereby taking the burden off the teachers and giving the students more liberty to form the teams and providing them with the necessary information to do it.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/x_PsQ0B_/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/x_PsQ0B_/</a>
+</details></li>
+</ul>
+<h3 id="2023-04-20-Souvannasouck"><a href="#2023-04-20-Souvannasouck">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">PartnerOS</span> (<span class="kind">M11</span>)</h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-04-20, 16:15, Carré 3H</li>
+<li><span class="title">Speaker</span>: André Andringa + Cristian Zubcu + Jelle Veldmaat + Maouheb Bessi + Marc Souvannasouck (BSc TCS Design Project)</li>
+<li><span class="title">Supervisor</span>: <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+PartnerOS is a solution designed to address the challenges faced by SaaS partnership teams in managing and measuring the performance of their partners. Our platform goes beyond traditional Partner Relationship Management (PRM) tools by providing real-time ROI analysis and comprehensive engagement tracking. PartnerOS emerged to address common challenges faced by SaaS partnership teams in managing and measuring partner performance. The proposal for this project came from our client Jisse, who is currently working in the SaaS business as a partner manager. He experiences problems in his daily work, as he finds it hard to effectively manage a large number of partners, as current solutions do not suffice. Therefore, our product is designed to fill in the missing features of the current solutions. For example, measuring partner ROI, the time and man hours required to recruit a partner, and comparing partners to an ideal partner profile.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/_rwrSi7L/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/_rwrSi7L/</a>
+</details></li>
+</ul>
+<h3 id="2023-04-20-Saaltink"><a href="#2023-04-20-Saaltink">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">General Game Playing AI for Java</span> (<span class="kind">M11</span>)</h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-04-20, 16:30, Carré 3H</li>
+<li><span class="title">Speaker</span>: Thomas van den Berg + Daniel Botnarenco + Dominik Myśliwiec + Thom Harbers + Caz Saaltink (BSc TCS Design Project)</li>
+<li><span class="title">Supervisor</span>: <a href="https://www.tvandijk.nl/">Tom van Dijk</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Modern knowledge and advancements in the Artificial Intelligence domain allowed for the development of several game playing algorithms beyond the human level. These programs sparked the interest of our client Tom van Dijk - coordinator of the ”Software Systems” module of Technical Computer Science at the University of Twente. The main goal of the project in the module is to develop a Java game and a computer opponent. Students must do so based on a given Java interface for two-player deterministic board games. The generalized nature of the interface meant that the machine-learning-based game playing AI could be trained to play any game, which is exactly what our client hoped for. Although there are multiple similar existing solutions, the one with the best result is Google DeepMind’s AlphaZero. Based on DeepMind’s findings, we developed JAGGER - an AlphaZero-like AI in Java, using DeepLearning4J - a library that enables the implementation of deep learning in Java. Our system was based on the Monte Carlo tree search using a UCB score - the typical UCT heuristic with the addition of neural network predictions. Self-play in each iteration of training using the tree search allowed for the generation of a dataset, to which the neural network was fitted. After training the network, it should be more accurate in its predictions, enhancing the used search heuristic, meaning in the next iteration, the dataset generated through self-play would be of higher quality. Although implementation was more difficult than expected due to poor documentation of the used DL4J library, we were able to create an AI capable of learning how to play games that were implementations of the given interface. However, in our testing, we found that due to the somewhat simple nature of many of the games, poor optimization of the used library, as well as lack of good hardware, although the AI got better over time, the training process was slow. We suspect that the performance of JAGGER could be improved by the appropriate tuning of the training hyperparameters. Still, considering the staggering time it took to complete enough training of the AI for a relevant result, we did not have time for that. If possible, we believe it would be beneficial to find a way of tuning the parameters reliably, experiment with them, and research whether it is worth using JAGGER in game playing considering the performance drawbacks over non-machine-learning-based solutions.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/2vsTXeLu/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/2vsTXeLu/</a>
+</details></li>
+</ul>
+<h3 id="2023-05-04-Zhang"><a href="#2023-05-04-Zhang">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Efficient Trace Generation for Rare-Event Analysis in Chemical Reaction Networks</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-05-04</li>
+<li><span class="title">Speaker</span>: Zhen Zhang (Utah State University)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+In systems and synthetic biological systems, rare events are known to cause their normal behavior to shift to a pathological regime. Due to their low observability, rare events are very challenging to analyze using existing methods. Chemical Reaction Networks (CRNs) are a general-purpose formal language for modeling chemical kinetics in these systems. In this talk, I will present a fully automated approach that rapidly generates a large number of execution traces guaranteed to reach user-specified rare-event states for CRN models. It is enabled by a unique combination of a multi-layered and service-oriented CRN formal modeling approach, a dependency graph method to aid the shortest rare-event trace generation, and randomized compositional testing. The dependency graph also effectively proves unreachability of a given rare event, leading to considerable savings in performance. We implemented these methods in a prototype tool, Random Assume-Guarantee Testing Induced Model Executions for Reachability (RAGTIMER), and found preliminary results to be promising. The proposed rare-event trace enumeration technique can potentially be integrated with many formal and semi-formal rare-event analysis methods and the generated traces can provide detailed debugging information for understanding reachability of rare-events. In addition, I will briefly describe my other research activities, including  probabilistic verification of Network-on-Chip systems using the Modest Toolset, a probabilistic verification tool STAMINA for the analysis of infinite-state synthetic biological models, and a refutation-based adversarial robustness deep neural network verification tool, VERAPAK.
+</details>
+<details>
+<summary>Bio</summary>
+Dr. Zhen Zhang is an assistant professor in the Electrical and Computer Engineering Department at Utah State University. His primary research focus is in the formal verification of concurrent and probabilistic systems in the following application areas: synthetic biological network models, distributed on-chip routing protocols, and deep neural networks. He is interested in formal specification of case studies from the aforementioned areas and developing algorithms and tools to advance formal and semi-formal verification techniques in both conventional and stochastic settings. Zhen's research has been supported by the National Science Foundation and Adobe Systems Incorporated.
+</details></li>
+</ul>
+<h3 id="2023-05-11-Budde"><a href="#2023-05-11-Budde">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Verification of Kahn's Topological Sort using VerCors</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-05-11, 15:45, Ravelijn 2501</li>
+<li><span class="title">Speaker</span>: Nele Budde (MSc CS)</li>
+<li><span class="title">Chair</span>: <a href="https://www.linkedin.com/in/marijn-peppelman-550905154/">Marijn Peppelman</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Kahn's Topological Sort is a popular algorithm used for the topological sorting of directed acyclic graphs. A topological sort indicates that all nodes are arranged so that each node is sorted before its outgoing edges. While the correctness of the algorithm is well established, verifying its implementation can be challenging due to the complex data structures and control flow involved. This paper presents a formal verification of the correctness of Kahn's Topological Sort algorithm, using the VerCors verification tool and its own Prototypal Verification Language PVL. We provide a detailed algorithm specification and demonstrate how VerCors has been used to verify its correctness. In addition, we discuss the challenges and insights gained during the verification process.
+</details></li>
+</ul>
+<h3 id="2023-05-12-Brinksma"><a href="#2023-05-12-Brinksma">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">The Future of (Dutch) Universities</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-05-12, 11:00, Carré 2G</li>
+<li><span class="title">Speaker</span>: Ed Brinksma (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://www.linkedin.com/in/marijn-peppelman-550905154/">Marijn Peppelman</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+It is well accepted that we currently live in a time of grand societal challenges that require profound societal transformations for their resolution. Prominent examples are, of course, the climate change and the related energy transition, but there are many others, such as the global challenges related to food, water, health and well-being, aging populations, migration, distribution of wealth, etc. Technology and especially digitization, are being seen as some of the root causes of such challenges and their associated problems, as well as a source of solutions. The societal frictions that result, lead to a rise of open conflict on all possible scales, ranging from personal confrontations and social media driven disputes to traditional warfare. In our talk we will discuss how these developments affect universities. How do the challenges and problems change the way in which universities (should) operate? To what extent must universities themselves change to deal with these changes, and what principles and values should they defend? Will the university of the future still resemble those of today? And how can universities contribute best to the required societal transformations?
+</details>
+<details>
+<summary>Bio</summary>
+Ed Brinksma is President of the Executive Board of Erasmus University Rotterdam (EUR), and before that held the position of President of the Hamburg University of Technology (TUHH), and that of Rector Magnificus at the University of Twente. Since 1991 he holds a chair in computer science at the University of Twente, where he founded the Formal Methods and Tools group. Ed has also held professorial positions at Eindhoven University of Technology (TU/e) and Aalborg University, and has been a visiting researcher at the Swedish Institute of Computer Science (SICS, Stockholm), Stevens Institute of Technology (Hoboken, New Jersey) and the Singapore University of Technology and Design. He studied mathematics at the University of Groningen, and obtained his doctorate in computer science from the University of Twente. With his research he contributed to many areas in the field of formal methods, most notably to formal specification (languages), verification and model-based testing.
+</details></li>
 </ul>
 <h3 id="2023-05-25-Hiep"><a href="#2023-05-25-Hiep">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Separation Logic in the Light of Substitutions</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-05-25</li>
 <li><span class="title">Speaker</span>: Hans-Dieter Hiep</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 In this talk, a new logical foundation of separation logic is presented that is based on a novel theory of substitutions which yield weakest preconditions for all four types of the basic instructions of separation logic: look-up, mutation, allocation, and dispose. These substitutions describe the effect of the instructions compositionally in terms of the logical structure of the given postcondition. As a consequence, in contrast to the standard axiomatization in separation logic, these substitutions do not generate additional complexity measured by the maximal depth of nested separating conjunctions and separating implications.
 </details></li>
 </ul>
-<h3 id="2023-06-01-Ntagengerwa"><a href="#2023-06-01-Ntagengerwa">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Capita Selecta students</span></h3>
+<h3 id="2023-06-01-Ntagengerwa"><a href="#2023-06-01-Ntagengerwa">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Crossover: Towards Compiler-enabled COBOL-C Interoperability</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-06-01</li>
-<li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/m.a.ntagengerwa">Aimé Ntagengerwa</a> (FMT)</li>
+<li><span class="title">Time and place</span>: 2023-06-01, 15:45, Ravelijn 2501</li>
+<li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/o.f.sayilir">Ömer Sayilir</a> + Mart van Assen + <a href="https://people.utwente.nl/m.a.ntagengerwa">Aimé Ntagengerwa</a> (MSc CS Capita Selecta)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
-Crossover: Towards Compiler-enabled COBOL-C Interoperability
+For our Capita Selecta project, we dove into creating a certain degree of interoperability between BabyCobol (an experimental legacy programming language) and C. We focused on implementing a foreign function interface. To accomplish this, we built a partial BabyCobol compiler and a C runtime library. The main motivation for this is that such interoperability could be helpful in applying software evolution techniques, contributing to the eventual migration away from legacy systems. The resulting paper has been submitted to the ICSME 2023 conference on Software Evolution. We will do a small demo of the product and discuss the challenges we faced designing and implementing it. We will also touch upon how it contributes to the field of software evolution.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://doi.org/10.1145/3624007.3624055">https://doi.org/10.1145/3624007.3624055</a>
 </details></li>
 </ul>
-<h3 id="2023-06-02-Driessen"><a href="#2023-06-02-Driessen">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">Untitled</span></h3>
+<h3 id="2023-06-02-Driessen"><a href="#2023-06-02-Driessen">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">Extracting models from smartcards: lessons learned</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-06-02</li>
-<li><span class="title">Speaker</span>: Famke Driessen</li>
-<li><span class="title">Chair</span>: Marijn</li>
+<li><span class="title">Time and place</span>: 2023-06-02, 10:00, Zilverling 2126</li>
+<li><span class="title">Speaker</span>: Famke Driessen (MSc CS)</li>
+<li><span class="title">Chair</span>: <a href="https://www.linkedin.com/in/marijn-peppelman-550905154/">Marijn Peppelman</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Slowly but surely, the applicability of active automata learning (AAL) has been expanding over the past decade. Due to systems becoming more complex, system behaviour models became more relevant. Consequently, AAL is no longer considered merely a theoretical concept, but also as an indispensable tool for software engineers. The research field has advanced, leading to the emergence of frameworks such as LearnLib, which provides configurable implementations of different active learning algorithms.. These frameworks increase the accessibility of AAL techniques and help to bridge the gap between science and practice. To gain insight in the current applicability of AAL on real-life systems, we decided to learn the behaviour of smartcards using LearnLib implementations of AAL. In this colloquium we report on our experiences and discuss the limitations we encountered.
+</details></li>
 </ul>
-<h3 id="2023-06-08-Hemati"><a href="#2023-06-08-Hemati">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-06-08-Moghadam"><a href="#2023-06-08-Moghadam">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">RefDetect: A Multi-Language Refactoring Detection Tool</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-06-08</li>
-<li><span class="title">Speaker</span>: Iman Hemati</li>
+<li><span class="title">Time and place</span>: 2023-06-08, 15:45, Ravelijn 2501</li>
+<li><span class="title">Speaker</span>: <a href="https://scholar.google.com/citations?user=-WaQ1YwAAAAJ">Iman Hemati Moghadam</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/n.bui">Nhat Bui</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Refactoring is performed to improve software quality while leaving the behaviour of the software unchanged. Similarly, identifying refactorings applied to a software system is an important activity that leads to a better  understanding of the evolution of the software system. Numerous techniques have been developed and employed to tackle this task effectively. Recently, we propose a novel, language-neutral technique to identify refactorings in commit histories. The proposed approach has been implemented in a tool called RefDetect, evaluated, and compared with the current state-of-the-art refactoring detection tools. In this presentation, I aim to provide an overview of the existing refactoring detection tools (i.e., UMLDiff, RefDiff and RefactoringMiner), with a particular focus on both their strengths and weaknesses. Then, I will delve into our approach, which is designed to benefit from the advantages provided by these tools while effectively mitigating their inherent drawbacks.
+</details></li>
 </ul>
-<h3 id="2023-06-14-Bos"><a href="#2023-06-14-Bos">⚓</a> ☐☐<span title="Wednesday">■</span>☐☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-06-14-Bos"><a href="#2023-06-14-Bos">⚓</a> ☐☐<span title="Wednesday">■</span>☐☐ <span class="title">With a little help from your friends: semi-cooperative games via Joker moves</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-06-14</li>
+<li><span class="title">Time and place</span>: 2023-06-14, 11:00, Zilverling 4070</li>
 <li><span class="title">Speaker</span>: <a href="https://personen.utwente.nl/p.vandenbos">Petra van den Bos</a> (FMT)</li>
+<li><span class="title">Joint work with</span>: <a href="https://personen.utwente.nl/m.i.a.stoelinga">Mariëlle Stoelinga</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://scholar.google.com/citations?user=zqryHvEAAAAJ">Bram Kohlen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+This paper coins the notion of Joker games where Player 2 is not strictly adversarial: Player 1 gets help from Player 2 by playing a Joker. We formalize these games as cost games, and study their theoretical properties. Finally, we illustrate their use in model-based testing.
+</details></li>
 </ul>
-<h3 id="2023-06-15-Project"><a href="#2023-06-15-Project">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-06-15-Hartmanns"><a href="#2023-06-15-Hartmanns">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">A MISSION to Space, Argentina, and China</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-06-15</li>
-<li><span class="title">Speaker</span>: MISSION Project</li>
+<li><span class="title">Time and place</span>: 2023-06-15, 15:45, Ravelijn 2501</li>
+<li><span class="title">Speaker</span>: <a href="https://arnd.hartmanns.name/">Arnd Hartmanns</a> (FMT) + <a href="https://personen.utwente.nl/m.i.a.stoelinga">Mariëlle Stoelinga</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://scholar.google.com/citations?user=zqryHvEAAAAJ">Bram Kohlen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+FMT is part of the MISSION project, an EU MSCA RISE collaboration project with academic and industrial partners in Germany, Argentina, and China. The scientific goal of MISSION is to develop an integrated model-based approach to establish and maintain system-level properties of critical space mission parameters, with a focus on energy and resource usage, reliability, communication, and tool integration. MISSION focuses on the "New Space" paradigm of launching cheap missions using cheap commodity hardware, which poses novel challenges in an industry used to reliable but expensive space-hardened components. The project funds extended research visits between its partners; since its start in October 2021, FMT has received visitors from Universidad Nacional de Córdoba, Universidad Nacional de Rio Cuarto, and INVAP SE in Argentina, and sent staff members on visits to these partners. In this presentation, we give an overview of MISSION, what the FMT and visiting staff members have been working on in the context of the project, and what it's like to be in Argentina as an FMT researcher as well as in the Netherlands as a visitor from Argentina.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://www.utwente.nl/en/eemcs/fmt/research/projects/mission/">https://www.utwente.nl/en/eemcs/fmt/research/projects/mission/</a>
+</details></li>
 </ul>
-<h3 id="2023-06-22-Dijk"><a href="#2023-06-22-Dijk">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-06-22-Dijk"><a href="#2023-06-22-Dijk">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Parity Games</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-06-22</li>
 <li><span class="title">Speaker</span>: <a href="https://www.tvandijk.nl/">Tom van Dijk</a> (FMT)</li>
-</ul>
-<h3 id="2023-06-29-Janssen"><a href="#2023-06-29-Janssen">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
-<ul>
-<li><span class="title">Time and place</span>: 2023-06-29</li>
-<li><span class="title">Speaker</span>: Ellen Wittingen & Dylan Janssen</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
-<summary>Bio</summary>
-Capita Selecta student, sup. by Vadim and by Marieke
+<summary>Abstract</summary>
+Parity games are a well known problem in computer science studied by Tom van Dijk, who is also well known (in FMT). There are many algorithms to solve parity games and researchers hope to one day find a polynomial-time algorithm. In this talk, I will explain my algorithms based on the tangle attractor, and in particular a recent variation that tries to identify distractions in polynomial time. I show via a counterexample that the algorithm does not accomplish this.
 </details></li>
 </ul>
-<h3 id="2023-07-06-Visser"><a href="#2023-07-06-Visser">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-06-29-Wittingen"><a href="#2023-06-29-Wittingen">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Compiler optimizations for power usage and program size</span></h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-07-06</li>
-<li><span class="title">Speaker</span>: Pepijn Visser</li>
+<li><span class="title">Time and place</span>: 2023-06-29, 15:45, Ravelijn 2501</li>
+<li><span class="title">Speaker</span>: <a href="https://www.linkedin.com/in/ellen-wittingen">Ellen Wittingen</a> (MSc CS Capita Selecta)</li>
+<li><span class="title">Supervisor</span>: <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
-<summary>Bio</summary>
-Start 15:00, room open 14:45! Student supervised by Vadim
+<summary>Abstract</summary>
+A compiled program has properties such as its execution speed, storage size, and power usage. There can be limits on these properties, either set by the hardware or by the goals of the program, such as a limit on a program's power usage when it runs on a battery-based system. A compiled program’s properties can be influenced by, amongst others, how a compiler translates a program to machine instructions. A compiler often contains optimization phases, which have as a goal to improve one or more properties of the program. In this Capita Selecta project, it has been researched what compiler optimizations exist in literature that improve the power usage or decrease the size of a compiled program.
 </details></li>
 </ul>
-<h3 id="2023-07-13-Widdershoven"><a href="#2023-07-13-Widdershoven">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Untitled</span></h3>
+<h3 id="2023-06-29-Janssen"><a href="#2023-06-29-Janssen">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Analyzing the ICPP protocol for RTOS systems using VerCors</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2023-06-29, 16:15, Ravelijn 2501</li>
+<li><span class="title">Speaker</span>: Dylan Janssen (MSc CS Capita Selecta)</li>
+<li><span class="title">Supervisor</span>: <a href="https://mariekehuisman.personalweb.utwente.nl/">Marieke Huisman</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+In this paper, we will analyze the ICPP protocol for RTOS systems using VerCors. First, we show how the ICPP protocol works using related works. Using the specification of the protocol we implemented a simplified ICPP in Java and made annotations using the VerCors tool. Additionally in this paper, we check the validity of another paper claiming that an RTEMS implementation is not deadlock-free. Using our own implementation and VerCors annotations, we can conclude that we find the same results as the other paper where the RTEMS implementation is not deadlock-free.
+</details></li>
+</ul>
+<h3 id="2023-07-13-Widdershoven"><a href="#2023-07-13-Widdershoven">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Dimensionality reduction for general KDE mode finding</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-07-13</li>
-<li><span class="title">Speaker</span>: Cas Widdershoven</li>
+<li><span class="title">Speaker</span>: Cas Widdershoven (Chinese Academy of Sciences)</li>
+<li><span class="title">Chair</span>: <a href="https://stefanonicoletti.com/">Stefano Nicoletti</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Finding the mode of a high dimensional probability distribution 𝒟 is a fundamental algorithmic problem in statistics and data analysis. There has been particular interest in efficient methods for solving the problem when 𝒟 is represented as a <em>mixture model</em> or <em>kernel density estimate</em>, although few algorithmic results with worst-case approximation and runtime guarantees are known. In this talk I will present our recent publication at ICML'23. In this paper we describe a significant generalization of a work by Lee et al. on mode approximation for Gaussian mixture models. We develop randomized dimensionality reduction methods for mixtures involving a much broader class of kernels, including the popular logistic, sigmoid, and generalized Gaussian kernels. As in Lee et al.'s work, our dimensionality reduction results yield quasi-polynomial algorithms for mode finding with multiplicative accuracy (1-ε) for any ε > 0. Moreover, when combined with gradient descent, they yield efficient practical heuristics for the problem.
+</details>
+<details>
+<summary>Bio</summary>
+Cas Widdershoven is a postdoctoral researcher at the Trustworthy Intelligent Systems group of the Institute of Software, Chinese Academy of Sciences. After completing his PhD at the University of Oxford, researching automata theory and in particular finitely ambiguous automata with Stefan Kiefer, he joined Lijun Zhang at the Trustworthy Intelligent Systems group where he is currently working on employing techniques from classical verification in the context of autonomous driving systems.
+</details></li>
 </ul>
 <h3 id="2023-08-23-Breggeman"><a href="#2023-08-23-Breggeman">⚓</a> ☐☐<span title="Wednesday">■</span>☐☐ <span class="title">Disproving the Possibility of Solving Graph Isomorphism with Pathfinding Algorithms</span></h3>
 <ul>
@@ -276,7 +453,7 @@ The computational complexity of discovering whether or not an isomorphism betwee
 <h3 id="2023-08-31-Wal"><a href="#2023-08-31-Wal">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Model Checking Tools for Hybrid Automata</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-08-31, 15:45, Ravelijn 2503</li>
-<li><span class="title">Speaker</span>: Laurens van der Wal (MSc CS Capita Selecta)</li>
+<li><span class="title">Speaker</span>: <a href="https://www.tue.nl/en/research/researchers/laurens-van-der-wal">Laurens van der Wal</a> (MSc CS Capita Selecta)</li>
 <li><span class="title">Supervisor</span>: <a href="https://arnd.hartmanns.name/">Arnd Hartmanns</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/n.bui">Nhat Bui</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
@@ -288,7 +465,7 @@ Hybrid automata are a type of automaton that combines the non-determinism of Lab
 <ul>
 <li><span class="title">Time and place</span>: 2023-09-07, 15:45, Ravelijn 2503</li>
 <li><span class="title">Speaker</span>: Matthias Sleurink (MSc CS Capita Selecta)</li>
-<li><span class="title">Supervisor</span>: <a href="https://scholar.google.com/citations?user=-WaQ1YwAAAAJ">Iman Hemati Moghadam</a> (FMT) + <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT)</li>
+<li><span class="title">Supervisors</span>: <a href="https://scholar.google.com/citations?user=-WaQ1YwAAAAJ">Iman Hemati Moghadam</a> (FMT) + <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/n.bui">Nhat Bui</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
@@ -330,7 +507,7 @@ Incorrectness logic and Hoare Logic are the two faces of a coin. They show us th
 <ul>
 <li><span class="title">Time and place</span>: 2023-10-12, 15:45, Ravelijn 2503</li>
 <li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/o.solovyeva">Lola Solovyeva</a> (MSc CS Capita Selecta)</li>
-<li><span class="title">Supervisor</span>: <a href="https://mgerhold.personalweb.utwente.nl/">Marcus Gerhold</a> (FMT) + <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT)</li>
+<li><span class="title">Supervisors</span>: <a href="https://mgerhold.personalweb.utwente.nl/">Marcus Gerhold</a> (FMT) + <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://scholar.google.com/citations?user=zqryHvEAAAAJ">Bram Kohlen</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
@@ -371,59 +548,79 @@ The Laplacian energy of a digraph $G$ is defined as $\sum_{i=1}^n \lambda_i^2$ b
 Deductive verifiers can be used to prove the correctness of programs by specifying the program’s intended behaviour using annotations such as pre- and postconditions. Unfortunately, most verifiers use their own unique specification language for those contract-based annotations. While many of them have similar concepts and syntax, there are numerous semantic differences and subtleties that make it very difficult to reuse specifications between verifiers. But reusing specifications could help overcome one of the bottlenecks of deductive verification, namely writing specifications. Therefore, we present the Specification Translator, a tool to automatically translate annotations for deductive verifiers. It currently supports Java programs annotated for OpenJML, Krakatoa and VerCors. Using the Specification Translator, we show that we can reuse 81% of the annotations, which would otherwise need to be manually translated. Moreover, it allows to reuse tools such as Daikon that generate annotations only in the syntax of one specific tool.
 </details></li>
 </ul>
-<h3 id="2023-11-03-BATA"><a href="#2023-11-03-BATA">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">Developing a web-based solution for the Time Registration system of the Batavierenrace</span></h3>
+<h3 id="2023-11-03-Oude"><a href="#2023-11-03-Oude">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">Developing a web-based solution for the Time Registration system of the Batavierenrace</span> (<span class="kind">M11</span>)</h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-11-03, 14:00, Ravelijn 4334</li>
-<li><span class="title">Speaker</span>: [M11-G02] BATA (BSc TCS Design Project)</li>
+<li><span class="title">Speaker</span>: Lieke Turenhout + Max Jeltes + Niels Kruk + Ruben de Koning + Sybe de Oude (BSc TCS Design Project)</li>
 <li><span class="title">Supervisor</span>: <a href="https://www.tvandijk.nl/">Tom van Dijk</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/n.bui">Nhat Bui</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 This project delves into the development of a fail-resistant, server-based solution to handle real-time data for the Batavierenrace, aiming to modernise the data management system for the world’s largest relay race with 8500 runners. The project is undertaken as part of the Technical Computer Science “Design Project” module, with the Batavierenrace committee responsible for the automatically registering timekeeping system, serving as the client and primary stakeholder. The goal of this project is to create a user-friendly and efficient replacement for their current system known as “the eBPC”. In this presentation we will showcase the design, development, and implementation of the web-based solution, offering insights into its features, functionality and the improvements it brings in comparison to the current system. During the upcoming Batavierenrace, the Batavierenrace committee will look into the possibility of running the new application alongside the existing system. This parallel operation serves as a real-world, real-time test environment, providing valuable insights into the robustness of our system. After this transition period, the client aims to fully transition to and exclusively utilise the new system, leaving behind the current system.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/_xJccGq7/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/_xJccGq7/</a>
 </details></li>
 </ul>
-<h3 id="2023-11-03-[M11-G04]"><a href="#2023-11-03-[M11-G04]">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">Team Fantasy</span></h3>
+<h3 id="2023-11-03-Sun"><a href="#2023-11-03-Sun">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">Team Fantasy</span> (<span class="kind">M11</span>)</h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-11-03, 14:00, Ravelijn 4334</li>
-<li><span class="title">Speaker</span>: [M11-G04] (BSc TCS Design Project)</li>
+<li><span class="title">Speaker</span>: Abdel Bel Makhfi + Tim van de Wetering + Timothy Runhaar + Tycho Dubbeling + Wouter v.d. Boer + Yifan Sun (BSc TCS Design Project)</li>
 <li><span class="title">Supervisor</span>: <a href="https://personen.utwente.nl/y.d.c.barriosfleitas">Yeray Barrios Fleitas</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/n.bui">Nhat Bui</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 Team Fantasy is a videogame specifically designed to enable research of team effectiveness. 5 players can play games over the network, fulfilling independent roles within the group. The team needs to beat waves of enemies in order to proceed to the next round. If the team is beaten, the state is reset and players need to start again in the first round. Relevant data is collected and can be presented for each round, focusing on individual and team performance.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/-EUsyNBx/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/-EUsyNBx/</a>
 </details></li>
 </ul>
-<h3 id="2023-11-03-[M11-G12]"><a href="#2023-11-03-[M11-G12]">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">RateMyTeacher(EduQR) - Measuring the quality of education</span></h3>
+<h3 id="2023-11-03-Tian"><a href="#2023-11-03-Tian">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">RateMyTeacher(EduQR) - Measuring the quality of education</span> (<span class="kind">M11</span>)</h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-11-03, 14:00, Ravelijn 4334</li>
-<li><span class="title">Speaker</span>: [M11-G12] (BSc TCS Design Project)</li>
+<li><span class="title">Time and place</span>: 2023-11-03, 14:30, Ravelijn 4334</li>
+<li><span class="title">Speaker</span>: Avgerinos Demosthenous + Christian Jerkovic + Gratsiela Lyutskanova + Jean Luis Clement + Mengmeng Li + Shuhang Tian (BSc TCS Design Project)</li>
 <li><span class="title">Supervisor</span>: <a href="https://personen.utwente.nl/y.d.c.barriosfleitas">Yeray Barrios Fleitas</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/n.bui">Nhat Bui</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 Teachers and educators in different fields have a central part in our society. Even though they are the ones we look up to for knowledge and guidance, their lifelong learning is what characterizes them as good teachers. However, for them to continuously improve, course feedback and personal quality assessment are the needed tools that indicate whether their task has been performed satisfactorily or not.<br><br>To facilitate the process of teacher assessment and minimize the drawbacks of traditional student feedback which is time-consuming, less engaging, and often too broad, we developed an application called RateMyTeacher. It is a survey software that aims to gather feedback from students with the help of premade scientifically validated questionnaires. Teachers will be able to choose which aspects of their course or even personal competences they like to receive feedback on. The feedback will be based on qualities such as Good teaching, Clear goals & Standards, Teaching mindfulness or course feedback such as Planning, Organization and Curriculum coverage. After selecting from a list of qualities and competencies a (scientifically validated) questionnaire will be generated with a QR code for easy sharing.<br><br>Additionally, the application also includes a digital profile, where the strength of educators’ qualities are displayed and optionally ranked among their colleagues in the respective institution. The main purpose of this application is to assess the positive qualities of teachers by valuing their effort. With every feedback received, the ranking of the teacher will be adjusted and the strength of his/her qualities will change. This information can also help students to decide on specific course or programm based on teachers' quality ranking.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/-EUsyNBx/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/-EUsyNBx/</a>
 </details></li>
 </ul>
-<h3 id="2023-11-06-[M11-G01]"><a href="#2023-11-06-[M11-G01]">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Royal Ties</span></h3>
+<h3 id="2023-11-06-Mihai"><a href="#2023-11-06-Mihai">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Royal Ties</span> (<span class="kind">M11</span>)</h3>
 <ul>
 <li><span class="title">Time and place</span>: 2023-11-06, 14:30, Ravelijn 2237</li>
-<li><span class="title">Speaker</span>: [M11-G01] (BSc TCS Design Project)</li>
+<li><span class="title">Speaker</span>: Brianna Drîngă + David Galati + Michiel van Huijstee + Radmehr Ghadiri + Sebastian Mihai (BSc TCS Design Project)</li>
 <li><span class="title">Supervisor</span>: <a href="https://emhahn.de/">Ernst Moritz Hahn</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/n.bui">Nhat Bui</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 This project aims to fulfill the digital needs of Kosmopolit Music Group– a German music publishing company that provides consultancy with regards to copyrights management with the national agency GEMA, a government-mandated collecting society and performance rights organization based in Germany. They act as an intermediary between the copyright owners. the performers or their representatives that want to do live performances of the copyrighted content.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/hbTSR39h/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/hbTSR39h/</a>
 </details></li>
 </ul>
-<h3 id="2023-11-06-[M11-G07]"><a href="#2023-11-06-[M11-G07]">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">THALES: Finding Information LLM Style</span></h3>
+<h3 id="2023-11-06-Tello"><a href="#2023-11-06-Tello">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">THALES: Finding Information LLM Style</span> (<span class="kind">M11</span>)</h3>
 <ul>
-<li><span class="title">Time and place</span>: 2023-11-06, 14:30, Ravelijn 2237</li>
-<li><span class="title">Speaker</span>: [M11-G07] (BSc TCS Design Project)</li>
-<li><span class="title">Supervisor</span>: <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT) + <a href="https://scholar.google.com/citations?user=-WaQ1YwAAAAJ">Iman Hemati Moghadam</a> (FMT)</li>
+<li><span class="title">Time and place</span>: 2023-11-06, 15:00, Ravelijn 2237</li>
+<li><span class="title">Speaker</span>: Ujjwal Dodeja + Yancho Bozhilov + George Valtas + Alen Badrajan + Jose Gavalines Tello (BSc TCS Design Project)</li>
+<li><span class="title">Supervisors</span>: <a href="https://grammarware.net/">Vadim Zaytsev</a> (FMT) + <a href="https://scholar.google.com/citations?user=-WaQ1YwAAAAJ">Iman Hemati Moghadam</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://people.utwente.nl/n.bui">Nhat Bui</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
 For our design project we created a local LLM that will be used by the company Thales as an example for the system they want to build in the future. We examine the problems we faced, solutions, demo, project structure, and how we fulfilled the client's requirements.
+</details>
+<details>
+<summary>Link</summary>
+<a href="https://bachelorshowcase-eemcs.apps.utwente.nl/view/hbTSR39h/">https://bachelorshowcase-eemcs.apps.utwente.nl/view/hbTSR39h/</a>
 </details></li>
 </ul>
 <h3 id="2023-11-16-Dong"><a href="#2023-11-16-Dong">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Counting and characterizing Hamilton cycles and paths of some graphs</span></h3>
@@ -481,7 +678,7 @@ Two families of parity game solving algorithms offer different advantages. Attra
 <ul>
 <li><span class="title">Time and place</span>: 2023-12-14, 14:45, Carré 2K</li>
 <li><span class="title">Speaker</span>: Suzanne van der Veen (MSc CS Final Project)</li>
-<li><span class="title">Supervisor</span>: <a href="https://www.tvandijk.nl/">Tom van Dijk</a> (FMT) + <a href="https://people.utwente.nl/p.lammich">Peter Lammich</a> (FMT)</li>
+<li><span class="title">Supervisors</span>: <a href="https://www.tvandijk.nl/">Tom van Dijk</a> (FMT) + <a href="https://people.utwente.nl/p.lammich">Peter Lammich</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://scholar.google.com/citations?user=zqryHvEAAAAJ">Bram Kohlen</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
@@ -490,7 +687,7 @@ Tangle Learning is an algorithm for solving parity games. These are two-player g
 </ul>
     <hr>
     <div class="footer">
-      Page generated on 2026-12-08.
+      Page generated on 2026-12-09.
       All material on this website is © by FMT Colloquium speakers unless stated otherwise.
       <br>
       The list is maintained by <a href="mailto:v.zaytsev@utwente.nl">Vadim Zaytsev</a>.

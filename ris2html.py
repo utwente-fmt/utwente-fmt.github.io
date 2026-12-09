@@ -31,6 +31,7 @@ template = '''<!DOCTYPE html>
       h1 {{ margin-top: -.9em; }}
       li .title {{ font-weight: bolder; }}
       h3 .title {{ font-style: italic; color: #AF362F; }}
+      h3 .kind {{ color: #148315; }}
       a:link, a:visited {{ color: #4893B7; text-decoration: none; }}
       body {{ background-color: #f0f1f2; font-family: Arial, Helvetica, sans-serif; }}
     </style>
@@ -114,14 +115,21 @@ for key in data:
 		wd = ''.join(wd)
 		title = entry['TI'] if 'TI' in entry else 'Untitled'
 		entry_id = entry['DA'].split(',')[0]+'-'+entry['AU'].split(' (')[0].split()[-1]
-		text.append(f'<h3 id="{entry_id}"><a href="#{entry_id}">⚓</a> {wd} <span class="title">{title}</span></h3>')
+		if entry['AU'].find('BSc TCS Design Project') > -1:
+			suffix = ' (<span class="kind">M11</span>)'
+		else:
+			suffix = ''
+		text.append(f'<h3 id="{entry_id}"><a href="#{entry_id}">⚓</a> {wd} <span class="title">{title}</span>{suffix}</h3>')
 		text.append('<ul>')
 		if 'DA' in entry:
 			text.append(item('Time and place', entry['DA']))
 		if 'AU' in entry:
 			text.append(item('Speaker', linkify(entry['AU'])))
 		if 'A2' in entry:
-			text.append(item('Supervisor', linkify(entry['A2'])))
+			if entry['A2'].count(' + ') == 0:
+				text.append(item('Supervisor', linkify(entry['A2'])))
+			else:
+				text.append(item('Supervisors', linkify(entry['A2'])))
 		if 'A3' in entry:
 			text.append(item('Joint work with', linkify(entry['A3'])))
 		if 'ED' in entry:
@@ -138,11 +146,11 @@ for key in data:
 			materials.append(entry['C2'].replace('\\n', '<br><br>'))
 			materials.append('</details>')
 		if 'LK' in entry:
-			link = entry['LK']
-			materials.append('<details>')
-			materials.append('<summary>Link</summary>')
-			materials.append(f'<a href="{link}">{link}</a>')
-			materials.append('</details>')
+			for link in entry['LK'].split(' + '):
+				materials.append('<details>')
+				materials.append('<summary>Link</summary>')
+				materials.append(f'<a href="{link}">{link}</a>')
+				materials.append('</details>')
 		if materials:
 			text.append(item('Materials', '\n'.join(materials)))
 		# comment out the next two lines when deploying HTML
