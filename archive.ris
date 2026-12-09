@@ -1634,23 +1634,11 @@ ER  -
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
-DA  - 2023-01-11, Zilverling 4070 15:45
-AU  - Thomas Stein
-C1  - Capita Selecta Student Marieke
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-01-12
-AU  - Bas van den Brink
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
 DA  - 2023-01-19, Zilverling 4070
 TI  - Alternating Good-for-MDPs Automata
 AU  - Ernst Moritz Hahn (FMT)
 AB  - When omega-regular objectives were first proposed in model-free reinforcement learning (RL) for controlling MDPs, deterministic Rabin automata were used in an attempt to provide a direct translation from their transitions to scalar values. While these translations failed, it has turned out that it is possible to repair them by using good-for-MDPs (GFM) Büchi automata instead. These are nondeterministic Büchi automata with a restricted type of nondeterminism, albeit not as restricted as in good-for-games automata. Indeed, deterministic Rabin automata have a pretty straightforward translation to such GFM automata, which is bi-linear in the number of states and pairs. Interestingly, the same cannot be said for deterministic Streett automata: a translation to nondeterministic Rabin or Büchi automata comes at an exponential cost, even without requiring the target automaton to be good-for-MDPs. Do we have to pay more than that to obtain a good-for-MDPs automaton? The surprising answer is that we have to pay significantly less when we instead expand the good-for-MDPs property to alternating automata: like the nondeterministic GFM automata obtained from deterministic Rabin automata, the alternating good-for-MDPs automata we produce from deterministic Streett automata are bi-linear in the size of the deterministic automaton and its index. They can therefore be exponentially more succinct than the minimal nondeterministic Büchi automaton.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1659,13 +1647,8 @@ DA  - 2023-01-26
 TI  - Comparing Statistical and Analytical Routing Approaches for Delay-Tolerant Networks
 AU  - Arnd Hartmanns (FMT)
 AB  - In delay-tolerant networks (DTNs) with uncertain contact plans, the communication episodes and their reliabilities are known a priori. To maximize the end-to-end delivery probability, a bounded network-wide number of message copies are allowed. The resulting multi-copy routing optimization problem is naturally modelled as a Markov decision process with distributed information. The two state-of-the-art solution approaches are statistical model checking with scheduler sampling, and the analytical RUCoP algorithm based on probabilistic model checking. In this presentation, I provide a comparison of the two approaches. The presentation is based on a QEST 2022 paper with P. D'Argenio, J. Fraire, and F. Raverta, where we used a benchmark set comprising random networks, scalable binomial topologies, and realistic ring-road low Earth orbit satellite networks. We evaluated the obtained message delivery probabilities as well as the computational effort. Our results show that both approaches are suitable tools for obtaining reliable routes in DTN, and expose a trade-off between scalability and solution quality.
+ED  - Stefano Nicoletti (FMT)
 C1  - (To circulate in DACS group as well)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-02-02
-AU  - Hajo Molegraaf
 ER  - 
 
 TY  - ADVS
@@ -1674,6 +1657,7 @@ DA  - 2023-02-09
 TI  -  Instances with exponential running time for (symmetric) strategy iteration 
 AU  - Mattew Maat
 AB  - Strategy improvement is an algorithm that can be used to solve parity games. Symmetric strategy improvement is a version of strategy improvement where both players improve their strategy simultaneously. I present a family of parity games for which this algorithm shows exponential running time. Moreover, an adapted version of this family also shows exponential running time for generalizations of symmetric strategy improvement. A nice property of strategy iteration is that this technique can be applied to other games, and it is also related to the simplex algorithm for linear programming. I discuss a new way to relate strategy iteration with the simplex algorithm and illustrate this with some examples.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1700,24 +1684,7 @@ DA  - 2023-03-02
 TI  - Backdoor Mitigation in Deep Neural Networks via Strategic Retraining
 AU  - Akshay Dhonthi (FMT + Audi AG)
 AB  - Deep Neural Networks (DNN) are becoming increasingly more important in assisted and automated driving. Using such entities which are obtained using machine learning is inevitable: tasks such as recognizing traffic signs cannot be developed reasonably using traditional software development methods. DNN however do have the problem that they are mostly black boxes and therefore hard to understand and debug. One particular problem is that they are prone to hidden backdoors. This means that the DNN misclassifies its input, because it considers properties that should not be decisive for the output. Backdoors may either be introduced by malicious attackers or by inappropriate training. In any case, detecting and removing them is important in the automotive area, as they might lead to safety violations with potentially severe consequences. In this paper, we introduce a novel method to remove backdoors. Our method works for both intentional as well as unintentional backdoors. We also do not require prior knowledge about the shape or distribution of backdoors. Experimental evidence shows that our method performs well on several medium-sized examples.
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-03-16
-AU  - Matthias Volk (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-03-23
-AU  - PhDs & Postdocs Roundtable
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-03-30
-AU  - Bob Rubbens (FMT)
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1726,6 +1693,7 @@ DA  - 2023-04-04
 TI  - On the main distance-based entropies: the eccentricity- and Wiener-entropy 
 AU  - Yanni Dong (FMT)
 AB  - We define the Wiener-entropy, which is together with the eccentricity-entropy one of the most natural distance-based graph entropies. By deriving the (asymptotic) extremal behaviour, we conclude that the Wiener-entropy of graphs of a given order is more spread than is the case for the eccentricity-entropy. We solve three conjectures on the eccentricity-entropy and give a conjecture on the Wiener-entropy related to some surprising behaviour on the graph minimizing it.
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
@@ -1735,66 +1703,19 @@ TI  - Automatic Grammar Repair
 AU  - Bernd Fischer (Stellenbosch University)
 AB  - Grammars are software too, but like other software they can contain bugs, too. How can we automatically find, and more importantly, fix these bugs? This talk describes gfixr, the first tool that automatically repairs faults in context-free grammars: given a grammar that fails some tests in a test suite, it iteratively and gradually transforms the grammar until all tests pass. Our core idea is to use spectrum-based fault localization to identify promising repair sites, and to apply grammar patches at these sites whenever they satisfy explicitly formulated pre-conditions necessary to potentially improve the grammar. In passive repair, we only repair against a fixed input test suite as target.In active repair, we exploit an oracle in the form of a black-box parser for the target language to incorporate a test suite enrichment into the repair process. We generate additional tests from each repair candidate and use the oracle to ascertain the outcome of each of these tests. We show that both variants are effective in fixing real faults in grammars but that active repair is more precise than passive repair.
 A3  - Moeketsi Raselimo
+ED  - Stefano Nicoletti (FMT)
 C2  - Bernd Fischer obtained his MSc in Computer Science at TU Braunschweig, Germany, in 1990 and worked there afterwards as a Research and Teaching Assistant. He obtained his PhD in Computer Science at U Passau, Germany, in 2001. From 1998 to 2006, he was a researcher with RIACS at the NASA Ames Research Center in Mountain View, California. In 2006, he was appointed as Senior Lecturer at the University of Southampton, UK. Since 2013, he has been at Stellenbosch University, South Africa, where he suffered as Head of Division from 2018 to 2021. Fischer seems to be incapable of making up his mind. He has worked on logic-based component retrieval, template-based program synthesis, verification of generated code, SMT-based bounded model checking, concurrency verification via sequentialization, domain-specific languages, concept-based data exploration, grammar-based testing, grammar repair and learning, and spectrum-based fault localization. Along the way, he has graduated 10 PhD and 6 MSc research students, and written about 100 papers.
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
-DA  - 2023-04-12
+DA  - 2023-04-12, 11:00
 TI  - Verification of Resource Sharing Protocol Implementations -- A Case Study in RTEMS
 AU  - Kuan-Hsun Chen (CAES)
 AB  - To avoid race conditions and ensure data integrity, resource sharing protocols have been widely studied in real-time systems for decades. However, the corresponding realization is often based on assumed abstractions and necessary adaptions in each real-time operating system. The theoretically proven properties of such a protocol may not be delivered properly, leading to serious mismatches. This talk will go through our experience in verifying official implementation of the immediate ceiling priority protocol (ICPP) and the multiprocessor resource sharing protocol (MrsP) in RTEMS, resulting in the discovery of long-stayed mismatches.
+ED  - Stefano Nicoletti (FMT)
 C1  - (From 11:00), free from 10:45 to prep.
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-04-13
-AU  - Tannaz Zameni (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-04-17
-AU  - Design project students
-C1  - (From 13:00), free from 12:45 to 14:30
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-04-20
-AU  - Design project students
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-04-27
-AU  - Koningsdag
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-05-04
-AU  - Zhen Zhang
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-05-11
-AU  - Nele Budde
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-05-12
-AU  - Ed Brinksma
-C2  - (From 11:00) free from 10:45, chaired by Marijn
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-05-18
-AU  - Ascension day
+C2  - Kuan-Hsun Chen is an assistant professor in the Computer Architecture and Embedded Systems group at the University of Twente. From Aug. 2019 to Aug. 2021, he was a Postdoc at TU Dortmund University in Germany, where he also earned his Ph.D. degree in Computer Science. His research focus is mainly embedded system software. He has previously worked in many areas of computer systems, such as fault-tolerance, operating systems, emerging memory architectures, efficient tree-based ensemble inference, and worst-case timing analysis.
 ER  - 
 
 TY  - ADVS
@@ -1803,67 +1724,13 @@ DA  - 2023-05-25
 TI  - Separation Logic in the Light of Substitutions
 AU  - Hans-Dieter Hiep
 AB  - In this talk, a new logical foundation of separation logic is presented that is based on a novel theory of substitutions which yield weakest preconditions for all four types of the basic instructions of separation logic: look-up, mutation, allocation, and dispose. These substitutions describe the effect of the instructions compositionally in terms of the logical structure of the given postcondition. As a consequence, in contrast to the standard axiomatization in separation logic, these substitutions do not generate additional complexity measured by the maximal depth of nested separating conjunctions and separating implications.
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-06-01
-TI  - Capita Selecta students
-AU  - Aimé Ntagengerwa (FMT)
-AB  - Crossover: Towards Compiler-enabled COBOL-C Interoperability
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-06-02
-AU  - Famke Driessen
-ED  - Marijn
+ED  - Stefano Nicoletti (FMT)
 ER  - 
 
 TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2023-06-08
-AU  - Iman Hemati
+AU  - Iman Hemati Moghadam (FMT)
 ED  - Nhat Bui (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-06-14
-AU  - Petra van den Bos (FMT)
-ED  - Bram Kohlen (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-06-15
-AU  - MISSION Project
-ED  - Bram Kohlen (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-06-22
-AU  - Tom van Dijk (FMT)
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-06-29
-AU  - Ellen Wittingen & Dylan Janssen
-C2  - Capita Selecta student, sup. by Vadim and by Marieke
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-07-06
-AU  - Pepijn Visser
-C2  - Start 15:00, room open 14:45! Student supervised by Vadim
-ER  - 
-
-TY  - ADVS
-DS  - Stefano’s archive spreadsheet
-DA  - 2023-07-13
-AU  - Cas Widdershoven
 ER  - 
 

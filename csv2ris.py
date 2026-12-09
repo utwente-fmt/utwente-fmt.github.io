@@ -206,7 +206,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			joint = ''
 			note = row[4]
 
-			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10', '2022-03-17', '2022-03-24', '2022-03-31', '2022-04-07', '2022-04-14', '2022-04-21', '2022-04-28', '2022-05-19', '2022-06-09', '2022-06-14', '2022-06-16', '2022-06-23', '2022-06-30', '2022-07-01', '2022-07-07', '2022-09-22', '2022-09-29', '2022-10-06', '2022-10-13', '2022-10-20', '2022-10-27', '2022-11-03', '2022-11-08', '2022-11-10', '2022-12-13', '2022-12-05', '2022-12-01', '2022-11-24', '2022-11-17'):
+			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10', '2022-03-17', '2022-03-24', '2022-03-31', '2022-04-07', '2022-04-14', '2022-04-21', '2022-04-28', '2022-05-19', '2022-06-09', '2022-06-14', '2022-06-16', '2022-06-23', '2022-06-30', '2022-07-01', '2022-07-07', '2022-09-22', '2022-09-29', '2022-10-06', '2022-10-13', '2022-10-20', '2022-10-27', '2022-11-03', '2022-11-08', '2022-11-10', '2022-12-13', '2022-12-05', '2022-12-01', '2022-11-24', '2022-11-17', '2023-01-11', '2023-01-12', '2023-02-02', '2023-03-16', '2023-03-23', '2023-03-30', '2023-04-13', '2023-04-17', '2023-04-20', '2023-05-04', '2023-05-11', '2023-05-12', '2023-06-01', '2023-06-02', '2023-06-14', '2023-06-15', '2023-06-22', '2023-06-29', '2023-07-06', '2023-07-13'):
 				# cancelled or handled manually
 				continue
 			if not title and timestamp in ('2021-11-10',):
@@ -214,6 +214,10 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				continue
 			if timestamp == '2022-12-15':
 				dt += ', 15:45, Ravelijn 1501'
+			if note.startswith('(From 11:00)'):
+				dt += ', 11:00'
+			if timestamp == '2023-04-12':
+				bio = 'Kuan-Hsun Chen is an assistant professor in the Computer Architecture and Embedded Systems group at the University of Twente. From Aug. 2019 to Aug. 2021, he was a Postdoc at TU Dortmund University in Germany, where he also earned his Ph.D. degree in Computer Science. His research focus is mainly embedded system software. He has previously worked in many areas of computer systems, such as fault-tolerance, operating systems, emerging memory architectures, efficient tree-based ensemble inference, and worst-case timing analysis.'
 
 			if dt.find('chaired by') > -1:
 				chair = normalise_human(dt.split('chaired by ')[-1])
@@ -230,7 +234,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				author = 'Aamir Farooq (BSc TCS Research Project) + Vadim Zaytsev'
 			author = normalise_human(author)
 
-			if author.find('Holidays') > -1 or author.find('Cancelled') > -1:
+			if author.find('Holidays') > -1 or author.find('Cancelled') > -1 or author.find('Koningsdag') > -1 or author.find('Ascension day') > -1:
 				continue
 
 			if not chair:
@@ -243,6 +247,11 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 						chair = normalise_human('Stefano')
 				elif timestamp.startswith('2022'):
 					chair = normalise_human('Stefano')
+				elif timestamp.startswith('2023'):
+					if int(timestamp[5:7])<8:
+						chair = normalise_human('Stefano')
+					else:
+						chair = normalise_human('Nhat')
 
 			if timestamp == '2021-09-16':
 				# one time enhancement
@@ -264,6 +273,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			ris.write(f'DS  - Stefano’s archive spreadsheet\n')
 			ris.write(f'DA  - {dt}\n')
 			print(f'[NOTE] {note}')
+			if note == 'Capita Selecta Student Marieke':
+				note = "Master's student Capita Selecta supervised by Marieke"
 			if note == "Student (supervised by Vadim)":
 				sup = normalise_human('Vadim')
 				note = ''

@@ -736,3 +736,242 @@ ED  - Ömer Sayilir (FMT)
 TI  - From Specification to System: Two Approaches to LTL Controller Synthesis
 AB  - Linear Temporal Logic (LTL) provides a formal way to specify the desired behavior of reactive systems over time. LTL synthesis aims to automatically construct a controller that satisfies a given specification, offering a systematic approach to the development of correct-by-design systems. Two approaches to LTL controller synthesis are explored. The first is the classical automata-theoretic approach, which translates an LTL specification into a nondeterministic Büchi automaton, transforms it into a deterministic parity automaton, and solves the corresponding parity game. A winning strategy can then be extracted and represented as a controller. The second approach is based on COCOA, which separates the specification into safety and liveness components. It constructs a symbolic game graph for the safety requirements and uses a chain of good-for-games co-Büchi automata (COCOA) to represent the liveness requirements. These components are then combined, and a fixpoint algorithm is used to determine whether a suitable controller can be synthesized.
 ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-01-11, 15:45, Zilverling 4070
+AU  - Thomas Stein (MSc CS Capita Selecta)
+A2  - Marieke Huisman (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Syntactic and semantic type soundness in Rust
+AB  - The Rust programming language makes some ambitious guarantees about the correctness of programs written in it i.e. no data races, use-after-frees and more. This presentation is about the work of Ralf Jung in the RustBelt project to prove these guarantees by showing the type soundness of this language, touching on both syntactic and semantic type soundness.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-02-02, 15:45, Carré 2K
+AU  - Hajo Molegraaf (FMT guest researcher)
+ED  - Stefano Nicoletti (FMT)
+TI  - Calculating the optimal maintenance moment of pipe assets. A risk based approach
+AB  - I will present the methods that we developed to calculate the optimal maintenance and replacement moments for water pipes and sewer pipes. These methods are actively used by water companies and communities to determine a maintenance schedule for each pipe in their network. Based on historical data of pipe inspections and actual failures we use a Markov Chain analysis and other methods to develop a degradation model for the pipes. The environment of the pipe is taken into account to determine the importance of the pipe for the overall functioning of the pipe network. The resulting degradation curves and failure rates are combined with the environment of the pipes to calculate a risk based maintenance and replacement schedule for each pipe individually. The main criterion for determining an actual maintenance action is that the Whole Life Cost of the asset must be minimal. We then use a Monte Carlo simulation to determine the uncertainty in the maintenance action moment. I will discuss the methods that we currently use and I will propose several research topics to further develop or improve our methods.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-03-16, 15:45, Carré 3H
+AU  - Matthias Volk (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - SAFEST: the static and dynamic fault tree analysis tool
+AB  - We present SAFEST, the new Static And dynamic Fault trEe analySis Tool.\nSAFEST is a web-based graphical user interface for modelling and analysing both static and dynamic fault trees. In this talk we will provide glimpses into the variety of features of the SAFEST tool. We will show how the modelling of fault trees is supported by among others a graphical editor, user-defined metrics of interest and an interactive simulator. SAFEST also provides a rich back-end of various analysis techniques based on Markov chains and BDDs as well as approximation approaches. Finally, we will also show SAFEST in action in a short tool demo.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-03-30, 15:45, Ravelijn 2503
+AU  - Bob Rubbens (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - JavaBIP meets VerCors: Towards the Safety of Concurrent Software Systems in Java
+AB  - "Verified JavaBIP" is a tool set for the verification of JavaBIP models. A JavaBIP model is a Java program where classes are considered as components, their behaviour described by finite state machine and synchronization annotations. While JavaBIP guarantees execution progresses according to the indicated state machines, it does not guarantee properties of the data exchanged between components. It also does not provide verification support to check whether the behaviour of the resulting concurrent program is as (safe as) expected. This paper addresses this by extending the JavaBIP engine with run-time verification support, and by extending the program verifier VerCors to verify JavaBIP models deductively. These two techniques complement each other: feedback from run-time verification allows quicker prototyping of contracts, and deductive verification can reduce the overhead of run-time verification. We demonstrate our approach on the "Solidity Casino" case study, known from the VerifyThis Collaborative Long Term Challenge.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-04-13
+AU  - Tannaz Zameni (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - From BDD Scenarios to Test Case Generation
+AB  - Model-based testing (MBT) offers the possibility of automatic generation and execution of tests. However, it is not yet widely used in industry due to the difficulty in creating and maintaining models. On the other hand, Behaviour Driven Development (BDD) is becoming more popular in the agile development process to achieve a common understanding of the system under development among stakeholders and to automate testing. However, BDD scenarios are written in human language and are usually not precise enough. Moreover, tests extracted from BDD scenarios are too short and incomplete; they only cover a very small part of the system. Our goal is to combine these two approaches to benefit from the usability of BDD and the test automation capabilities of MBT. In this approach, we first define a formal model of scenarios that we call BDD Transition Systems, second, we create more complete tests by composing scenarios (model composition), and finally, we generate and execute tests automatically. We demonstrate the applicability of this approach in a real-world example: an industrial printer.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-04-17, 14:00, Ravelijn 3237
+AU  - Aleksandar Petrov + Benjamin Othmer + Daniel Mocanu + Jiayi Tan + Kristiyan Michaylov (BSc TCS Design Project)
+A2  - Marieke Huisman (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Conference Support System
+AB  - Conference support systems are applications that facilitate the organization of joint conferences. The European joint conferences on theory and practice of software (ETAPS) are a yearly event comprised of multiple conferences occurring simultaneously over a period of several days. The chairs of the individual conferences as well as the overall steering chair of the joint conferences are responsible for organizing and planning the conference schedule and selection of the individual conference committees. The overall steering committee chair of ETAPS has the responsibility to outline the schedule and finalize (and publish) the schedule and committees after verifying that no presenters are scheduled to present in two conferences at the same time and day and that committee members are exclusive to a single conference. Our client provided us with the project to create an application that will facilitate this process, since the procedure and information exchange was conducted using Google Sheets, which does not meet the requirements for an ideal exchange of information and therefore costs manual effort for both the overall steering committee chair and the chairs of the conferences. Our solution is a RESTful web-application, tailored to the specifications and requirements of the stakeholders. Additionally, to outlining, scheduling, and proposing committee members, the web-application features the functionality to import CSV-files from the EasyChair website, export data in a proprietary YAML format (for displaying the schedule on the ETAPS website) and mechanisms to assist the steering committee chair in finalizing the schedules and committees by indicating possible issues (such as members being in multiple timeslots and committees).
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/GmKdBbLI/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-04-17, 14:15, Ravelijn 3237
+AU  - Boxuan Wang + Ferhat Ege Darici + Ibrahim Teymurlu + Salih Eren Yuceturk + Zheyu Dong + Zinan Guo (BSc TCS Design Project)
+A2  - Petra van den Bos (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Peer Review Scheduler
+AB  - Our project aims to develop a tool that facilitates the scheduling of peer reviews for team projects in the Programming Principles, Patterns and Processes master course. The tool utilizes an algorithm that ensures review team diversity and coordinated time slots. It also allows for easy editing of team, timeslot, and room names, and provides options for refreshing results and downloading schedules.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/CsIPd3Qj/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive; Bachelor Showcase website
+DA  - 2023-04-17, 14:30, Ravelijn 3237
+AU  - Alex Hesson + Anthony Irokosu + Batu Budin + Julian Adamse + Xianzhi Wu (BSc TCS Design Project)
+A2  - Raúl Monti (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - High Performance Data Processing Using Rust
+AB  - Our project involves implementing a pipes and filters design pattern, which is similar to the one used by Rosen for data processing, using the Rust programming language
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/pucoQFwG/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-04-20, 15:45, Carré 3H
+AU  - Duc Duc Tran + Fulvio Nardi Dei Da Filicaia Dotti + Phuoc Ho + Thalis Stavropoulos + Vincent Albertsson (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Blue&GO! Portable system for gamification in lectures
+AB  - In recent years, the concept of gamification has been introduced in education for the purpose of increasing student engagement. For that reason, several products have been created for such uses within education. However, they often lack certain features desir able by academics or they are overwhelming with numerous features, resulting in a lot of preparation before their use. In this paper, we document the features, planning, and development process of Blue&Go. Blue&Go is a game designed for students and teachers to increase the engagement of a lecture. With Blue&Go students can compete against each other using a button to answer a question from the lecturer during a live quiz session. The focus of Blue&Go is its simple, fun, and intuitive design that other off-the-shelf gamification products in the domain of academia do not offer.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/TbP4msev/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-04-20, 16:00, Carré 3H
+AU  - Frank Bruggink + Nicolae Mihălache + Nicolae Rusnac + Sandu-Victor Mintuș + Victor Horneț (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - WeTeam
+AB  - The formation of effective teams is critical for completing a successful project, especially in an academic environment. However, this is a complex task because there are a lot of variables to take into consideration. Teachers have a difficult time forming the teams themselves, since often they do not possess the necessary information such as: background information about the students, preferences of students and knowledge about best practices for forming teams. Likewise, if students are given the opportunity to form the teams, they face the same challenges. This report describes an application that aims to facilitate the team formation process. It gives the teachers the opportunity to use a set of criteria that will be used to form the teams. Then, students complete a profile where they provide information about themselves, according to the set criteria. Our application suggests teams to the students based on their information, but also gives them the opportunity to form the team themselves. Hereby taking the burden off the teachers and giving the students more liberty to form the teams and providing them with the necessary information to do it.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/x_PsQ0B_/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive; Bachelor Showcase website
+DA  - 2023-04-20, 16:15, Carré 3H
+AU  - André Andringa + Cristian Zubcu + Jelle Veldmaat + Maouheb Bessi + Marc Souvannasouck (BSc TCS Design Project)
+A2  - Vadim Zaytsev (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - PartnerOS
+AB  - PartnerOS is a solution designed to address the challenges faced by SaaS partnership teams in managing and measuring the performance of their partners. Our platform goes beyond traditional Partner Relationship Management (PRM) tools by providing real-time ROI analysis and comprehensive engagement tracking. PartnerOS emerged to address common challenges faced by SaaS partnership teams in managing and measuring partner performance. The proposal for this project came from our client Jisse, who is currently working in the SaaS business as a partner manager. He experiences problems in his daily work, as he finds it hard to effectively manage a large number of partners, as current solutions do not suffice. Therefore, our product is designed to fill in the missing features of the current solutions. For example, measuring partner ROI, the time and man hours required to recruit a partner, and comparing partners to an ideal partner profile.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/_rwrSi7L/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive; Bachelor Showcase website
+DA  - 2023-04-20, 16:30, Carré 3H
+AU  - Thomas van den Berg + Daniel Botnarenco + Dominik Myśliwiec + Thom Harbers + Caz Saaltink (BSc TCS Design Project)
+A2  - Tom van Dijk (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - General Game Playing AI for Java
+AB  - Modern knowledge and advancements in the Artificial Intelligence domain allowed for the development of several game playing algorithms beyond the human level. These programs sparked the interest of our client Tom van Dijk - coordinator of the ”Software Systems” module of Technical Computer Science at the University of Twente. The main goal of the project in the module is to develop a Java game and a computer opponent. Students must do so based on a given Java interface for two-player deterministic board games. The generalized nature of the interface meant that the machine-learning-based game playing AI could be trained to play any game, which is exactly what our client hoped for. Although there are multiple similar existing solutions, the one with the best result is Google DeepMind’s AlphaZero. Based on DeepMind’s findings, we developed JAGGER - an AlphaZero-like AI in Java, using DeepLearning4J - a library that enables the implementation of deep learning in Java. Our system was based on the Monte Carlo tree search using a UCB score - the typical UCT heuristic with the addition of neural network predictions. Self-play in each iteration of training using the tree search allowed for the generation of a dataset, to which the neural network was fitted. After training the network, it should be more accurate in its predictions, enhancing the used search heuristic, meaning in the next iteration, the dataset generated through self-play would be of higher quality. Although implementation was more difficult than expected due to poor documentation of the used DL4J library, we were able to create an AI capable of learning how to play games that were implementations of the given interface. However, in our testing, we found that due to the somewhat simple nature of many of the games, poor optimization of the used library, as well as lack of good hardware, although the AI got better over time, the training process was slow. We suspect that the performance of JAGGER could be improved by the appropriate tuning of the training hyperparameters. Still, considering the staggering time it took to complete enough training of the AI for a relevant result, we did not have time for that. If possible, we believe it would be beneficial to find a way of tuning the parameters reliably, experiment with them, and research whether it is worth using JAGGER in game playing considering the performance drawbacks over non-machine-learning-based solutions.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/2vsTXeLu/
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-05-04
+AU  - Zhen Zhang (Utah State University)
+ED  - Stefano Nicoletti (FMT)
+TI  - Efficient Trace Generation for Rare-Event Analysis in Chemical Reaction Networks
+AB  - In systems and synthetic biological systems, rare events are known to cause their normal behavior to shift to a pathological regime. Due to their low observability, rare events are very challenging to analyze using existing methods. Chemical Reaction Networks (CRNs) are a general-purpose formal language for modeling chemical kinetics in these systems. In this talk, I will present a fully automated approach that rapidly generates a large number of execution traces guaranteed to reach user-specified rare-event states for CRN models. It is enabled by a unique combination of a multi-layered and service-oriented CRN formal modeling approach, a dependency graph method to aid the shortest rare-event trace generation, and randomized compositional testing. The dependency graph also effectively proves unreachability of a given rare event, leading to considerable savings in performance. We implemented these methods in a prototype tool, Random Assume-Guarantee Testing Induced Model Executions for Reachability (RAGTIMER), and found preliminary results to be promising. The proposed rare-event trace enumeration technique can potentially be integrated with many formal and semi-formal rare-event analysis methods and the generated traces can provide detailed debugging information for understanding reachability of rare-events. In addition, I will briefly describe my other research activities, including  probabilistic verification of Network-on-Chip systems using the Modest Toolset, a probabilistic verification tool STAMINA for the analysis of infinite-state synthetic biological models, and a refutation-based adversarial robustness deep neural network verification tool, VERAPAK.
+C2  - Dr. Zhen Zhang is an assistant professor in the Electrical and Computer Engineering Department at Utah State University. His primary research focus is in the formal verification of concurrent and probabilistic systems in the following application areas: synthetic biological network models, distributed on-chip routing protocols, and deep neural networks. He is interested in formal specification of case studies from the aforementioned areas and developing algorithms and tools to advance formal and semi-formal verification techniques in both conventional and stochastic settings. Zhen's research has been supported by the National Science Foundation and Adobe Systems Incorporated.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-05-11, 15:45, Ravelijn 2501
+AU  - Nele Budde (MSc CS)
+ED  - Marijn Peppelman (FMT)
+TI  - Verification of Kahn's Topological Sort using VerCors
+AB  - Kahn's Topological Sort is a popular algorithm used for the topological sorting of directed acyclic graphs. A topological sort indicates that all nodes are arranged so that each node is sorted before its outgoing edges. While the correctness of the algorithm is well established, verifying its implementation can be challenging due to the complex data structures and control flow involved. This paper presents a formal verification of the correctness of Kahn's Topological Sort algorithm, using the VerCors verification tool and its own Prototypal Verification Language PVL. We provide a detailed algorithm specification and demonstrate how VerCors has been used to verify its correctness. In addition, we discuss the challenges and insights gained during the verification process.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-05-12, 11:00, Carré 2G
+AU  - Ed Brinksma (FMT)
+ED  - Marijn Peppelman (FMT)
+C2  - Ed Brinksma is President of the Executive Board of Erasmus University Rotterdam (EUR), and before that held the position of President of the Hamburg University of Technology (TUHH), and that of Rector Magnificus at the University of Twente. Since 1991 he holds a chair in computer science at the University of Twente, where he founded the Formal Methods and Tools group. Ed has also held professorial positions at Eindhoven University of Technology (TU/e) and Aalborg University, and has been a visiting researcher at the Swedish Institute of Computer Science (SICS, Stockholm), Stevens Institute of Technology (Hoboken, New Jersey) and the Singapore University of Technology and Design. He studied mathematics at the University of Groningen, and obtained his doctorate in computer science from the University of Twente. With his research he contributed to many areas in the field of formal methods, most notably to formal specification (languages), verification and model-based testing.
+TI  - The Future of (Dutch) Universities
+AB  - It is well accepted that we currently live in a time of grand societal challenges that require profound societal transformations for their resolution. Prominent examples are, of course, the climate change and the related energy transition, but there are many others, such as the global challenges related to food, water, health and well-being, aging populations, migration, distribution of wealth, etc. Technology and especially digitization, are being seen as some of the root causes of such challenges and their associated problems, as well as a source of solutions. The societal frictions that result, lead to a rise of open conflict on all possible scales, ranging from personal confrontations and social media driven disputes to traditional warfare. In our talk we will discuss how these developments affect universities. How do the challenges and problems change the way in which universities (should) operate? To what extent must universities themselves change to deal with these changes, and what principles and values should they defend? Will the university of the future still resemble those of today? And how can universities contribute best to the required societal transformations?
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-06-01, 15:45, Ravelijn 2501
+AU  - Ömer Sayilir + Mart van Assen + Aimé Ntagengerwa (MSc CS Capita Selecta)
+ED  - Stefano Nicoletti (FMT)
+TI  - Crossover: Towards Compiler-enabled COBOL-C Interoperability
+AB  - For our Capita Selecta project, we dove into creating a certain degree of interoperability between BabyCobol (an experimental legacy programming language) and C. We focused on implementing a foreign function interface. To accomplish this, we built a partial BabyCobol compiler and a C runtime library. The main motivation for this is that such interoperability could be helpful in applying software evolution techniques, contributing to the eventual migration away from legacy systems. The resulting paper has been submitted to the ICSME 2023 conference on Software Evolution. We will do a small demo of the product and discuss the challenges we faced designing and implementing it. We will also touch upon how it contributes to the field of software evolution.
+LK  - https://doi.org/10.1145/3624007.3624055
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-06-02, 10:00, Zilverling 2126
+AU  - Famke Driessen (MSc CS)
+ED  - Marijn Peppelman (FMT)
+TI  - Extracting models from smartcards: lessons learned
+AB  - Slowly but surely, the applicability of active automata learning (AAL) has been expanding over the past decade. Due to systems becoming more complex, system behaviour models became more relevant. Consequently, AAL is no longer considered merely a theoretical concept, but also as an indispensable tool for software engineers. The research field has advanced, leading to the emergence of frameworks such as LearnLib, which provides configurable implementations of different active learning algorithms.. These frameworks increase the accessibility of AAL techniques and help to bridge the gap between science and practice. To gain insight in the current applicability of AAL on real-life systems, we decided to learn the behaviour of smartcards using LearnLib implementations of AAL. In this colloquium we report on our experiences and discuss the limitations we encountered.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-06-08, 15:45, Ravelijn 2501
+AU  - Iman Hemati Moghadam (FMT)
+ED  - Nhat Bui (FMT)
+TI  - RefDetect: A Multi-Language Refactoring Detection Tool
+AB  - Refactoring is performed to improve software quality while leaving the behaviour of the software unchanged. Similarly, identifying refactorings applied to a software system is an important activity that leads to a better  understanding of the evolution of the software system. Numerous techniques have been developed and employed to tackle this task effectively. Recently, we propose a novel, language-neutral technique to identify refactorings in commit histories. The proposed approach has been implemented in a tool called RefDetect, evaluated, and compared with the current state-of-the-art refactoring detection tools. In this presentation, I aim to provide an overview of the existing refactoring detection tools (i.e., UMLDiff, RefDiff and RefactoringMiner), with a particular focus on both their strengths and weaknesses. Then, I will delve into our approach, which is designed to benefit from the advantages provided by these tools while effectively mitigating their inherent drawbacks.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-06-14, 11:00, Zilverling 4070
+AU  - Petra van den Bos (FMT)
+A3  - Mariëlle Stoelinga (FMT)
+ED  - Bram Kohlen (FMT)
+TI  - With a little help from your friends: semi-cooperative games via Joker moves
+AB  - This paper coins the notion of Joker games where Player 2 is not strictly adversarial: Player 1 gets help from Player 2 by playing a Joker. We formalize these games as cost games, and study their theoretical properties. Finally, we illustrate their use in model-based testing.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-06-15, 15:45, Ravelijn 2501
+AU  - Arnd Hartmanns (FMT) + Mariëlle Stoelinga (FMT)
+ED  - Bram Kohlen (FMT)
+TI  - A MISSION to Space, Argentina, and China
+AB  - FMT is part of the MISSION project, an EU MSCA RISE collaboration project with academic and industrial partners in Germany, Argentina, and China. The scientific goal of MISSION is to develop an integrated model-based approach to establish and maintain system-level properties of critical space mission parameters, with a focus on energy and resource usage, reliability, communication, and tool integration. MISSION focuses on the "New Space" paradigm of launching cheap missions using cheap commodity hardware, which poses novel challenges in an industry used to reliable but expensive space-hardened components. The project funds extended research visits between its partners; since its start in October 2021, FMT has received visitors from Universidad Nacional de Córdoba, Universidad Nacional de Rio Cuarto, and INVAP SE in Argentina, and sent staff members on visits to these partners. In this presentation, we give an overview of MISSION, what the FMT and visiting staff members have been working on in the context of the project, and what it's like to be in Argentina as an FMT researcher as well as in the Netherlands as a visitor from Argentina.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-06-22
+AU  - Tom van Dijk (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Parity Games
+AB  - Parity games are a well known problem in computer science studied by Tom van Dijk, who is also well known (in FMT). There are many algorithms to solve parity games and researchers hope to one day find a polynomial-time algorithm. In this talk, I will explain my algorithms based on the tangle attractor, and in particular a recent variation that tries to identify distractions in polynomial time. I show via a counterexample that the algorithm does not accomplish this.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-06-29, 15:45, Ravelijn 2501
+AU  - Ellen Wittingen (MSc CS Capita Selecta)
+A2  - Vadim Zaytsev (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Compiler optimizations for power usage and program size
+AB  - A compiled program has properties such as its execution speed, storage size, and power usage. There can be limits on these properties, either set by the hardware or by the goals of the program, such as a limit on a program's power usage when it runs on a battery-based system. A compiled program’s properties can be influenced by, amongst others, how a compiler translates a program to machine instructions. A compiler often contains optimization phases, which have as a goal to improve one or more properties of the program. In this Capita Selecta project, it has been researched what compiler optimizations exist in literature that improve the power usage or decrease the size of a compiled program.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-06-29, 16:15, Ravelijn 2501
+AU  - Dylan Janssen (MSc CS Capita Selecta)
+A2  - Marieke Huisman (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Analyzing the ICPP protocol for RTOS systems using VerCors
+AB  - In this paper, we will analyze the ICPP protocol for RTOS systems using VerCors. First, we show how the ICPP protocol works using related works. Using the specification of the protocol we implemented a simplified ICPP in Java and made annotations using the VerCors tool. Additionally in this paper, we check the validity of another paper claiming that an RTEMS implementation is not deadlock-free. Using our own implementation and VerCors annotations, we can conclude that we find the same results as the other paper where the RTEMS implementation is not deadlock-free.
+ER  - 
+
+TY  - ADVS
+DS  - Vadim’s email archive
+DA  - 2023-07-13
+AU  - Cas Widdershoven (Chinese Academy of Sciences)
+ED  - Stefano Nicoletti (FMT)
+C2  - Cas Widdershoven is a postdoctoral researcher at the Trustworthy Intelligent Systems group of the Institute of Software, Chinese Academy of Sciences. After completing his PhD at the University of Oxford, researching automata theory and in particular finitely ambiguous automata with Stefan Kiefer, he joined Lijun Zhang at the Trustworthy Intelligent Systems group where he is currently working on employing techniques from classical verification in the context of autonomous driving systems.
+TI  - Dimensionality reduction for general KDE mode finding
+AB  - Finding the mode of a high dimensional probability distribution 𝒟 is a fundamental algorithmic problem in statistics and data analysis. There has been particular interest in efficient methods for solving the problem when 𝒟 is represented as a <em>mixture model</em> or <em>kernel density estimate</em>, although few algorithmic results with worst-case approximation and runtime guarantees are known. In this talk I will present our recent publication at ICML'23. In this paper we describe a significant generalization of a work by Lee et al. on mode approximation for Gaussian mixture models. We develop randomized dimensionality reduction methods for mixtures involving a much broader class of kernels, including the popular logistic, sigmoid, and generalized Gaussian kernels. As in Lee et al.'s work, our dimensionality reduction results yield quasi-polynomial algorithms for mode finding with multiplicative accuracy (1-ε) for any ε > 0. Moreover, when combined with gradient descent, they yield efficient practical heuristics for the problem.
+ER  - 
+
