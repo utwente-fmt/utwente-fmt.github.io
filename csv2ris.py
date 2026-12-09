@@ -101,6 +101,13 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 
 			author = row[1]
 			joint = ''
+			link = ''
+			sup = ''
+			chair = row[7]
+			note = row[8]
+			title = row[9]
+			dt = normalise_time_place(row[0],row[2],row[4])
+
 			if author == '[reserved for IWD event]':
 				continue
 			if row[0] in ('2026-04-01', '2026-04-30', '2026-05-07', '2026-06-25', '2026-07-02', '2026-12-03', '2026-11-12'):
@@ -112,8 +119,6 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				# not yet ready for publication
 				continue
 
-			sup = ''
-			note = row[8]
 			# Milan's Capita Selecta student
 			if note.find('Capita Selecta student') > 0:
 				one, two = row[8].split("'")
@@ -154,12 +159,30 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				sup = normalise_human('Milan + Stefano')
 			author = normalise_human(author)
 
-			chair = row[7]
 			# fixing a one-time bug
 			if chair == 'Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink':
 				chair = 'Arend Rensink'
 				note = ''
 			chair = normalise_human(chair)
+
+			# more one-time fixes
+			if title == 'Developing a web-based solution for the Time Registration system of the Batavierenrace':
+				author = 'Lieke Turenhout, Max Jeltes, Niels Kruk, Ruben de Koning, Sybe de Oude (BSc TCS Design Project)'.replace(', ', ' + ')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/_xJccGq7/'
+			elif title == 'Team Fantasy':
+				author = 'Abdel Bel Makhfi, Tim van de Wetering, Timothy Runhaar, Tycho Dubbeling, Wouter v.d. Boer, Yifan Sun (BSc TCS Design Project)'.replace(', ', ' + ')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/-EUsyNBx/'
+			elif title == 'RateMyTeacher(EduQR) - Measuring the quality of education':
+				author = 'Avgerinos Demosthenous, Christian Jerkovic, Gratsiela Lyutskanova, Jean Luis Clement, Mengmeng Li, Shuhang Tian (BSc TCS Design Project)'.replace(', ', ' + ')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/-EUsyNBx/'
+				dt = dt.replace('14:00', '14:30')
+			elif title == 'Royal Ties':
+				author = 'Brianna Drîngă, David Galati, Michiel van Huijstee, Radmehr Ghadiri, Sebastian Mihai (BSc TCS Design Project)'.replace(', ', ' + ')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/hbTSR39h/'
+			elif title == 'THALES: Finding Information LLM Style':
+				author = 'Ujjwal Dodeja, Yancho Bozhilov, George Valtas, Alen Badrajan, Jose Gavalines Tello (BSc TCS Design Project)'.replace(', ', ' + ')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/hbTSR39h/'
+				dt = dt.replace('14:30', '15:00')
 
 			abstract = normalise_abstract(row[10])
 			if abstract.find('This is joint work with Andrea Corradini, University of Pisa')>-1:
@@ -169,9 +192,9 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			# print(f'[PORT] {row[0]} {row[1]}')
 			ris.write(f'TY  - ADVS\n')
 			ris.write(f'DS  - Nhat/Ömer’s spreadsheet\n')
-			ris.write(f'DA  - {normalise_time_place(row[0],row[2],row[4])}\n')
-			if row[9]:
-				ris.write(f'TI  - {row[9]}\n')
+			ris.write(f'DA  - {dt}\n')
+			if title:
+				ris.write(f'TI  - {title}\n')
 			if author:
 				ris.write(f'AU  - {author}\n')
 			if sup:
@@ -186,6 +209,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				ris.write(f'C1  - {note}\n')
 			if row[11]:
 				ris.write(f'C2  - {normalise_abstract(row[11])}\n')
+			if link:
+				ris.write(f'LK  - {link}\n')
 			ris.write(f'ER  - \n')
 			ris.write('\n')
 	with open('archive2.csv', 'r') as csvfile:
@@ -206,7 +231,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			joint = ''
 			note = row[4]
 
-			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10', '2022-03-17', '2022-03-24', '2022-03-31', '2022-04-07', '2022-04-14', '2022-04-21', '2022-04-28', '2022-05-19', '2022-06-09', '2022-06-14', '2022-06-16', '2022-06-23', '2022-06-30', '2022-07-01', '2022-07-07', '2022-09-22', '2022-09-29', '2022-10-06', '2022-10-13', '2022-10-20', '2022-10-27', '2022-11-03', '2022-11-08', '2022-11-10', '2022-12-13', '2022-12-05', '2022-12-01', '2022-11-24', '2022-11-17', '2023-01-11', '2023-01-12', '2023-02-02', '2023-03-16', '2023-03-23', '2023-03-30', '2023-04-13', '2023-04-17', '2023-04-20', '2023-05-04', '2023-05-11', '2023-05-12', '2023-06-01', '2023-06-02', '2023-06-14', '2023-06-15', '2023-06-22', '2023-06-29', '2023-07-06', '2023-07-13'):
+			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10', '2022-03-17', '2022-03-24', '2022-03-31', '2022-04-07', '2022-04-14', '2022-04-21', '2022-04-28', '2022-05-19', '2022-06-09', '2022-06-14', '2022-06-16', '2022-06-23', '2022-06-30', '2022-07-01', '2022-07-07', '2022-09-22', '2022-09-29', '2022-10-06', '2022-10-13', '2022-10-20', '2022-10-27', '2022-11-03', '2022-11-08', '2022-11-10', '2022-12-13', '2022-12-05', '2022-12-01', '2022-11-24', '2022-11-17', '2023-01-11', '2023-01-12', '2023-02-02', '2023-03-16', '2023-03-23', '2023-03-30', '2023-04-13', '2023-04-17', '2023-04-20', '2023-05-04', '2023-05-11', '2023-05-12', '2023-06-01', '2023-06-02', '2023-06-14', '2023-06-15', '2023-06-22', '2023-06-29', '2023-07-06', '2023-07-13', '2023-06-08'):
 				# cancelled or handled manually
 				continue
 			if not title and timestamp in ('2021-11-10',):

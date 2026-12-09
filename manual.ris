@@ -185,13 +185,14 @@ AB  - In this talk, I will shortly introduce myself and the research on dynamic 
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2021-04-08, 15:45, Online
 AU  - Steven Monteiro + Erikas Sokolovas + Ellen Wittingen (BSc TCS Design Project)
 A2  - Marieke Huisman (FMT) + Tom van Dijk (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - IntelliJML - JML support in IntelliJ IDEA for the Software Systems module
 AB  - The Java Modeling Language (JML) is a specification language that is used to specify intended behavior of Java programs. Up to the academic year 2018-2019, JML was included in the curriculum of the Software Systems module as part of the Technical Computer Science bachelor. As a result of incompatible changes to software used within the module, a decision was reluctantly made to halt the teaching of JML. This project aims to allow JML to be reintroduced to Software Systems by creating an easy-to-use plugin for IntelliJ IDEA that provides support for modern Java versions. Features such as syntax, type, and semantic checking, as well as syntax highlighting and autocompletion are provided to aid students in writing JML specifications in a convenient manner.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/1sF2n-rg/
 ER  - 
 
 TY  - ADVS
@@ -202,6 +203,7 @@ A2  - Tom van Dijk (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - GUI for parity game research
 AB  - Our project is aimed at building a GUI interface that helps with parity game research. In particular, the project intends to help parity game researchers to see the dynamics of their algorithms reflected on a graph, to adjust the configurations of the parity game, and to export parity games. The framework will also be extendable such that other types of graph research can also make use of it.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/KJWW4zVh/
 ER  - 
 
 TY  - ADVS
@@ -212,6 +214,7 @@ A2  - Ernst Moritz Hahn (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - Interactive solver for polynomial inequations using interval arithmetics
 AB  - A big issue in mathematics is uncertainty, a quantitative estimation of errors. Interval arithmetic is one of the mathematical tools to eliminate uncertainty and to draw mathematically sound conclusions. The project focuses on the visual support of solving polynomial inequations using interval arithmetic.\nIn interval arithmetic, the variables of polynomial inequations are representative for intervals with well-defined boundaries. The parameter space is then divided into regions, which can be split into finer subregions. The inequation can be evaluated for the boundaries of the subregions to determine whether a given inequation holds true, false or undecided for specific boundaries.\nThe software we worked on is an interactive solver for polynomial ineqations using interval arithmetic. To increase the usability, the program also supports boolean operations with ternary logic. The software can be used to visualize specific refinement strategies or even develop new ones. Moreover, it helps to understand interval arithmetic.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/dSpSTgu6/
 ER  - 
 
 TY  - ADVS
@@ -222,6 +225,7 @@ A2  - Yeray Barrios Fleitas (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - tourPlanner
 AB  - The aim of this project is to design and implement an android app to help our customers to plan, share, discuss and vote for the trip.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/p6uW5AZa/
 ER  - 
 
 TY  - ADVS
@@ -232,6 +236,7 @@ A2  - Yeray Barrios Fleitas (FMT) + Sten Roemaat (BMS Teaching Academy)
 ED  - Mohsen Safari (FMT)
 TI  - UT-GO! - Location-based AR game
 AB  - This paper covers the design process behind UT-GO!, a location-based Augmented Reality (AR) game that's being developed for the FMT group at the University of Twente. The main goal of this project is to connect new students with each other and the campus. This is being done because many study associations and faculties within the UT have determined that the integration of new students, especially internationals, has to be improved. To achieve this, our game connects students using team-based, competitive game play. Furthermore, it integrates students with life on campus using different, mystery themed, story lines.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/tGzVDPfc/
 ER  - 
 
 TY  - ADVS
@@ -242,6 +247,7 @@ A2  - Yeray Barrios Fleitas (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - Interactive Gamified Student Portfolio
 AB  - Our Canvas plugin introduces a measure of gamification to allow students to track their progress by way of badges and titles granted to them throughout their study and also encourages them to perform better to upgrade/get better badges. This will also be a portal where teachers can assign these badges to students and perform other administrative tasks regarding the badges and titles.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/NUnewInM/
 ER  - 
 
 TY  - ADVS
@@ -252,17 +258,18 @@ A2  - Yeray Barrios Fleitas (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - Team-Based Learning Application
 AB  - For the University of Twente as an adopter of the Twente Educational Model, teams, collaboration and independence are the key elements in a study programme. The Team-Based Learning (TBL) methodology is a highly structured form of small-group learning which is gaining a lot of popularity recently through evidence and positive results. The core of TBL is designed around collaborative work and makes students responsible for their own learning process and therefore UT teachers want to apply TBL in their classes. Having a digital TBL platform integrated within the existing platform (Canvas) is needed, which is exactly what our project offers.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/DEGRq5rV/
 ER  - 
 
 TY  - ADVS
 DS  - Vadim’s email archive
 DA  - 2021-04-15, 15:45, Online
-AU  - R. Hendriks + T. Krijnen + P. Smit + A. Stekelenburg + S. de Witte (BSc TCS Design Project)
+AU  - Alexander Stekelenburg + Peter Smit + Remi Hendriks + Sytze de Witte + Tijmen Krijnen (BSc TCS Design Project)
 A2  - Arnd Hartmanns (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - A Modest IDE extension
 AB  - We developed an Integrated Development Environment (IDE) extension for the Modest Toolset. Modest is a modelling language that supports the modelling and verification of probabilistic timed and hybrid systems: timed automata, Markov chains and decision processes, stochastic hybrid systems, etc. The developed extension will make it easier to work with the Modest Toolset.Like other IDE extensions it will realise features such as syntax highlighting, brace matching, auto-completion, automatic indentation, and error highlighting when creating models, as well as a visual way to interact with the tools and work with their output. The extension consists of a language server and a Visual Studio Code (VSC) extension.
-LK  - https://www.modestchecker.net
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/SlYBqCcF/ + https://www.modestchecker.net
 ER  - 
 
 TY  - ADVS
@@ -273,6 +280,7 @@ A2  - Marieke Huisman (FMT) + Ömer Şakar (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - Project Grading Tool
 AB  - Projects constitute an important element of formal education. They offer students the chance to apply theoretical knowledge on practice and collaborate with fellow students to solve interesting problems. Besides offering significant learning benefits, project work presents a lot of challenges to the teaching staff at UT. Grading projects requires considerable amounts of human resources and coordination efforts in order to maintain high quality of grading and provide helpful feedback.\nThe current practices and tools used for grading projects at UT do not scale well to the growing student population and become more and more inefficient and resource-demanding. Teachers and teaching assistants (TAs) have to cope with the arduous management of project grading, perform many activities manually and rely on tools not suitable for large-scale project grading. The application we’ve developed aims to solve these issues by integrating the entire grading process into a single flow within a single app. The flow starts with the app fetching project, submission and user data from Canvas, processing it and storing in the app’s database. Then, the app’s rubric builder helps teachers with creating a grading rubric for a project which TAs (and teachers) can grade by. Once it is time for projects to be graded, teachers can assign TAs to grade certain projects, either manually or randomly. A privilege-based system is used to restrict access to grading data only to the TAs that are involved in the grading process. To conclude the flow, the app can automatically submit grades to Canvas (if needed) and handle sending feedback to students: with the press of a button an email with a predefined body will be sent to the student containing the filled-in rubric. To aid teachers’ management and analysis, the application shows the progress of grading and allows exporting the grading data to an Excel file (which helps teachers with keeping archived records or running additional manual statistical analysis if deemed necessary).\nThe system has been tested with acting TAs and teachers and received positive feedback, thus we believe that it has the potential to greatly enhance the grading experience and make the process more transparent and efficient.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/X4FoSt-a/
 ER  - 
 
 TY  - ADVS
@@ -283,7 +291,7 @@ A2  - Tom van Dijk (FMT) + Marieke Huisman (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - Sekhmet: Secure chatting during digital examination
 AB  - Partly due to Covid but also to avoid disturbances, it is desirable to have an alternative way of asking questions during digital exams, instead of having to walk through the room. For this, the application "Sekhmet" has been developed where students can chat with teachers. Besides, teachers can create announcements during the test, which can be read by all students. Users sign in to the system by UT single sign on, and it has a connection with Canvas to make it easy for course coordinators to setup exams and assign students and teachers to it.
-LK  - https://sekhmet.apps.utwente.nl/login.html
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/gTZy1JcE/ + https://sekhmet.apps.utwente.nl/login.html
 ER  - 
 
 TY  - ADVS
@@ -294,6 +302,7 @@ A2  - Arend Rensink (FMT) + Tim Kemp (MSc CS)
 ED  - Mohsen Safari (FMT)
 TI  - A Diagramming Tool for Digital Testing
 AB  - The aim of this project was to design and implement a web application for drawing diagrams in digital examinations. The system should be extendable, reliable, intuitive, and user-friendly. An iterative, four-stage requirements gathering approach was taken for the product design. The final product can be deployed in examinations after further usability testing through tutorials.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/kWGWUq7O/
 ER  - 
 
 TY  - ADVS
@@ -441,7 +450,7 @@ AB  - In this presentation, I will talk about our proposed approach to the autom
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-03-31, 15:45, Zilverling 4070
 AU  - Bram Kohlen (FMT)
 ED  - Stefano Nicoletti (FMT)
@@ -450,48 +459,56 @@ AB  - Lots of systems nowadays must deal with randomness. For example, a communi
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-04-14, 10:10, Zilverling 4070
-AU  - Naum Tomov (BSc TCS Design Project)
+AU  - Naum Tomov + Edgars Gaisiņš + Jesper Heuver + Marcel Erkko + Sua Choi (BSc TCS Design Project)
 ED  - Stefano Nicoletti (FMT)
 TI  - Auto-grading programming assignment and plagiarism checker
 AB  - Due to the increasing number of students in the program TCS, teachers need a tool to help automate the process of grading assignments. This suggests the need for our system - "Ammit". Our project aims to deliver a global and scalable design for such a tool that would both test correctness of students' code and check all submissions for plagiarism.  The tool will also equalize the hardware students' code is ran on, allowing code efficiency to be evaluated, along with correctness.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/tQUaScUO/
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-04-14, 10:30, Zilverling 4070
-AU  - Andrei Gorgan (BSc TCS Design Project)
+AU  - Andrei Gorgan + Andrei Covaci + Bram Hagens + Danut Copae + Zhang Fay (BSc TCS Design Project)
+A2  - Faizan Ahmed (FMT) + Ömer Şakar (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - Serapis – A TA Database
 AB  - Nowadays, the Technical Computer Science study of the UT is growing a larger and larger need for teaching assistants but the process of hiring new students as teaching assistants is cumbersome. There are forms that need to be created, filled out multiple times by students and manually filtered by UT staff. We, the Serapis team, produced a system that aims to solve those issues by safely storing required data, providing ample scalability and freedom of choice. It is a system built up from the ground up to fill in all the needs of module-support and coordinators and aid them in choosing the right students as teaching assistants.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/4Qe5S5mD/
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-04-14, 10:50, Zilverling 4070
-AU  - Arda Koc (BSc TCS Design Project) + Maarten Meijer (BSc TCS Design Project)
+AU  - Arda Koc + Maarten Meijer + David Vos + Jasper Bovenkerk + Wouter van den Brink (BSc TCS Design Project)
+A2  - Marieke Huisman (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - Leren Zichtbaar Maken
 AB  - For the Design Project module at the University of Twente, we have developed a system for the project ``Leren Zichtbaar Maken'' for Lyceum De Grundel in Hengelo. The system aims to create an atmosphere for students and teachers to visualize the learning process. Students can scale themselves on various topics and view the progress made. In this report, we describe the design process of our product. It describes various phases of the project including the specification of requirements, the design choices, and the testing of our design. The Lyceum de Grundel intends for the project to be the pilot phase of an actual product that the school will use.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/TFcgrRnI/
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-04-14, 15:45, Zilverling 4070
 AU  - Le Tran Anh Duc + Huynh Quang Long + Zihao Xu + Zhongyu Shi + Zhiyong Zhu (BSc TCS Design Project)
 ED  - Stefano Nicoletti (FMT)
 TI  - HomeMade App - a mobile application for home-cook chefs
 AB  - HomeMade is a platform built for connecting home cook chefs with people in their neighborhoods. The system is motivated by bringing people closer with their joy of food and friendship. The main objective of our project is to create a simple mobile application that can help users to order food from their local chefs. At the end of 2022, the system will be piloted to the users in Enschede, Netherlands. This presentation will discuss our project’s result, including our considerations for the technical decisions, our organization as a group and the demo of our application.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/Jwm61CsQ/
 ER  - 
 
 TY  - ADVS
 DS  - Vadim’s email archive
 DA  - 2022-04-14, 16:05, Zilverling 4070
-AU  - Irvine Verio (BSc TCS Design Project)
+AU  - Irvine Verio + Boris Belchev + Ivan Trendafilov + Pavel Hristov + Viktor Tonchev (BSc TCS Design Project)
+A2  - Vadim Zaytsev (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - Esport Team Twente Lounge Reservation System
 AB  - This presentation explains the design and development process behind “Esport Team Twente Lounge” which is an online reservation system that has been developed for the Esports Lounge Twente (EL) is a collaborative effort between Esports Team Twente (University student-team), Blueshell (University of Twente Esports organization) and the Student Union. The main goal of this project is to enable students to use the newly built lounge services. This system is essential since the lounge has just been finished and does not have any means for the students to be able to use the lounge services. In order to realize this, a web application system has been made such that students could use the lounge services by reserving the facilities and/or devices in the lounge. Besides, the administrators are also able to manage the students’ reservations in the system.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/xd3dneBu/
 ER  - 
 
 TY  - ADVS
@@ -596,37 +613,40 @@ LK  - https://slebok.github.io/proverb/
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-11-08, 15:45, Zilverling 2126
-AU  - ? (BSc TCS Design Project)
+AU  - Antoon Wolters + Joris Jonkers + Kiona Bijker + Reijer van Harten + Tjalling Hoogendoorn (BSc TCS Design Project)
 A2  - Yeray Barrios Fleitas (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - PetPro: The smart pet monitor
 AB  - The PetPro team is offering to ease the lives of exotic pet owners. Through our PetPro Food Dispenser and Animal Monitor systems, we provide greater oversight and confidence to pet owners that their pets are living their best life! For our customers to be able to maximally enjoy their pets we provide systems that are meant to reduce the burdens of pet ownership. Many exotic pet owners will know that exotic pet ownership requires them to take constant care of their pets. PetPro products are able to reduce their stress by continuously monitoring  conditions in exotic animal habitats and informing pet owners whenever their pets are in need of some help. Some PetPro products will even take care of feeding your pet for you!
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/9G-jouPJ/
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-11-08, 16:05, Zilverling 2126
-AU  - ? (BSc TCS Design Project)
+AU  - Cosmin Ghiauru + Cristian Trusin + Kristupas Raicevičius + Luuk Willems + Tudor Nastase (BSc TCS Design Project)
 A2  - Yeray Barrios Fleitas (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - SmartTeam Webapp for creating effective teams
 AB  - Throughout life, especially in the academic environment, people are part of tens, maybe hundreds of teams. Every team is created with the purpose of achieving a common goal that is shared between its members. The ideal team will be able to take advantage of each member’s strong points and make up for their weak ones, so team diversity and completeness is essential for achieving a desired outcome. How good the chemistry of the team is depends on various criteria such as their nationality, spoken languages or their natural team role (such as Belbin role). In order to not just randomly assign students randomly in teams, teachers have to put considerable effort in creating teams with students that they consider to be compatible. Such a task is very time-consuming on top of the fact that not all teachers are experts in maximizing team compatibility. An app that can successfully compute  students teams with maximizing effectiveness in mind can prove to be a big help for plenty of teachers.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/sdBilSQG/
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-11-08, 16:25, Zilverling 2126
-AU  - ? (BSc TCS Design Project)
+AU  - Berke Güdücü + Cato de Kruif + Jochem Groen + Mila Kasteel + Tom Smeets (BSc TCS Design Project)
 A2  - Yeray Barrios Fleitas (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - Blue&GO! - Gamifying Education (Improved version)
 AB  - Blue&GO! is a product to help gamify lectures. It is designed to be fun for teachers and students with little preparation time. Gamification in education has been done before, the most famous example being Kahoot. However, Kahoot requires a long preparation time in advance, which is undesirable for teachers who already have a lot of preparation to do for classes. Another benefit of Blue&GO! is that it has a physical aspect. Indeed, to answer a question, the student must be the fastest to smash their button. Like Kahoot, Blue&GO! has a website that displays the leaderboard during games. This brings competition between students and engages them more, increasing participation. Thus, the main objective of Blue&GO! is to encourage the students to participate more during lectures, while having minimal preparation time for the teachers. Classes must be fun for both the students and the teachers. Therefore, we also introduce physical buttons for teachers. They can be used to start and end rounds, as well as mark questions.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/addW_QN2/
 ER  - 
 
 TY  - ADVS
-DS  - Vadim’s email archive
+DS  - Vadim’s email archive; Bachelor Showcase website
 DA  - 2022-11-10, 15:45, TechnoHal 3138
 AU  - Samuel Coste + Hans Goor + Tim Koree + Ronan Oostveen + Reinout Vos (BSc TCS Design Project)
 A2  - Vadim Zaytsev (FMT)
@@ -934,6 +954,7 @@ AU  - Arnd Hartmanns (FMT) + Mariëlle Stoelinga (FMT)
 ED  - Bram Kohlen (FMT)
 TI  - A MISSION to Space, Argentina, and China
 AB  - FMT is part of the MISSION project, an EU MSCA RISE collaboration project with academic and industrial partners in Germany, Argentina, and China. The scientific goal of MISSION is to develop an integrated model-based approach to establish and maintain system-level properties of critical space mission parameters, with a focus on energy and resource usage, reliability, communication, and tool integration. MISSION focuses on the "New Space" paradigm of launching cheap missions using cheap commodity hardware, which poses novel challenges in an industry used to reliable but expensive space-hardened components. The project funds extended research visits between its partners; since its start in October 2021, FMT has received visitors from Universidad Nacional de Córdoba, Universidad Nacional de Rio Cuarto, and INVAP SE in Argentina, and sent staff members on visits to these partners. In this presentation, we give an overview of MISSION, what the FMT and visiting staff members have been working on in the context of the project, and what it's like to be in Argentina as an FMT researcher as well as in the Netherlands as a visitor from Argentina.
+LK  - https://www.utwente.nl/en/eemcs/fmt/research/projects/mission/
 ER  - 
 
 TY  - ADVS
