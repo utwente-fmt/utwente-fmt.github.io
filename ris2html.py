@@ -65,8 +65,8 @@ template = '''<!DOCTYPE html>
     <meta http-equiv="Content-type" content="text/html; charset=utf-8">
     <title>FMT Colloquium ({0})</title>
     <style media="screen">
-      .header {{ text-align: center; }}
-      .footer {{ text-align: right; font-style: italic; font-size: smaller; }}
+      .header, .footer h2 {{ text-align: center; }}
+      .footer p {{ text-align: right; font-style: italic; font-size: smaller; }}
       h1 {{ margin-top: -.9em; }}
       li .title {{ font-weight: bolder; }}
       h3 .title {{ font-style: italic; color: #AF362F; }}
@@ -82,9 +82,7 @@ template = '''<!DOCTYPE html>
       </a>
       <h1>FMT Colloquium</h1>
       <h2>
-        <a href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">
-          Upcoming
-        </a>
+        <a href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">Upcoming</a>
         {1}
       </h2>
     </div>
@@ -95,10 +93,14 @@ template = '''<!DOCTYPE html>
     {4}
     <hr>
     <div class="footer">
-      Page generated on {2}.
+    <h2>
+    	<a href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">Upcoming</a>
+      {1}
+    </h2>
+    <hr>
+      <p>Page generated on {2}.
       All material on this website is © by FMT Colloquium speakers unless stated otherwise.
-      <br>
-      The list is maintained by <a href="mailto:v.zaytsev@utwente.nl">Vadim Zaytsev</a>.
+      <br>The list is maintained by <a href="mailto:v.zaytsev@utwente.nl">Vadim Zaytsev</a>.</p>
     </div>
   </body>
 </html>
