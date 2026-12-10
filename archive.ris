@@ -849,10 +849,11 @@ TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2025-04-25, 14:00, Carré 2H
 TI  - Comp<re: A Dashboard for Modular Differential Testing
-AU  - [M11-G10] (BSc TCS Design Project)
-A2  - Ömer Sayilir (FMT) + Aimé Ntagengerwa (FMT)
+AU  - Alexandru Zambori + Ana Gavra + Diana Bîrjoveanu + Florin Priboi + Ovidiu Lascu + Răzvan Ștefan (BSc TCS Design Project)
+A2  - Ömer Sayilir (FMT) + Aimé Ntagengerwa (FMT) + Vadim Zaytsev (FMT)
 ED  - Nhat Bui (FMT)
 AB  - This presentation introduces a dashboard designed for modular differential testing, a tool that streamlines the process of software testing across various languages and code versions. The dashboard automates the comparison of different implementations of a program, providing detailed metrics that help users determine the most efficient algorithm or language for their projects. Our discussion will cover the complete design journey—from a research into compiler approaches and requirements engineering process to the selection of an optimal tech stack. The presentation also details design choices, explaining how each component interacts within the overall system and highlighting the rigorous testing procedures implemented to ensure functionality. Finally, we outline system limitations and potential future enhancements to expand the project’s capabilities.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/yTRrsNZs/
 ER  - 
 
 TY  - ADVS

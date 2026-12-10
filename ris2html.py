@@ -5,6 +5,9 @@ from datetime import datetime
 
 people_links = dict()
 
+def html_escape(x):
+	return x.replace('&','&amp;').replace('<','&lt;').replace('>','&lt;')
+
 def item(k, v):
 	return f'<li><span class="title">{k}</span>: {v}</li>'
 
@@ -155,7 +158,7 @@ for key in data:
 			suffix = ' (<span class="kind">M11</span>)'
 		else:
 			suffix = ''
-		text.append(f'<h3 id="{entry_id}"><a href="#{entry_id}">⚓</a> {wd} <span class="title">{title}</span>{suffix}</h3>')
+		text.append(f'<h3 id="{entry_id}"><a href="#{entry_id}">⚓</a> {wd} <span class="title">{html_escape(title)}</span>{suffix}</h3>')
 		text.append('<ul>')
 		if 'DA' in entry:
 			text.append(item('Time and place', entry['DA']))

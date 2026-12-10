@@ -216,6 +216,10 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			elif title == 'FietsWay, the bicycle-routing APP':
 				author = normalise_m11('Quincy Alexander Lelasseux, Sara Michael Iyasu, Steven Fraters, Vlad-Andrei Alexe, Yousef Gouriye')
 				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/JQrQaGgu/'
+			elif title == 'Comp<re: A Dashboard for Modular Differential Testing':
+				author = normalise_m11('Alexandru Zambori, Ana Gavra, Diana Bîrjoveanu, Florin Priboi, Ovidiu Lascu, Răzvan Ștefan')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/yTRrsNZs/'
+				sup += ' + '+normalise_human('Vadim')
 
 			abstract = normalise_abstract(row[10])
 			if abstract.find('This is joint work with Andrea Corradini, University of Pisa')>-1:
