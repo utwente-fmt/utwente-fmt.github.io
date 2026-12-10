@@ -1,6 +1,7 @@
 #!/opt/local/bin/python3
 
 import csv
+from pathlib import Path
 from datetime import datetime
 
 people_links = dict()
@@ -107,7 +108,6 @@ template = '''<!DOCTYPE html>
 '''
 
 data = dict()
-
 with open('people.csv', 'r', encoding='utf-8') as people:
 	for line in people:
 		if line.startswith(' ') or line.startswith('-'):
@@ -115,12 +115,12 @@ with open('people.csv', 'r', encoding='utf-8') as people:
 		values = line.strip().split(';')
 		people_links[values[0]] = values[2]
 
-with open('archive.ris', 'r', encoding='utf-8') as ris1, open('manual.ris', 'r', encoding='utf-8') as ris2:
-	lines = []
-	for line in ris1.readlines():
-		lines.append(line.strip())
-	for line in ris2.readlines():
-		lines.append(line.strip())
+lines = []
+for csv in Path().glob('*.ris'):
+	with open(csv, 'r', encoding='utf-8') as ris:
+		for line in ris.readlines():
+			lines.append(line.strip())
+	print(f'[DONE] {csv}')
 
 i = 0
 while i < len(lines):
@@ -143,8 +143,10 @@ today = datetime.today().strftime("%Y-%m-%d")
 nav = ''
 for key in sorted(data.keys(), reverse=True):
 	nav += f' — <a href="{key}.html">{key}</a>'
+cx = 0
 for key in data:
 	print(f'Y{key} has {len(data[key])} entries')
+	cx += len(data[key])
 	text = []
 	for entry in sorted(data[key], key=lambda x:x['DA']):
 		wd = list('☐☐☐☐☐')
@@ -198,3 +200,5 @@ for key in data:
 
 	with open(f'{key}.html', 'w', encoding='utf-8') as html:
 		html.write(template.format(key, nav, today, len(data[key]), '\n'.join(text)))
+
+print(f'[DONE] {cx} entries in total visualised')
