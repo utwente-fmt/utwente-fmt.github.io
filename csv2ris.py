@@ -220,6 +220,10 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				author = normalise_m11('Alexandru Zambori, Ana Gavra, Diana Bîrjoveanu, Florin Priboi, Ovidiu Lascu, Răzvan Ștefan')
 				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/yTRrsNZs/'
 				sup += ' + '+normalise_human('Vadim')
+			elif title == 'SLE as an Evolving Body of Knowledge: A 19-Year Comparative Analysis of Calls and Proceedings':
+				link = 'https://doi.org/10.1145/3806383.3815513'
+			elif title == 'If You Build It, Will They Come? Lessons from 20 Years of Industrial Use of a Code Transformation DSL':
+				link = 'https://doi.org/10.1145/3832783.3834520'
 
 			abstract = normalise_abstract(row[10])
 			if abstract.find('This is joint work with Andrea Corradini, University of Pisa')>-1:
@@ -250,7 +254,10 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			if row[11]:
 				ris.write(f'C2  - {normalise_abstract(row[11])}\n')
 			if link:
-				ris.write(f'LK  - {link}\n')
+				if link.startswith('https://doi.org'):
+					ris.write(f'L3  - {link}\n')
+				else:
+					ris.write(f'LK  - {link}\n')
 			ris.write(f'ER  - \n')
 			ris.write('\n')
 	with open('archive2.csv', 'r') as csvfile:
@@ -319,8 +326,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 					else:
 						chair = normalise_human('Nhat')
 
+			# one time enhancements
 			if timestamp == '2021-09-16':
-				# one time enhancement
 				author += ' (MSc EmSys Capita Selecta)'
 				sup = normalise_human('Vadim')
 

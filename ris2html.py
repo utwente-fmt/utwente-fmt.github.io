@@ -12,7 +12,9 @@ def html_escape(x):
 def item(k, v):
 	return f'<li><span class="title">{k}</span>: {v}</li>'
 
-def name_this_uri(x):
+def name_this_uri(x, simple=False):
+	if simple:
+		return f'<a href="{x}">{x.split('/')[2]}</a>'
 	if x.startswith('https://www.utwente.nl/en/eemcs/fmt/'):
 		return f'<a href="{x}">FMT page</a>'
 	if x.startswith('https://doi.org/'):
@@ -46,11 +48,11 @@ def name_this_uri(x):
 			return f'<a href="{x}">Page at GitHub</a>'
 	return f'<a href="{x}">{x}</a>'
 
-def linkify(x):
+def linkify(x, simple=False):
 	if x.find(' + ') > -1:
 		return ' + '.join([linkify(z) for z in x.split(' + ')])
 	if x.startswith('http'):
-		return name_this_uri(x)
+		return name_this_uri(x, simple)
 	if x.find(' (') > -1:
 		name, aff = x.split(' (')
 		if name in people_links:
@@ -120,6 +122,7 @@ for csv in Path().glob('*.ris'):
 	with open(csv, 'r', encoding='utf-8') as ris:
 		for line in ris.readlines():
 			lines.append(line.strip())
+		lines.append('')
 	print(f'[DONE] {csv}')
 
 i = 0
@@ -193,6 +196,12 @@ for key in data:
 		if 'LK' in entry:
 			for link in entry['LK'].split(' + '):
 				text.append(item('Link', linkify(link)))
+		if 'L1' in entry:
+			text.append(item('Slides', linkify(entry['L1'], simple=True)))
+		if 'L2' in entry:
+			text.append(item('Recording', linkify(entry['L2'], simple=True)))
+		if 'L3' in entry:
+			text.append(item('Paper', linkify(entry['L3'])))
 		# comment out the next two lines when deploying HTML
 		# if 'C1' in entry:
 		# 	text.append(item('Note', linkify(entry['C1'])))

@@ -1203,6 +1203,7 @@ AU  - Vadim Zaytsev (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - The Software Language Engineering (SLE) community has accumulated nearly two decades of content. This content comprises not only papers as such, but also other tangible artefacts like conference descriptions, calls for papers, tools, repositories. Yet, the field’s self-description (how it positions itself to potential contributors) and its accumulated output (what the community actually produces) are rarely studied together in a reproducible, fine-grained way.\nThis paper offers a non-judgemental inventory of SLE’s topical evolution by comparatively analysing 19 Calls for Papers (SLE 2008–2026), 6 Calls for Papers and Editorials of corresponding special issues, and 432 proceedings papers and keynotes (SLE 2008–2025), using a shared topic tagset aligned with SLEBoK-style knowledge areas.\nWe quantify which topics are continuously emphasised, which are episodically foregrounded, and where the calls and proceedings diverge/converge among themselves and over years. We quantitatively identify topics that can be seen as core, near-core and fringe core for SLE, and compare them to neighbouring conferences. We also propose some future directions for SLEBoK.
 C1  - FMT member
+L3  - https://doi.org/10.1145/3806383.3815513
 ER  - 
 
 TY  - ADVS
@@ -1254,6 +1255,7 @@ AU  - Vadim Zaytsev (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - Legacy modernisation at industrial scale requires automated sourceto-source transformation rather than manual refactoring. This paper reports an experience study of RcScript, a proprietary codetransformation DSL used in production at Raincode and Raincode Labs for more than 20 years, and of the long-lived transformation platform built with it to modernise PACBASE-generated COBOL. The platform has been applied to more than 500 million lines of legacy source code. We highlight one engineering question within that industrial ASE solution: which optional language features of the implementation DSL are actually adopted in practice, which are avoided, and why. The study combines static analysis of two production configurations with an interview with the lead maintainer. The observed feature use varies, yet the results show a consistent pattern: features that improve local readability are used, whereas features that hide errors, are hard to read, or depend on weak editor support are avoided or used only sparingly. From that, we distil practical lessons for the design and evolution of industrial DSLs and long-lived automated transformation platforms.
 C1  - FMT member
+L3  - https://doi.org/10.1145/3832783.3834520
 ER  - 
 
 TY  - ADVS
