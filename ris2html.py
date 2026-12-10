@@ -8,9 +8,43 @@ people_links = dict()
 def item(k, v):
 	return f'<li><span class="title">{k}</span>: {v}</li>'
 
+def name_this_uri(x):
+	if x.startswith('https://www.utwente.nl/en/eemcs/fmt/'):
+		return f'<a href="{x}">FMT page</a>'
+	if x.startswith('https://doi.org/'):
+		return f'<a href="{x}">DOI {x.split('/')[-2]}/{x.split('/')[-1]}</a>'
+	if x.startswith('https://purl.utwente.nl/essays/'):
+		return f'<a href="{x}">ESSAY №{x.split('/')[-1]}</a>'
+	if x.startswith('https://bachelorshowcase-eemcs.apps.utwente.nl/'):
+		return f'<a href="{x}">Bachelor Showcase {x.split('/')[-2]}</a>'
+	if x == 'https://groove.cs.utwente.nl/':
+		return f'<a href="{x}">GROOVE</a>'
+	if x == 'https://www.modestchecker.net':
+		return f'<a href="{x}">Modest Toolset</a>'
+	if x == 'https://isabelle.in.tum.de':
+		return f'<a href="{x}">Isabelle</a>'
+	if x.find('.apps.utwente.nl/') > -1:
+		# https://sekhmet.apps.utwente.nl/login.html
+		# https://utml2.apps.utwente.nl/
+		name = x.split('.apps.utwente.nl/')[0].split('/')[-1]
+		if name.find('utml') > -1:
+			name = name.upper()
+		else:
+			name = name[0].upper() + name[1:]
+		return f'<a href="{x}">{name} UT App</a>'
+	if x.find('.github.io/') > -1:
+		ext = x.split('.')[-1]
+		if len(ext) == 3:
+			return f'<a href="{x}">{ext.upper()} at GitHub</a>'
+		else:
+			return f'<a href="{x}">Page at GitHub</a>'
+	return f'<a href="{x}">{x}</a>'
+
 def linkify(x):
 	if x.find(' + ') > -1:
 		return ' + '.join([linkify(z) for z in x.split(' + ')])
+	if x.startswith('http'):
+		return name_this_uri(x)
 	if x.find(' (') > -1:
 		name, aff = x.split(' (')
 		if name in people_links:
@@ -145,14 +179,11 @@ for key in data:
 			materials.append('<summary>Bio</summary>')
 			materials.append(entry['C2'].replace('\\n', '<br><br>'))
 			materials.append('</details>')
-		if 'LK' in entry:
-			for link in entry['LK'].split(' + '):
-				materials.append('<details>')
-				materials.append('<summary>Link</summary>')
-				materials.append(f'<a href="{link}">{link}</a>')
-				materials.append('</details>')
 		if materials:
 			text.append(item('Materials', '\n'.join(materials)))
+		if 'LK' in entry:
+			for link in entry['LK'].split(' + '):
+				text.append(item('Link', linkify(link)))
 		# comment out the next two lines when deploying HTML
 		# if 'C1' in entry:
 		# 	text.append(item('Note', linkify(entry['C1'])))

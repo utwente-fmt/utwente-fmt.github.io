@@ -166,6 +166,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			if chair == 'Vadim ZaytsevYeray del Cristo Barrios Fleitas Arend Rensink':
 				chair = 'Arend Rensink'
 				note = ''
+			if dt.startswith('2025-11-13'):
+				link = 'https://www.eur.nl/en/about-eur/policy-and-regulations/integrity/research-integrity/dilemma-game'
 			chair = normalise_human(chair)
 
 			# more one-time fixes
