@@ -1433,10 +1433,11 @@ TY  - ADVS
 DS  - Stefano’s archive spreadsheet
 DA  - 2021-11-04, Zilverling 4070
 TI  - Using an API for GROOVE in different use cases
-AU  - Dennis Aanstroot (MSc CS Final Project)
+AU  - Dennis Aanstoot (MSc CS Final Project)
 AB  - This study describes an API for a general purpose graph transformation tool set that uses Graph Rewriter, a technique where simple labeled graphs are transformed using transformation rules. The aim of the study is to make the Graph Rewriter interoperable with other system, so these other system can benefit from the complex logic the tool set provides. This study finds requirements for the API and creates an API design that meets those requirements. In order to verify the newly created API, three use cases are worked out to check out the usefulness of the API. The use cases are different in nature, to test the usefulness in different scenarios.
-A2  - Arnd Hartmanns (FMT)
+A2  - Arend Rensink (FMT)
 ED  - Stefano Nicoletti (FMT)
+LK  - https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2021/11/197534/using-an-api-for-groove-in-different-use-cases + https://purl.utwente.nl/essays/92857 + https://groove.cs.utwente.nl/
 ER  - 
 
 TY  - ADVS

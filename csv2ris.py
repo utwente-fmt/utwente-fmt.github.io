@@ -248,6 +248,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 			bio = ''
 			joint = ''
 			note = row[4]
+			sup = ''
+			link = ''
 
 			if timestamp in ('2021-09-09', '2021-12-16', '2022-02-03', '2022-02-10', '2022-02-24', '2022-03-10', '2022-03-17', '2022-03-24', '2022-03-31', '2022-04-07', '2022-04-14', '2022-04-21', '2022-04-28', '2022-05-19', '2022-06-09', '2022-06-14', '2022-06-16', '2022-06-23', '2022-06-30', '2022-07-01', '2022-07-07', '2022-09-22', '2022-09-29', '2022-10-06', '2022-10-13', '2022-10-20', '2022-10-27', '2022-11-03', '2022-11-08', '2022-11-10', '2022-12-13', '2022-12-05', '2022-12-01', '2022-11-24', '2022-11-17', '2023-01-11', '2023-01-12', '2023-02-02', '2023-03-16', '2023-03-23', '2023-03-30', '2023-04-13', '2023-04-17', '2023-04-20', '2023-05-04', '2023-05-11', '2023-05-12', '2023-06-01', '2023-06-02', '2023-06-14', '2023-06-15', '2023-06-22', '2023-06-29', '2023-07-06', '2023-07-13', '2023-06-08'):
 				# cancelled or handled manually
@@ -269,7 +271,6 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				chair = normalise_human(note.split('Chaired by ')[-1].replace(')',''))
 				note = ''
 
-			sup = ''
 			author = row[2]
 			if author == 'Bob, Ömer and Lukas':
 				author = 'Bob + Ömer Şakar + Lukas'
@@ -312,10 +313,6 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				if joint.endswith('.'):
 					joint = joint[:-1]
 
-			ris.write(f'TY  - ADVS\n')
-			ris.write(f'DS  - Stefano’s archive spreadsheet\n')
-			ris.write(f'DA  - {dt}\n')
-			print(f'[NOTE] {note}')
 			if note == 'Capita Selecta Student Marieke':
 				note = "Master's student Capita Selecta supervised by Marieke"
 			if note == "Student (supervised by Vadim)":
@@ -337,7 +334,6 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				author = normalise_human(author.replace(', ', ' + ')) + ' (BSc TCS Design Project)'
 				note = ''
 
-
 			if len(title) > 60 and not abstract:
 				abstract = title
 				title = note
@@ -346,6 +342,18 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				bio = note
 				note = ''
 
+			# one time double fix
+			if timestamp == '2021-11-04':
+				sup = normalise_human('Arend') # not Arnd
+				author = author.replace('Aanstroot', 'Aanstoot') # another misspelling
+				link = 'https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2021/11/197534/using-an-api-for-groove-in-different-use-cases + https://purl.utwente.nl/essays/92857 + https://groove.cs.utwente.nl/'
+
+			if note:
+				print(f'[NOTE] {note}')
+
+			ris.write(f'TY  - ADVS\n')
+			ris.write(f'DS  - Stefano’s archive spreadsheet\n')
+			ris.write(f'DA  - {dt}\n')
 			if title:
 				ris.write(f'TI  - {title}\n')
 			if row[2]:
@@ -362,5 +370,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				ris.write(f'C1  - {note}\n')
 			if bio:
 				ris.write(f'C2  - {normalise_abstract(bio)}\n')
+			if link:
+				ris.write(f'LK  - {link}\n')
 			ris.write(f'ER  - \n')
 			ris.write('\n')
