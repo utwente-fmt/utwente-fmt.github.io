@@ -348,3 +348,237 @@ ED  - Mohsen Safari (FMT)
 TI  - Composing State Space Exploration Algorithms
 AB  - This is my master thesis progress presentation. The project concerns state space exploration and implementations of algorithms to carry out exploration of state spaces. The goal is to formulate state space exploration algorithms as a composition of building blocks which can be reorganised and configured by the user. From this we can enable state space exploration of a given state space through a wide variety of algorithms and let users fine tune search parameters. This also enables modification of existing algorithms without having to hand-craft the logic for each change, resulting in rapid prototyping. In the presentation I describe the framework built to support this paradigm. I conclude with the roadmap of the project and the remaining work.
 ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-11-06, 11:00, Zilverling 4070
+AU  - Milo Cesar + Karel van Klink + Floris Weers (BSc TCS Design Project)
+A2  - Marieke Huisman (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Hathor: automated scheduling of Teaching Assistants
+AB  - Hathor’s main focus is to automate the scheduling process of TAs for Module Coordinators. With the scheduling itself being an NP-hard problem and an interesting amount of different constraints from both the Module Coordinators and the TAs, a challenging problem had to be solved.\nUsing agents, a ‘perfect’ schedule is estimated and approached. Next to the scheduling problem itself, a web application had to be made that was both intuitive and fast in use.\nWe will tell about how we tackled the scheduling problem and how the rest of the project was built.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-09-19, 14:15, Spiegel 6
+AU  - Jaco van de Pol (Aarhus University + FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-08-29, 11:00, Zilverling 4070
+AU  - Amin Timany
+ED  - Ida den Hamer (FMT)
+TI  - Formal reasoning about concurrent programs and programming languages
+AB  - Computer and software systems are rapidly becoming more prevalent in our lives. It is hence important to assure that these systems are safe and secure, especially in critical applications, e.g., medical applications, (online) banking, etc. There are different interesting problems to be considered in this domain and different approaches to reasoning about programs. One such approach is formal reasoning about programs using program logics. A program logic is a formal framework that allows the user reason about programs at a high level of abstraction. They allow the user to specify properties of programs and facilitates them in constructing formal and rigorous proofs of these specifications.\nIn this talk Amin Timany will discuss formal and rigorous reasoning about (concurrent) programs and programming languages. In particular, he will discuss some of the interesting desired properties of programs and programming languages. Amin will discuss how program logics, and in particular the Iris program logic, are used to prove these properties. Iris is a state-of-the-art separation-logic-based program logic for verifying correctness of (concurrent) programs. Iris has been used for proving a variety of properties of programs and programming languages. In this talk, Amin will mainly focus on relational properties of programs, i.e., program refinements and equivalences, and how these properties can be used to reason about programs and programming languages through their types.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-03-28, 15:45, Ravelijn 2503
+AU  - Hans van der Laan
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Graph visualization: Tools, Tips & Tricks of Trade
+AB  - Always wanted to visualize bigger & better? Doesn’t DOT cut it anymore? In this presentation, I will introduce you in a pragmatic way to the domain of Graph Visualization. Together we will go through the most used data formats you could make your tool export to, show you some new visualization tools for your research and we’ll look at a few nice visualizations I made during my work.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-04-04
+AU  - Qiannan Zhou
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - On sufficient spectral radius conditions for hamiltonicity
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-04-11
+AU  - Wei Zheng
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Two Hamiltonian properties of graphs on the condition of toughness
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-04-17
+AU  - Student1 (BSc TCS Final Project)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - An Integrated System for Streamlining Sign-offs
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-04-17
+AU  - Student2 (BSc TCS Final Project)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Towards a Usable and Useful Automatic Code Assessment System
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-04-17
+AU  - Student3 (BSc TCS Final Project)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - A system for efficiently engineering smart groups
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-04-17
+AU  - Student34 (BSc TCS Final Project)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Digitalizing Team-Based Learning. Videogames for education
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-04-18
+AU  - Sung-Shik Jongmans
+ED  - Yeray Barrios Fleitas (FMT)
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-04-25
+AU  - Tim Blok
+ED  - Yeray Barrios Fleitas (FMT)
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-05-02
+AU  - Zhiwei Guo
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Compatible spanning circuits in edge-colored graphs
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-05-09
+AU  - Ansgar Fehnker (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-05-16
+AU  - Djurre van der Wal (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-05-23
+AU  - Paula Herber
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Prepare for the internet of things: Correct and reliable construction of embedded systems
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-03-21, 15:45, Ravelijn 4237
+AU  - Arnd Hartmanss (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - QComp2019: The First Friendly Competition of Tools for the Analysis of Quantitative Formal Models
+AB  - Quantitative formal models capture probabilistic behaviour, real-time aspects, or general continuous dynamics. A number of tools support their automatic analysis with respect to dependability or performance properties. QComp 2019 was the first friendly competition among such tools. It focused on stochastic models from Markov chains to probabilistic timed automata specified in the JANI model exchange format, and on simple probabilistic reachability, expected-reward and steady-state properties. QComp drew its benchmarks from the new Quantitative Verification Benchmark Set. Participating tools, which include probabilistic model checkers and planners as well as simulation-based tools, were evaluated in terms of performance, versatility, and usability. In this talk, I will report on the challenges in setting up a quantitative verification competition, present the results of QComp 2019, summarise the lessons learned, and provide an outlook on the features of the next edition of QComp.
+LK  - https://qcomp.org/competition/2019/
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-03-14, 15:45, Ravelijn 2503
+AU  - Stephen Siegel
+A3  - Ziqing Luo (University of Delaware)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Specification & Verification of Message-Passing Parallel Programs
+AB  - Recent years have witnessed steady progress in the field of formal program verification.  The development of the ACSL specification language, for example, has enabled the logically precise specification of behavioural contracts for sequential C programs, and the Frama-C platform has enabled the deductive verification of those contracts.  Symbolic execution provides another approach to the problem.  We are now exploring ways to extend these approaches to parallel, message-passing C programs.  The first step is to develop a precise semantics of a contract for a procedure executed by multiple concurrent processes.  We can then postulate extensions to ACSL that capture the semantics.  Finally, we show how deductive and symbolic execution techniques can be used to verify such contracts.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-03-07
+AU  - Sophie Lathouwers (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-02-28, 15:45, Ravelijn 2503
+AU  - Carlos Budde
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Time for RES
+AB  - Much of my research revolts around the development of techniques to automatically derive Rare Event Simulation algorithms on (discrete state space) systems that operate on possibly continuous time. The general goal is exploiting the structure of the state space to define functions and operators, which RES exploits to speed up simulation analyses for the estimation of property values. On this talk I'll give a gentle introduction to the problem, and present two potential solutions that are currently under investigation.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-02-28, 16:10, Ravelijn 2503
+AU  - Lindsay Kempen
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - A fair grade: Assessing difficulty of climbing routes through machine learning
+AB  - In the sport of climbing and bouldering, difficulty grades are important for enjoyment and safety. They are determined by humans and unfortunately subjective to personal bias. A classifier has been developed which uses variable-order Markov models to assess the difficulty of climbing routes in a semi-natural language. Although the predictor is roughly as effective as a trivial classifier, the research reveals explanations and possibilities for further improvement.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-02-14, 15:45, Ravelijn 4237
+AU  - Ramon Onis
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Making a sanity checker for Uppaal
+AB  - Uppaal is a prominent tool that can be used to model and verify timed systems. However, where modern programming IDEs these days have advanced methods to detect human errors and bad practices, Uppaal lacks such functionality. This makes the modelling process in Uppaal error-prone. Mistakes may go undetected and can influence the behaviour of the model, which might have serious consequences depending on the real-world system it represents. To solve this problem, we introduce a sanity checker: a tool that automatically analyses the model for common made modelling errors, such as unreachable locations/edges, unwanted deadlocks and more. We list the different types of errors for which we can develop sanity checks, look at the methods used to implement the sanity checks and finally look at the end result.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-02-07, 15:45, Ravelijn 2503
+AU  - Jeroen Meijer
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Learning-Based Testing in the LearnLib
+AB  - Learning-based testing (or black-box checking) is a process that combines active automata learning with model checking.\nActive automata learning algorithms are used to infer the behaviour of a particular system under test in the form of finite state machines. These learned FSMs are hypothetical abstractions of the system's behaviour. Since the FSMs are only hypothetical, applying model checking to the FSMs can have two results. Either the hypothesis is incorrect, and it can be refined, or the system does not satisfy the property that is checked. To this end, we will highlight the active automata learning algorithm and how it is augmented with both safety and liveness properties expressed in LTL. By using the RERS challenge we will show which algorithms in the LearnLib perform the best in the number of so-called queries posed to the system.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-01-31, 9:30, Zilverling 4070
+AU  - Raúl Monti (FMT)
+ED  - Ida den Hamer (FMT)
+TI  - Stochastic Automata for Concurrent and Fault Tolerant Systems
+AB  - During my 30-minute talk I am going to introduce you to my PHD work. The goal of my PHD was to deliver to engineers easy to use tools for analyzing their designs. Most of the work goes around defining Input/Output Stochastic Automata (IOSA), a modeling language for stochastic systems (continuous timed systems) which allows to model general distributed time events.\nThis language is compositional and is proved, under confluence conditions, to be weak deterministic and thus amenable to discrete event simulation. We will take a look at the definition of "weak determinism", and I will tell you about the difficulties we found in the process of proving that IOSA models are amenable to discrete event simulation. The semantics of IOSA stands on Nondeterministic Labeled Markov Processes (NLMP), which gives the model its rigorous mathematical basis.\nHence, many of the definitions and proves in my work stand on this formalism. On the last part of the talk I will show you my approach to defining a Repairable version of Fault Trees (RFT) in terms of IOSA. This model allows for complex repairs by means of Repair Boxes, and enables the use of general distributed failure and repair events on the leaves. The model has been shown to be weak deterministic and thus amenable to discrete event simulation. IOSA models can be analyzed by the FIG rare event simulation tool in an automatic manner.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-01-17, 15:45, Ravelijn 4237
+AU  - Jorryt Dijkstra (ING) + Kevin van der Vlist (ING)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Digital transformation of the ING bank
+AB  - We are Kevin and Jorryt and we both work for the ING bank as software engineers. We are the first UTwente trainees that are in the PDEng Maintenance track through ING.  We want to split the presentation in three segments:\n1. Introduction of ourselves and the technical challenges and ambitions of ING\n2.Model-driven engineering and (semi-)formalizations at ING\n3.The aim and content of our PDEng projects
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-01-24
+AU  - Lukas Miedema
+ED  - Yeray Barrios Fleitas (FMT)
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2019-01-10, 15:45, Ravelijn 2503
+AU  - Wytse Oortwijn
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Concurrency Verification with VerCors
+AB  - In this talk, I will give a short overview of the verification capabilities of the VerCors verifier. After that, I shall zoom in on two active projects in the context of VerCors: the verification of a parallel nested DFS algorithm, and the use of program abstractions in concurrency verification.
+LK  - https://vercors.ewi.utwente.nl
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-12-20, 15:45, Cubicus B101
+AU  - Rom Langerak (FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - Uppaal and tooth wear monitoring
+AB  - In this lightweight pre-holidays presentation I will talk about how my military career (some 30 years ago) has unexpectedly  resulted in a collaboration with the ACTA (Academic Centre for Dentistry Amsterdam). Monitoring and treatment protocols for tooth wear have been modeled and analyzed using UPPAAL. This is the start of a golden future for model based design in dentistry.
+ER  - 
