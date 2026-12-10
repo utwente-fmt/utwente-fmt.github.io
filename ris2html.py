@@ -21,11 +21,11 @@ def linkify(x):
 	return x
 
 template = '''<!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta http-equiv="Content-type" content="text/html; charset=utf-8">
     <title>FMT Colloquium ({0})</title>
-    <style type="text/css" media="screen">
+    <style media="screen">
       .header {{ text-align: center; }}
       .footer {{ text-align: right; font-style: italic; font-size: smaller; }}
       h1 {{ margin-top: -.9em; }}
@@ -100,7 +100,7 @@ while i < len(lines):
 
 today = datetime.today().strftime("%Y-%m-%d")
 nav = ''
-for key in sorted(data.keys()):
+for key in sorted(data.keys(), reverse=True):
 	nav += f' — <a href="{key}.html">{key}</a>'
 for key in data:
 	print(f'Y{key} has {len(data[key])} entries')

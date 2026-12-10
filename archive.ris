@@ -378,40 +378,44 @@ TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2024-04-18, 11:00, Ravelijn 4231
 TI  - ETAPS Conference Support System 1.1: Optimizing Stakeholder Experience
-AU  - [Group 23] Manya Narkar et al. (BSc TCS Design Project)
+AU  - Manya Narkar + Egor Krasnoperov + Harm Dreteler + Luna Peshkov + Robert-Jan Nijhuis + Stefan Simionescu (BSc TCS Design Project)
 A2  - Marieke Huisman (FMT)
 ED  - Marieke Huisman (FMT)
 AB  - The European joint conferences on Theory And Practice of Software (ETAPS) is a non-profit association that addresses the dissemination of information relating to the field of Computer Science. It is a confederation of four main committees: ESOP, FASE, FoSSaCS and TACAS, which cover topics related to software systems, such as compiler advancements, formal approaches to software engineering and security, among others. ETAPS conducts a main conference program that takes place annually, during which researchers submit and present their research in various sessions, as well as get an opportunity to interact with other researchers. A crucial part of this conference program is the organization of it. It is important for the chairs of each committee to be able to schedule these sessions, and for the steering chair to oversee and finalize the same whilst ensuring there are no conflicts. To facilitate various management aspects of this conference program, a conference management system was developed. Our project builds upon an existing web application - originally developed by a previous group - to introduce significant enhancements and address critical areas of improvement. Key contributions include: improving the UI to archive years, adding features such as csv imports and exports for different pages, best paper selection, filtering, swapping schedules, improving the yaml export and duplicate detection, fixing bugs, and automating various processes that current stakeholders were required to conduct manually. These improvements allow for stakeholders to gain a smoother, more efficient, and productive experience, in conducting the facilitation of academic collaboration.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/jhmGEaqD/
 ER  - 
 
 TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2024-04-18, 11:00, Ravelijn 4231
 TI  - ParityGames.io: GUI for Parity Game Research and Teaching
-AU  - Mikulas Vanousek, Niels van Duijl, et al. (BSc TCS Design Project)
+AU  - Mikuláš Vanoušek + Niels van Duijl + Hessel Stokman + Krystof Mitka + Thai Ha Bui + Yazan Mash'Al (BSc TCS Design Project)
 A2  - Tom van Dijk (FMT)
 ED  - Marieke Huisman (FMT)
 AB  - Do you ever draw a parity game example on a whiteboard?  You never have to do this again. ParityGames.io is a GUI that will meet your needs as a parity game researcher or educator. It allows you to import, create and modify parity game and their diagrams with ease. We provide quality-of-life features like undo & redo, automatic layout and locked vertex groups. For any parity game, with the press of a button, you can generate and see a trace of the steps a parity game solver took.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/4XMBs3wv/
 ER  - 
 
 TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2024-04-18, 11:00, Ravelijn 4231
 TI  - Improving the VSCode VerCors extension
-AU  - Denis Asenov et al. (BSc TCS Design Project)
+AU  - Denis Asenov + Bram Ottenschot + Jaron Lendering + Lucas Lalande + Pascal Bakker + Rick de Vries (BSc TCS Design Project)
 A2  - Pieter Bos (MSc CS)
 ED  - Marieke Huisman (FMT)
 AB  - The plugin adds standard IDE features like syntax highlighting and autocomplete to VSCode when using VerCors to verify files. It also graphically displays VerCors' output. We will give a demonstration of the system, showing said features and after that, we will discuss some of the design choices we had to make.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/y_UGLyuf/
 ER  - 
 
 TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2024-04-18, 11:00, Ravelijn 4231
 TI  - FMT: Teacher Assistant Database
-AU  - Mark Troicins et al. (BSc TCS Design Project)
+AU  - Mark Troicins + Arda Konça + Ervīn Zvirbulis + Marius Pană + Vladislav Mukhachev (BSc TCS Design Project)
 A2  - David Huistra (FMT)
 ED  - Marieke Huisman (FMT)
 AB  - At the University of Twente, the Teaching Assistants (TAs) play a significant role in the educational modules to assist the students’ understanding of topics covered within a module to improve the quality of education. To allow the process of involving such TAs within the education modules, Module Support and Module Coordinator officers follow and perform certain tasks; mainly the current workflow of the Module Support officers mainly follows the checking procedures of which students have achieved certain academic requirements or whether they need a work permit to become a TA and arranging job contracts for the eligible applicants. However, at the moment, determining the eligibility of students poses some concerns regarding efficiency, resilience and security manners from the perspective of the officers due to the usage of various Excel sheets. Multiple file versions, manual checking in a not fitting interface and lack of structure to the data could lead to errors and negative effects on productivity of officers. To prevent the task of manually checking information, a web application has been designed to improve structure, working experience and the pace of communication that needs to be held between the officers to arrange both the formalities of arranging eligibility of TA applicants and their job contracts.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/Qs7yA4gt/
 ER  - 
 
 TY  - ADVS
@@ -608,10 +612,11 @@ TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2024-11-05, 16:00, Ravelijn 2502
 TI  - FietsWay, the bicycle-routing APP
-AU  - [M11-G15] (BSc TCS Design Project)
+AU  - Quincy Alexander Lelasseux + Sara Michael Iyasu + Steven Fraters + Vlad-Andrei Alexe + Yousef Gouriye (BSc TCS Design Project)
 A2  - Arend Rensink (FMT)
 ED  - Arend Rensink (FMT)
 AB  - This project represents a collaborative effort between the Technical Computer Science faculty at theUniversity of Twente and the Formal Methods and Tools research group to develop a bicycle routing application for mobile devices. The application, designed to facilitate navigation across fietsknooppunten—hereafter referred to as junction points—aims to significantly improve user experience beyond what is currently available in existing applications. While existing apps offer basic navigation functions, they often fall short in accessibility, logical flow, or user experience, leaving substantial room for improvement. Driven by our vision for an ideal routing application, we seek to address these limitations with a user-focused and intuitive design. In this presentation, we will discuss: - The design process - Front-end and back-end architecture - Requirements analysis - External services - Key functionalities - Project planning and challenges - A live demonstration With this project, we aim to create a more user-friendly and reliable bicycle routing tool. Our collaboration highlights how practical computer science and formal methods can improve everyday applications, making navigation easier and more enjoyable for cyclists.
+LK  - https://bachelorshowcase-eemcs.apps.utwente.nl/view/JQrQaGgu/
 ER  - 
 
 TY  - ADVS

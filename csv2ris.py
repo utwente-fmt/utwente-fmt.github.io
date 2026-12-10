@@ -72,6 +72,9 @@ def produce_timestamp(y, d):
 		d = '0'+d
 	return f'{y}-{months[m]}-{d}'
 
+def normalise_m11(s):
+	return s.replace(', ', ' + ') + ' (BSc TCS Design Project)'
+
 with open('people.csv', 'r', encoding='utf-8') as people:
 	for line in people:
 		if line.startswith(' ') or line.startswith('-'):
@@ -167,22 +170,37 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 
 			# more one-time fixes
 			if title == 'Developing a web-based solution for the Time Registration system of the Batavierenrace':
-				author = 'Lieke Turenhout, Max Jeltes, Niels Kruk, Ruben de Koning, Sybe de Oude (BSc TCS Design Project)'.replace(', ', ' + ')
+				author = normalise_m11('Lieke Turenhout, Max Jeltes, Niels Kruk, Ruben de Koning, Sybe de Oude')
 				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/_xJccGq7/'
 			elif title == 'Team Fantasy':
-				author = 'Abdel Bel Makhfi, Tim van de Wetering, Timothy Runhaar, Tycho Dubbeling, Wouter v.d. Boer, Yifan Sun (BSc TCS Design Project)'.replace(', ', ' + ')
+				author = normalise_m11('Abdel Bel Makhfi, Tim van de Wetering, Timothy Runhaar, Tycho Dubbeling, Wouter v.d. Boer, Yifan Sun')
 				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/-EUsyNBx/'
 			elif title == 'RateMyTeacher(EduQR) - Measuring the quality of education':
-				author = 'Avgerinos Demosthenous, Christian Jerkovic, Gratsiela Lyutskanova, Jean Luis Clement, Mengmeng Li, Shuhang Tian (BSc TCS Design Project)'.replace(', ', ' + ')
+				author = normalise_m11('Avgerinos Demosthenous, Christian Jerkovic, Gratsiela Lyutskanova, Jean Luis Clement, Mengmeng Li, Shuhang Tian')
 				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/-EUsyNBx/'
 				dt = dt.replace('14:00', '14:30')
 			elif title == 'Royal Ties':
-				author = 'Brianna Drîngă, David Galati, Michiel van Huijstee, Radmehr Ghadiri, Sebastian Mihai (BSc TCS Design Project)'.replace(', ', ' + ')
+				author = normalise_m11('Brianna Drîngă, David Galati, Michiel van Huijstee, Radmehr Ghadiri, Sebastian Mihai')
 				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/hbTSR39h/'
 			elif title == 'THALES: Finding Information LLM Style':
-				author = 'Ujjwal Dodeja, Yancho Bozhilov, George Valtas, Alen Badrajan, Jose Gavalines Tello (BSc TCS Design Project)'.replace(', ', ' + ')
+				author = normalise_m11('Ujjwal Dodeja, Yancho Bozhilov, George Valtas, Alen Badrajan, Jose Gavalines Tello')
 				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/hbTSR39h/'
 				dt = dt.replace('14:30', '15:00')
+			elif title == 'ETAPS Conference Support System 1.1: Optimizing Stakeholder Experience':
+				author = normalise_m11('Manya Narkar, Egor Krasnoperov, Harm Dreteler, Luna Peshkov, Robert-Jan Nijhuis, Stefan Simionescu')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/jhmGEaqD/'
+			elif title == 'ParityGames.io: GUI for Parity Game Research and Teaching':
+				author = normalise_m11("Mikuláš Vanoušek, Niels van Duijl, Hessel Stokman, Krystof Mitka, Thai Ha Bui, Yazan Mash'Al")
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/4XMBs3wv/'
+			elif title == 'Improving the VSCode VerCors extension':
+				author = normalise_m11('Denis Asenov, Bram Ottenschot, Jaron Lendering, Lucas Lalande, Pascal Bakker, Rick de Vries')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/y_UGLyuf/'
+			elif title == 'FMT: Teacher Assistant Database':
+				author = normalise_m11('Mark Troicins, Arda Konça, Ervīn Zvirbulis, Marius Pană, Vladislav Mukhachev')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/Qs7yA4gt/'
+			elif title == 'FietsWay, the bicycle-routing APP':
+				author = normalise_m11('Quincy Alexander Lelasseux, Sara Michael Iyasu, Steven Fraters, Vlad-Andrei Alexe, Yousef Gouriye')
+				link = 'https://bachelorshowcase-eemcs.apps.utwente.nl/view/JQrQaGgu/'
 
 			abstract = normalise_abstract(row[10])
 			if abstract.find('This is joint work with Andrea Corradini, University of Pisa')>-1:
