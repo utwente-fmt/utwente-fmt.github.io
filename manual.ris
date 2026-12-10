@@ -178,6 +178,7 @@ A2  - Marieke Huisman (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - What specifications do deductive verifiers need?
 AB  - Deductive verifiers need a lot of annotations to prove the correctness of a program. These are typically written by the user, resulting in the infamous "specification bottleneck". Many techniques have been proposed over the years the reduce this burden but their impact on the overall verification process is still unclear. In this talk I'll discuss my most recent work that tries to clarify this by starting with the question "What specifications do we actually need?". I'll present a taxonomy that categorises specifications based on what they are used for. Moreover, I used this taxonomy to categorise specifications in a large data set of 11k+ program lines, based on KeY, Krakatoa, OpenJML, VerCors and Verifast examples . I'll present some of the conclusions based on this analysis. For example, some tools can accurately infer null check <code>(!= null)</code> specifications, but what is the impact on the overall verification process? And how important are quantifiers or exceptional postconditions?
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -405,6 +406,7 @@ A2  - Marieke Huisman (FMT)
 ED  - Bram Kohlen (FMT)
 TI  - Adding support for the Java ArrayList Class in VerCors
 AB  - I will talk about the project I have done with VerCors for my Capita Selecta course. I used VerCors to verify a dummy implementation of the Java class ArrayList.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -443,6 +445,7 @@ AU  - Ömer Şakar (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - Alpinist: an Annotation-Aware GPU Program Optimizer
 AB  - GPU programs are widely used in industry. To obtain the best performance, a typical development process involves the manual or semi-automatic application of optimizations prior to compiling the code. To avoid the introduction of errors, we can augment GPU programs with (pre- and postcondition-style) annotations to capture functional properties. However, keeping these annotations correct when optimizing GPU programs is labor-intensive and error-prone.\nIn this colloquium, I present Alpinist, an annotation-aware GPU program optimizer. It applies frequently-used GPU optimizations, but besides transforming code, it also transforms the annotations. We evaluate Alpinist, in combination with the VerCors program verifier, to automatically optimize a collection of verified programs and reverify them.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -678,6 +681,7 @@ AU  - Joël Ledelay (MSc CS)
 ED  - Stefano Nicoletti (FMT)
 TI  - Verification of a ReentrantLock using VerCors
 AB  - In a world where many critical systems rely on the correctness of software, it is insufficient to give an intuition on whether a piece of software should work or not. More robust measures are required in order to inspire confidence in the correctness of the program. This is where formal verification comes into play. VerCors is a formal verification tool which employs deductive verification to reason about concurrent software, proving properties related to data-race freedom, memory safety and functional correctness.\nIn this report, VerCors is used to verify functional correctness of a lock implementation which is a simplified version of Java 6’s ReentrantLock. This implementation has previously been verified using VerCors, though the specification has since become outdated, as newer versions of VerCors were released which changed the syntax and/or semantics of some constructs used in the specification.\nThis report aims to remedy this, by updating the specification to work with the newest version of VerCors, while staying as close as possible to the original specification. The annotated code is then analysed by VerCors to verify these properties.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -797,6 +801,7 @@ AU  - Bob Rubbens (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - JavaBIP meets VerCors: Towards the Safety of Concurrent Software Systems in Java
 AB  - "Verified JavaBIP" is a tool set for the verification of JavaBIP models. A JavaBIP model is a Java program where classes are considered as components, their behaviour described by finite state machine and synchronization annotations. While JavaBIP guarantees execution progresses according to the indicated state machines, it does not guarantee properties of the data exchanged between components. It also does not provide verification support to check whether the behaviour of the resulting concurrent program is as (safe as) expected. This paper addresses this by extending the JavaBIP engine with run-time verification support, and by extending the program verifier VerCors to verify JavaBIP models deductively. These two techniques complement each other: feedback from run-time verification allows quicker prototyping of contracts, and deductive verification can reduce the overhead of run-time verification. We demonstrate our approach on the "Solidity Casino" case study, known from the VerifyThis Collaborative Long Term Challenge.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -902,6 +907,7 @@ AU  - Nele Budde (MSc CS)
 ED  - Marijn Peppelman (FMT)
 TI  - Verification of Kahn's Topological Sort using VerCors
 AB  - Kahn's Topological Sort is a popular algorithm used for the topological sorting of directed acyclic graphs. A topological sort indicates that all nodes are arranged so that each node is sorted before its outgoing edges. While the correctness of the algorithm is well established, verifying its implementation can be challenging due to the complex data structures and control flow involved. This paper presents a formal verification of the correctness of Kahn's Topological Sort algorithm, using the VerCors verification tool and its own Prototypal Verification Language PVL. We provide a detailed algorithm specification and demonstrate how VerCors has been used to verify its correctness. In addition, we discuss the challenges and insights gained during the verification process.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -989,6 +995,7 @@ A2  - Marieke Huisman (FMT)
 ED  - Stefano Nicoletti (FMT)
 TI  - Analyzing the ICPP protocol for RTOS systems using VerCors
 AB  - In this paper, we will analyze the ICPP protocol for RTOS systems using VerCors. First, we show how the ICPP protocol works using related works. Using the specification of the protocol we implemented a simplified ICPP in Java and made annotations using the VerCors tool. Additionally in this paper, we check the validity of another paper claiming that an RTEMS implementation is not deadlock-free. Using our own implementation and VerCors annotations, we can conclude that we find the same results as the other paper where the RTEMS implementation is not deadlock-free.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -1029,6 +1036,7 @@ A2  - Marieke Huisman (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - From ‘State Space’ to ‘Space’, and Back
 AB  - Although I’ve been a member of the FMT group for several months now, I have not yet given a colloquium to introduce myself. Now the time has come! So I will talk a bit about my background, such as my university studies (incl. state space exploration) and my work at the European Space Agency (incl. coding for a real space mission). Then I’ll present my work here at FMT over the last months (involving VerCors and red-black-trees) and my plans for the rest of my PhD.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -1119,6 +1127,7 @@ A2  - Marieke Huisman (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - A Generic Approach to the Verification of the Permutation Property of Sequential and Parallel Swap-based Sorting Algorithms
 AB  - Sorting is one of the fundamental operations in computer science, and many sequential and parallel algorithms have been proposed in the literature. Swap-based sorting algorithms are one category of sorting algorithms where elements are swapped repeatedly to achieve the desired order. Since these algorithms are widely used in practice, their (functional) correctness, i.e., proving sortedness and permutation properties, is of utmost importance. However, proving the permutation property using automated program verifiers is much more challenging as the formal definition of this property involves existential quantifiers. In this talk, we show a generic pattern to verify the permutation property for any sequential and parallel swap-based sorting algorithm automatically. To demonstrate our approach, we use VerCors, a verification tool based on separation logic for concurrent and parallel programs, to verify the permutation property of bubble sort, selection sort, insertion sort, parallel odd-even transposition sort, quick sort, two in-place merge sorts and TimSort for any arbitrary size of input.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS

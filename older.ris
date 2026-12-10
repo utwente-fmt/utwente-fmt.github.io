@@ -8,3 +8,343 @@ AB  - Twenty years ago, my first paper was published. Ten years ago, I defended 
 L1  - https://grammarware.net/slides/2020/10x10.pdf
 L2  - https://recordings.reu1.blindsidenetworks.com/utwente/c92f9ad058c16d4127faa69dfdaed485b8e901d8-1600953132098/capture/
 ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-09-17, 15:45, Zilverling 4070
+AU  - Christina Kolb (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Background and Attack-Defence-Fault Trees
+AB  - In this talk, I present my scientific background as mathematician and my current work topic as a postdoc at the FMT group. The journey will go, among others, to Paderborn (Germany), where I worked as a PhD on “Competitive Routing in Hybrid Communication Networks with Holes“. I present the high level idea about this beautiful and complex PhD thesis topic. In addition, I present first ideas on my current research for the CAESAR project: “Attack-Defence-Fault-Trees”.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-09-10, 15:45, Ravelijn 2231
+AU  - Petra van den Bos (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Coverage and Games in Model-Based Testing
+AB  - As I recently had my PhD thesis printed and will have my defense next month, I will tell you about my thesis. First, I'll explain the pictures of my thesis cover. After that, I'll tell you in more detail about the contents of my thesis. It's about model-based testing: generating test cases from a specification model. In my case the model is a labeled transitions system, and I generate a finite set of test cases that cover all parts of the model. I take several approaches: (1) generating a complete (up to some bound) set of test cases, (2) generating test cases for labeled transition systems with data and constraints, and (3) a game-based approach for generating test cases that reach certain states.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-09-03, 15:45, Online
+AU  - Sebastiaan de Boer
+A2  - Marieke Huisman (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Larva verification of the simulation program The One
+AB  - Computer simulations offer a wide range of benefits, provided the simulation model is properly implemented. To check the Ad-Hoc network simulation program 'The One' for implementation errors, the program is checked using Larva. The simulation program The One is quite extensive, which is why at first only the implementation of a variant of Dijkstra's algorithm is checked. The Dijkstra algorithm is known as the shortest route problem. In the variant, not the distance but the time required is taken as a criterion.\nLarva is a runtime monitoring tool for Java applications using AspectJ compiler. A model to check properties is prepared with states, events and transitions. Input for the simulation program is selected such that implementation errors should appear. It was found that in the present implementation negative path weights in a network are not handled correctly. With this flaw the simulation results can be manipulated and as such a security vulnerability exists. It is recommended to fix this error by warning the user when this scenario occurs. Further research can be done for the other parts of the simulation program.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-08-05, 15:45, Online
+AU  - Tim Kemp (MSc CS Final Project)
+A2  - Hajo Broersma (FMT) + Marc Uetz (MOR) + Tom van Dijk (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - An algorithmic approach to a conjecture of Chvátal on toughness and hamiltonicity of graphs
+AB  - The main motivation for this project is to find a nonhamiltonian graph with toughness at least 9 over 4. This would improve the lower bound on t₀ in the following conjecture by Chvátal:  there exists a real number t₀ such that every t₀-tough graph is hamiltonian.\nIn contrast to the purely graph theoretical approach that has previously been applied to this open problem, our approach is mainly algorithmic.\nWe apply a known construction to construct a tough nonhamiltonian graph G, based on a smaller graph H, on all possible nonisomorphic graphs up to a certain number of vertices.\nWe also design and implement an evolutionary algorithm, with the same aim to generate suitable graphs to construct nonhamiltonian graphs with a high toughness.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-07-20, 15:00, Online
+AU  - Tim Kemp (MSc CS Capita Selecta)
+A2  - Rom Langerak (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Capita selecta on the language inclusion of timed automata
+AB  - Timed automata are used for modelling real-time systems. In order to check whether an implementation satisfies a specification, both the implementation and the specification could be modelled as two separate timed automata. The verification of the system can then be reduced to the decision problem whether the language of one automaton is contained in the language of another automaton. This problem is proven to be undecidable. For the course Capita Selecta, I surveyed research on this problem and looked at different approaches to overcome this undecidability both in theory and in practice.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-06-25, 15:45, Online
+AU  - Nander Voortman (MSc CS)
+A2  - Tom van Dijk (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Translating Linear Temporal Logic (LTL) to Non-Deterministic and Deterministic Automata
+AB  - Linear Temporal Logic is a widely-used, and widely-taught, language, used to specify properties of Reactive Systems. For the course Capita Selecta, I looked into multiple methods to translate Linear Temporal Logic to Omega-Automata; automata that accept (or reject) infinite words. These Omega-Automata can be either non-deterministic or deterministic. In this presentation I will explain the intuitions behind some of these methods, with specific attention to the determinization of Limit-Deterministic Automata.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-06-18, 15:45, Online
+AU  - Lars van den Haak
+A2  - Anton Wijs (TU/e) + Mark van den Brand (TU/e) + Marieke Huisman (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - What problems do developers encounter during GPGPU programming and how can these be mitigated?
+AB  - In this work we look at what kind of problems programmers encounter whilst GPGPU programming in OpenCL and CUDA, the predominant languages. We gather problems from Stack Overflow and categorize them with card sorting. We find that problems related to memory, synchronization of threads and threads in general are important categories of these problems. Likewise, the performance of the programs is an important topic for most GPGPU developers. Next we look at the fields of programming languages and (verification) tools in industry and research, to see how the problems we discovered are addressed.\nFor programming languages it is often a trade-off between performance (control) and correctness. We think that for some simpler problems related to thread configuration and memory transferring, this trade-off is worth it.\nIn the verification area, there are a lot of tools addressing the problems of data races, other memory problems and barrier divergence. Other useful tools help programmers with performance and optimization questions. Lastly, there exists some tools for a complete verification of GPU programs. Concluding, we think programming languages can help avoiding bugs in some areas, but (verification) tools are still needed for problems related to memory bugs and performance insights.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-06-11, 15:45, Online
+AU  - Ömer Şakar (FMT)
+A2  - Marieke Huisman (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Extending Support for Axiomatic Data Types in VerCors
+AB  - As this is my first colloquium, I will start with a brief introduction of myself. Next, I will present a part of my Master’s thesis on extending support for axiomatic data types in VerCors. Specifically, I will show a small example of an axiomatic data type, explain how SMT solvers use axiomatic data types and how the tool Axiom Profiler (developed at ETH Zürich) can be used to help with developing and debugging axiomatic data types.
+LK  - https://vercors.ewi.utwente.nl
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-06-04, 15:45, Online
+AU  - Faizan Ahmed (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Sharing my research background and experience in using online educational tools at UTwente
+AB  - I will tell you about my background, education, and research. I will share my experience with online education (for huge groups), including my views on different tools used at UT for online education. There will be an introduction to my research that comprise mostly of mathematical optimization with a flavor of (applied) machine learning.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-05-28, 15:45, Online
+AU  - Jaco van de Pol (Aarhus University + FMT) + Magnus Madsen (Aarhus University)
+ED  - Mohsen Safari (FMT)
+TI  - A Polymorphic Type and Effect System with Boolean Unification
+AB  - We present a simple, practical, and expressive type and effect system based on Boolean constraints. The effect system extends the Hindley-Milner type system, supports parametric polymorphism, and preserves principal types modulo Boolean equivalence. We show how to support type inference by extending Algorithm W with Boolean unification based on the successive variable elimination algorithm.\nWe implement the type and effect system in the Flix programming language. We perform an in-depth evaluation on the impact of Boolean unification on type inference time and end-to-end compilation time. While the computational complexity of Boolean unification is NP-hard, the experimental results demonstrate that it works well in practice. We find that the impact on type inference time is on average a 1.4x slowdown and the overall impact on end-to-end compilation time is a 1.1x slowdown.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-05-14, 15:45, Online
+AU  - Patrick Thijssen
+A2  - Arend Rensink (FMT) + Luís Ferreira Pires (SCS)
+ED  - Mohsen Safari (FMT)
+TI  - OCL constraints in GROOVE
+AB  - With OCL it is possible to add textual constraints to a UML class diagram, for example it is possible to restrict the age of a person to be larger than 18. GROOVE is a model checker based on graph theory, currently the only way to create a constraint is by creating the graph by hand, which is quite troublesome for more complex constraints. In my master thesis I look into the translation from OCL to nested graph constraints and implement this translation in GROOVE. This talk will be about my results so far, that includes both the translation and implementation part.
+LK  - https://groove.cs.utwente.nl
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-05-07, 15:45, Online
+AU  - Jan van den Berg + Anh Tuan Nguyen + Karlijn Wiggers (BSc CreaTe)
+A2  - Mariëlle Stoelinga (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - A shared presentation about their projects
+AB  - Nowadays, we use more and more technologies. These technologies all come with certain risks and to analyse these, complicated risk models are often used. The fault tree is an important example of such a risk model and shows the reliability of a system. Since these models are fairly technical, they are not understandable for everyone. This can lead to miscommunication, in engineering projects, but also in day-to-day situations, which can result in riskful situations. To avoid faulty communication, risk models can be made to be more understandable with visualizations or physicalizations. By using interactive visual clues, the explanation of technical models can be improved in such a way that they are also accessible for non-experts.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-04-30, 15:45, Online
+AU  - Rom Langerak (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Modelling Diagnostic Strategies to Manage Toxic Adverse-Events following Cancer Immunotherapy
+AB  - Although immunotherapy (IMT) has provided significant survival benefits in lung cancer patients, approximately 10% of patients experience (serious) adverse events (irAEs), which are mostly auto-immune related. Early detection of adverse events will prevent irAEs to progress to severe stages, and routine testing for irAEs therefor has become common practice. The occurrence of false-positive and false-negative test outcomes is strongly dependent on the test performance, test frequency, and the probability an irAE may occur. This study explores the UPPAAL modelling environment to evaluate the impact of test accuracy on the probability of patients entering palliative care.\nAn UPPAAL model was constructed based on real-world data and expert consultation. A sensitivity analysis using the proposed UPPAAL model was performed to evaluate the effect of changes in test accuracy on the probability of patients transitioning to palliative care within 11 IMT cycles.\nThe sensitivity analysis showed that the specificity of laboratory tests for routine monitoring has a strong effect on the probability of patients transitioning to palliative care.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-04-16, 15:45, Online
+AU  - Manuel Wackerle + Tom Grooters + Jakub Mysliwiec + Thomas Stouten (BSc TCS Design Project)
+ED  - Mohsen Safari (FMT)
+TI  - Games for teaching and learning strategies
+AB  - UnlockED is a web application for a serious educational game. It aims to be a useful and flexible tool for teachers to encourage student engagement and in the classroom and teach concepts in a fun way. Players are presented with a set of exercises they need to solve to win a game. The real-time progress of all teams is displayed on a common view to spark competitive behaviour. We demo this during the presentation.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-04-16, 16:05, Online
+AU  - Joanne Spijker + Daan Middelkoop + Jelle Meijer + Leo Heyns + Jotte Sonneveld (BSc TCS Design Project)
+ED  - Mohsen Safari (FMT)
+TI  - RoamBot-er: Algorithm coding for prospective students
+AB  - The RoamBot-er application is an engaging way to teach prospective students the principles of algorithms during the workshop of the Open Days. Via drag-and-drop coding decision trees are built, which control a tank in an arena. The goal of the game is to win a deathmatch versus the other tank, the goal of the application is to provide challenge for a range of high school grades and the goal of the workshop is for participants to have a low threshold to ask any questions to the Open Days students.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-04-16, 16:25, Online
+AU  - Lichen Xia + Mei Lan Schrama + Yanzhe Li + Ye Yuan (BSc TCS Design Project)
+ED  - Mohsen Safari (FMT)
+TI  - Design project Module+
+AB  - In this presentation, we will introduce the problems we want to solve with this project, the main features and development process of our product. Then we will have a demo to show how the product looks and works. Finally, we will talk about out feature plans.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-04-09, 15:45, Online
+AU  - Alexander Haas + Arthur Rump + Cas Sievers + Jarik Karsten + Rens Leendert zand (BSc TCS Design Project)
+A2  - Ansgar Fehnker (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - The Atelier Project
+AB  - For our design project, we were asked to help design and implement an online platform that will facilitate programming education in the future. This platform is called Atelier. Our task was to make a mobile version of the Atelier website for use by TAs and teachers during programming tutorials. On Thursday the 9th of April, we will present the results of our work to the chair of the Formal Methods and Tools group. We will explain which contributions we have made to the Atelier project, and we will describe what our design process looked like.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-04-09, 16:05, Online
+AU  - Niels Benen + Joël Ledelay + Abe Winters + Niklas Lupkes + Tianyu Mo (BSc TCS Design Project)
+A2  - Rom Langerak (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Exam Scheduling Manager: S.T.R.E.S.S.
+AB  - The aim of this project is to solve the problems that arise with the division of students. A tool, which is integrated into Canvas, was designed that allows exams for large groups of students to be more manageable. A teacher can create exams, and distribute students across rooms. Following this, the respective student can view this information in the dedicated section within the Canvas course page. This way students have a central location where their exam information is being posted. At the exam, students scan their student card upon entering the exam hall. This immediately gives feedback whether the student is in the right location and marks the presence of the student. If the student is unknown to the system, the teacher or supervisor will be able to manually add them on the spot. This allows the monitoring of student attendance in real time, and removes the need for several supervisors to walk around the room and check the attendance manually.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-04-09, 16:25, Online
+AU  - Till Pinke + Robert Banu + Gibson Vredeveld + Stan Peters (BSc TCS Design Project)
+A2  - Yeray Barrios Fleitas (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Mindhash LiDAR Visualizer
+AB  - The presentation will give a short explanation of the proposed project by Mindhash to implement an attractive and innovative way to display LiDAR point clouds. Following this, an in-depth conversation centered around user requirements will be had, expanding on topics such as planning and implementation. Some of the problems encountered will be mentioned and how the team overcame them. The presentation will also highlight changes performed after the team received feedback from the client and other stakeholders. Furthermore, possible extensions and improvement to the project will be referenced together with reasons to why they were not implemented. The presentation will include a Demo and a Q&A section.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-03-26, 15:30, Online
+AU  - Carlos Budde (FMT)
+A3  - Mariëlle Stoelinga (FMT) + Raúl Monti (FMT) + Marco Biagi + Pedro D'Argenio
+ED  - Mohsen Safari (FMT)
+TI  - Rare event simulation for non-Markovian repairable (and dynamic) fault trees
+AB  - In this talk I'll continue where Raúl left in his colloquium: how to  use IOSA as formal semantics for Fault Trees, to implement FT analysis via Monte Carlo simulation. I'll also present a method that exploits these FT-derived IOSA to deploy rare event simulation "automatically," i.e. without further user input other than the model and property query. Everything is implemented in a tool chain that I'll (try to) briefly demo. This is a recent contribution to TACAS by Mariëlle, Raúl, Marco Biagi, Pedro D'Argenio, and the hardware guy; I include the abstract of that paper below.\nDynamic fault trees (DFT) are widely adopted in industry to assess the dependability of safety-critical equipment. Since many systems are too large to be studied numerically, DFTs dependability is often analysed using Monte Carlo simulation. A bottleneck here is that many simulation samples are required in the case of rare events, e.g. in highly reliable systems where components fail seldomly. Rare event simulation (RES) provides techniques to reduce the number of  samples in the case of rare events.\nWe present a RES technique based on importance splitting, to study failures in highly reliable DFTs. Whereas RES usually requires meta-information from an expert By cleverly exploiting the fault tree structure we extract the so-called importance function. We handle DFTs with Markovian and non-Markovian failure and repair distributions — for which no numerical methods exist — and show the efficiency of our approach on several case studies.
+L3  - https://doi.org/10.1007/978-3-030-45190-5_26
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-03-12, 15:45, Ravelijn 4336
+AU  - Peter Lammich (University of Manchester)
+ED  - Mohsen Safari (FMT)
+TI  - Isabelle-LLVM: Generating Verified LLVM from Isabelle/HOL
+AB  - We present a framework to generate verified LLVM programs from Isabelle/HOL. It is based on a code generator that generates LLVM text from a simplified fragment of LLVM, shallowly embedded into Isabelle/HOL. On top, we have developed a separation logic, a verification condition generator, and an LLVM backend to the Isabelle Refinement Framework.\nAs case studies, we have produced verified LLVM implementations of the hybrid sorting algorithm Introsort and its extension Pdqsort, whose efficiency is on par with the unverified state-of-the-art implementations from The GNU C++ standard library and the Boost C++ Libraries.\nThe trusted code base of our approach is the shallow embedding of the LLVM fragment and the code generator, which is a pretty printer combined with some straightforward compilation steps.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-03-05, 15:45, Hal B 2A
+AU  - Raúl Monti (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Stochastic Automata for Fault Tolerant Concurrent Systems
+AB  - Automata modeling gives a rigorous mathematical structure to the
+invaluable analysis of highly dependable systems. Being able to represent probabilistic election is a desired modeling feature since most real life models include some kind of probabilistic behavior. Much of this behavior happens on the continuous domain, when modeling for physical measures such as time, temperature, energy, etc. Complex systems that present such behaviour are usually impossible to analyze by Model Checking techniques given the state space explosion. Other techniques, such as simulation (also known as Statistical Model Checking), become an alternative, given that they avoid the construction of the full state space. No real simulation can be taken over a non-deterministic model as it is. Non-determinism has to be resolved.\nIn this talk I will introduce you to Input/Output Stochastic Automata (IOSA) [1], a restriction of Stochastic Automata with input and output transitions. IOSA models are compositional, are fully deterministic in absence of urgent actions and also when urgent actions are proved to be confluent. For an application scenario we will see how we can give a general model for Fault Trees with repair boxes that allow for general continuous failure and repair distributions in their leaves. 
+I plan to set the grounds for a future colloquium talk from Carlos Budde  on the actual case studies on Repairable Fault Trees  using IOSA along and Rare Event Simulation with the tool FIG [2].
+LK  - https://git.cs.famaf.unc.edu.ar/raulmonti/monti-phd-iosa/blob/master/main.pdf
+L3  - https://arxiv.org/abs/1910.11672
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-03-05, 10:00, Zilverling 4070
+AU  - Hünkar Tunç
+ED  - Ida den Hamer (FMT)
+TI  - Explaining Safety Failures in NetKAT
+AB  - This work introduces a concept of explanations with respect to the violation of safe behaviours within software defined networks expressible in NetKAT network programming language. NetKAT is based on a well-studied mathematical structure, namely, Kleene Algebra with Tests (KAT). In our setting, a safe behaviour is characterised by a NetKAT program which does not enable forwarding packets from an ingress to any undesirable egress. We exploit a rewriting logic based approach in the Maude system, and implement a tool that, whenever provided with a NetKAT program describing the behaviour of the network, automatically identifies all undesired behaviours leading to the undesirable egresses. The specification behind the tool is terminating and confluent, thus it evaluates to a unique result explaining the safety violations in NetKAT programs.  Competitive Routing in Hybrid Communication Networks
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-02-27, 15:45, Hal B 2F
+AU  - Jochem Harmes (MSc CS)
+A2  - Mariëlle Stoelinga (FMT) + Tom van Dijk (FMT) + Erik Tews (SCS) + Jurgen Deege
+ED  - Mohsen Safari (FMT)
+TI  - A threat model analysis of audio recording on mobile health care applications
+AB  - Mobile devices getting used more and more in the medical field. They help physicians access patient data more easily, without the need for a desktop or computer on wheels (COW). As patient data is privacy sensitive, the security of mobile apps and their backends has a top priority. During this presentation, I will discuss the progress of my thesis: a threat model analysis of an audio recording feature on mobile devices. Chipsoft, the biggest provider of electronic medical records software in the Netherlands, wants to know if recording audio can be done safely in their medical specialist app. I will show multiple threat model analysis methods that help to identify and prioritize threats. I will also show how these methods can be applied and when to use them.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-02-24, 10:30, Zilverling 4070
+AU  - Christina Kolb
+ED  - Ida den Hamer (FMT)
+TI  - Competitive Routing in Hybrid Communication Networks
+AB  - Routing is a challenging problem for wireless ad hoc networks, especially when the nodes are mobile and spread so widely that in most cases multiple hops are needed to route a message from one node to another. In fact, it is known that any online routing protocol has a poor performance in the worst case, in a sense that there is a distribution of nodes resulting in bad routing paths for that protocol, even if the nodes know their geographic positions and the geographic position of the destination of a message is known. The reason for that is that radio holes in the ad hoc network may require messages to take long detours in order to get to a destination, which are hard to find in an online fashion.\nIn this talk, we present the hybrid communication model, where we assume that the wireless ad hoc network can make limited use of long-range links provided by a global communication infrastructure like a cellular infrastructure or a satellite in order to compute an abstraction of the wireless ad hoc network that allows the messages to be sent along near-shortest paths in the ad hoc network. We present distributed algorithms that compute an abstraction of the ad hoc network in O (log² n) time using long-range links, which results in c-competitive routing paths between any two nodes of the ad hoc network for some constant c.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-02-24, 14:00, Zilverling 4070
+AU  - Ana-Lucia Varbanescu
+ED  - A. van Willigen
+TI  - Performance Engineering: Towards Zero-waste Computing
+AB  - R“Computation” has become a massive part of our daily lives; even more so, in science, a lot of experiments and analysis rely on massive computation. Under the assumption that computation is cheap, and time-to-result is the only relevant metric for all of us, we currently use computational resources at record-low efficiency. In this talk, I argue this approach is an unacceptable waste of computing resources. I further introduce _performance engineering_ as a research field whose core mission statement is to develop methods and techniques to facilitate zero-waste computing. I will present the fundamental research questions of the field, and the types of tools and solutions we use to reduce waste in computing. By means of a couple of case-studies, I will also demonstrate performance engineering at work, proving how efficiency and time-to-result can be happily married.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-02-20, 15:45, Hal B 2D
+AU  - Bob Rubbens (MSc CS)
+A2  - Marieke Huisman (FMT) + Sophie Lathouwers (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Improving VerCors support for Java 7
+AB  - MVerCors can reason about a subset of Java 7 and 8. However, real-world industrial programs often use a bigger subset of features of Java than VerCors currently supports. Namely, exceptions and inheritance are two major features that are prevalent in most "serious" Java programs. In my master thesis I look into the theory needed to reason about exceptions and inheritance, and also have a stab at implementing support for them in VerCors.
+LK  - https://vercors.ewi.utwente.nl
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-02-13, 15:45, Zilverling 4070
+AU  - Ansgar Fehnker (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Programming Sports - Making Students jump through Hoops
+AB  - This talk will present a format for assessing and fostering programming skills in an introductory course, called Programming Sports Day. It is a one-day workshop that takes the students through several disciplines, from ideation and design, through implementation, code review. It stresses both the team aspect of programming, as well as the creative and design aspect, in a playful and competitive setting. The talk will present the outcome and lessons learned from organising this event for the past three years. If time permits I will also take the time to touch on the topic of how much software engineering students that are not computer scientists or software engineers should know, to what depth, and in which form.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-02-06, 15:45, Zilverling 4070
+AU  - Djurre van der Wal (FMT)
+A2  - Mariëlle Stoelinga (FMT) + Arend Rensink (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Lessons Learned from Testing a Point System for Forty Hours
+AB  - In the railway domain, there is an interest in testing field elements such as points automatically. Field elements have too many states to be tested exhaustively, however, and test execution takes too much time for classical random (model-based) testing to give significant results. In my talk, I will show my proof-of-concept test environment for a Point simulator, and explain what is needed for adoption by industry.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-01-30, 15:45, Hal B 2D
+AU  - Marijn Peppelman (MSc CS)
+A2  - Mariëlle Stoelinga (FMT) + Carlos Budde (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Encoding failure probability dependencies in Bayesian Networks
+AB  - Fault Trees are a tried and tested method of describing and calculating the overall failure of a system in terms of the failures of its components. However, Fault Tree Analysis assumes that the failure probabilities of component failures are statistically independent. This is not always true in practice, where the failure of one component could accelerate the failure of others. This project explores the potential of using Bayesian Networks as a method of encoding such a dependence on the component level.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-01-23, 15:45, Hal B 2D
+AU  - Benjamin Parbst + Thomas Rasmussen
+A2  - Tom van Dijk (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Benefits of Serverless Architecture with React JS
+AB  - Serverless has been increasingly popular over the past decade and the same goes for the react framework. The benefits of these technologies have been covered in related research, however the combination of these two technologies compared to alternatives have not. This research presents the two technologies, how they compare and what quality attributes they achieve in combination. Furthermore, in which contexts and use cases are these technologies beneficial and in which are they not.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-01-16, 15:45, Hal B 2D
+AU  - Mariëlle Stoelinga (FMT)
+ED  - Mohsen Safari (FMT)
+TI  - Tester versus Bug: A Generic Framework for Model-Based Testing via Games
+AB  - Testing is naturally seen as an optimization problem, where the tester tries to maximize the impact of the test process at a minimum amount of resources. Typically, one aims to derive a test suite that visits as many states as possible, or reaches a certain set of goal states, or explores a given scenario or test purpose. The problem in finding such test suites is that the outputs generated by the system-under-test are not under the control of the tester. Hence, the tester may try to reach a certain state, but the SUT may provide outputs such that this state is never visited. Similarly, a tester may try to maximize the number of states visited, while the SUT keeps the system in a very small corner of state space.\nTo analyse this situation, various authors have proposed 2-player games to model the interaction between the tester and the SUT: the tester chooses the inputs of the system, while the SUT chooses the system outputs. The goal for the tester in this game is given by a certain objective, such as reaching a set of goal states, maximizing coverage, following a given scenario or test purpose, while the SUT tries to prevent the tester from reaching this objective. Then, game theoretic algorithms have been deployed to synthesize, in all states where the testing can win,  a winning strategy in this game.\nIn this talk, I take the relation between testing and games a step further, showing that games and testing correspond at three levels, namely that requirements are game arenas; that test cases are game strategies, and that conformance is game refinement.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-01-09, 14:00, Zilverling 4070
+AU  - Ernst Moritz Hahn
+ED  - Ida den Hamer (FMT)
+TI  - Contributions to Stochastic Model Checking
+AB  - Many systems of the real world - network systems, robotics applications, as well as biological models - can only be described faithfully when taking their probabilistic nature into account. Stochastic model checking then targets at automatically deriving properties of such systems - such as the average throughput of packages, the probability that a robot can fulfill its tasks, the expected number of molecules of a given species at a given point of time etc.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-01-08, 10:30, Zilverling 4070
+AU  - Lukas Armborst
+ED  - Ida den Hamer (FMT)
+TI  - A Unifying Formalism for PDR-based Software Verification
+AB  - The algorithm Property Directed Reachability (PDR) has proven highly successful in hardware model checking. Therefore, it is no surprise that many researchers try to apply it to software model checking as well.\nSome of them have modified the algorithm to better fit the use-case of program verification. This has lead to a diversity of approaches which are hard to compare. Not only do they differ in the conceptual modifications they proposed, but also in their formalization as well as their implementation.\nThe latter makes it hard to evaluate the impact of their contribution, which is hidden within the performance differences caused by using different parsers, solvers, et cetera.\nIn my Master's thesis, I proposed a unifying formal framework, which can be configured via a few parameters to model the different approaches. This makes the different ideas more comparable and highlights how they can be combined into entirely new approaches.\nIn this talk, I will give an introduction into the PDR algorithm, into a few derived software verification algorithms and sketch how they can be unified.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2020-01-09, 15:45, Hal B 2D
+AU  - Bram Kamies (MSc CS Final Project)
+ED  - Mohsen Safari (FMT)
+TI  - Composing State Space Exploration Algorithms
+AB  - This is my master thesis progress presentation. The project concerns state space exploration and implementations of algorithms to carry out exploration of state spaces. The goal is to formulate state space exploration algorithms as a composition of building blocks which can be reorganised and configured by the user. From this we can enable state space exploration of a given state space through a wide variety of algorithms and let users fine tune search parameters. This also enables modification of existing algorithms without having to hand-craft the logic for each change, resulting in rapid prototyping. In the presentation I describe the framework built to support this paradigm. I conclude with the roadmap of the project and the remaining work.
+ER  - 

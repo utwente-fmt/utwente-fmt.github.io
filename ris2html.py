@@ -19,6 +19,8 @@ def name_this_uri(x, simple=False):
 		return f'<a href="{x}">FMT page</a>'
 	if x.startswith('https://doi.org/'):
 		return f'<a href="{x}">DOI {x.split('/')[-2]}/{x.split('/')[-1]}</a>'
+	if x.startswith('https://arxiv.org/abs/1910.11672'):
+		return f'<a href="{x}">DOI 10.48550/arXiv.{x.split('/')[-1]}</a>'
 	if x.startswith('https://purl.utwente.nl/essays/'):
 		return f'<a href="{x}">ESSAY №{x.split('/')[-1]}</a>'
 	if x.startswith('https://bachelorshowcase-eemcs.apps.utwente.nl/'):
