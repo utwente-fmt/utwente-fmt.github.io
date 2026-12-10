@@ -190,7 +190,7 @@ AU  - Till Pinke + Robert Banu + Gibson Vredeveld + Stan Peters (BSc TCS Design 
 A2  - Yeray Barrios Fleitas (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - Mindhash LiDAR Visualizer
-AB  - The presentation will give a short explanation of the proposed project by Mindhash to implement an attractive and innovative way to display LiDAR point clouds. Following this, an in-depth conversation centered around user requirements will be had, expanding on topics such as planning and implementation. Some of the problems encountered will be mentioned and how the team overcame them. The presentation will also highlight changes performed after the team received feedback from the client and other stakeholders. Furthermore, possible extensions and improvement to the project will be referenced together with reasons to why they were not implemented. The presentation will include a Demo and a Q&A section.
+AB  - The presentation will give a short explanation of the proposed project by Mindhash to implement an attractive and innovative way to display LiDAR point clouds. Following this, an in-depth conversation centered around user requirements will be had, expanding on topics such as planning and implementation. Some of the problems encountered will be mentioned and how the team overcame them. The presentation will also highlight changes performed after the team received feedback from the client and other stakeholders. Furthermore, possible extensions and improvement to the project will be referenced together with reasons to why they were not implemented. The presentation will include a Demo and a Q and A section.
 ER  - 
 
 TY  - ADVS
@@ -211,6 +211,7 @@ AU  - Peter Lammich (University of Manchester)
 ED  - Mohsen Safari (FMT)
 TI  - Isabelle-LLVM: Generating Verified LLVM from Isabelle/HOL
 AB  - We present a framework to generate verified LLVM programs from Isabelle/HOL. It is based on a code generator that generates LLVM text from a simplified fragment of LLVM, shallowly embedded into Isabelle/HOL. On top, we have developed a separation logic, a verification condition generator, and an LLVM backend to the Isabelle Refinement Framework.\nAs case studies, we have produced verified LLVM implementations of the hybrid sorting algorithm Introsort and its extension Pdqsort, whose efficiency is on par with the unverified state-of-the-art implementations from The GNU C++ standard library and the Boost C++ Libraries.\nThe trusted code base of our approach is the shallow embedding of the LLVM fragment and the code generator, which is a pretty printer combined with some straightforward compilation steps.
+LK  - https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -381,7 +382,7 @@ DA  - 2019-03-28, 15:45, Ravelijn 2503
 AU  - Hans van der Laan
 ED  - Yeray Barrios Fleitas (FMT)
 TI  - Graph visualization: Tools, Tips & Tricks of Trade
-AB  - Always wanted to visualize bigger & better? Doesn’t DOT cut it anymore? In this presentation, I will introduce you in a pragmatic way to the domain of Graph Visualization. Together we will go through the most used data formats you could make your tool export to, show you some new visualization tools for your research and we’ll look at a few nice visualizations I made during my work.
+AB  - Always wanted to visualize bigger and better? Doesn’t DOT cut it anymore? In this presentation, I will introduce you in a pragmatic way to the domain of Graph Visualization. Together we will go through the most used data formats you could make your tool export to, show you some new visualization tools for your research and we’ll look at a few nice visualizations I made during my work.
 ER  - 
 
 TY  - ADVS
@@ -581,4 +582,252 @@ AU  - Rom Langerak (FMT)
 ED  - Vincent Bloemen (FMT)
 TI  - Uppaal and tooth wear monitoring
 AB  - In this lightweight pre-holidays presentation I will talk about how my military career (some 30 years ago) has unexpectedly  resulted in a collaboration with the ACTA (Academic Centre for Dentistry Amsterdam). Monitoring and treatment protocols for tooth wear have been modeled and analyzed using UPPAAL. This is the start of a golden future for model based design in dentistry.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-12-13, 15:45, Cubicus B101
+AU  - Freark van der Berg (FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - Model checking LLVM IR in the context of relaxed memory models
+AB  - During this week's colloquium I aim to introduce you into the world of model checking software in the context of relaxed memory models. I will describe the problem and how model checkers can be used to mitigate this. Existing solutions have limitations that I want to overcome with my work. A comparison is made between the tools and I will describe what I want to do to tackle the problem.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-12-05, 15:45, Cubicus B101
+AU  - Sebastiaan Joosten
+ED  - Vincent Bloemen (FMT)
+TI  - Static verification in a verified environment: vcg in Isabelle
+AB  - I will present work by Peter Lammich from TUM, and explain some of the difficulties in extending it to a concurrent setting.
+LK  - https://isabelle.in.tum.de
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-11-29, 15:45, Cubicus B101
+AU  - Yeray Barrios Fleitas (FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - Designing an aligned course in computer science
+AB  - Colloquiums are a good opportunity to let others know and learn from each other's work. In this first occasion, I will dedicate a small part of the time to tell you about myself, my professional career so far and how my skills and knowledge may connect with you and the FMT group. The rest of the talk will be focused on talking about the current state (even early) of my doctoral research. It revolves around the importance of constructive alignment in the design of courses, specifically in computer science (CS). If learning activities are explicitly aligned with learning outcomes, students can build their own knowledge (Biggs and Tang, 2007). Therefore, to design an aligned course it is necessary to observe the design from the three points of view, the learning objectives, the learning activities and the assessment tasks. This latter represents a big challenge in CS since many of the evaluation tasks are related to the design and implementation of code and the evaluation methods used to evaluate them can be improved (e.g. using pencil and paper). The above can lead to (i) an increase in students' frustration, (ii) lecturers' workload, (iii) decrease of course quality, and (iv) a dubious unaligned learning. Thus, my current research now focuses on the search for a feasible solution for the automatic assessment of programming activities, specifically in subjects of introduction to programming.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-11-22, 15:45, Cubicus B101
+AU  - Güner Orhan
+ED  - Vincent Bloemen (FMT)
+TI  - Designing Reusable and Run-Time Evolvable Scheduling Software
+AB  - Scheduling processes have been applied to a large category of application areas such as processor scheduling in operating systems, assembly line balancing in factories, vehicle routing and scheduling in logistics and timetabling in public transportation, etc. In general, scheduling problems are not trivial to solve due to complex constraints. We consider Reusability and Run-time evolvability as two important quality attributes to develop cost-effective software systems with schedulers. Although many proposals have been presented to enhance these quality attributes in general-purpose software development practices, there has been hardly any publication within the context of designing scheduling systems. In this presentation, we present an application framework called First Scheduling Framework (FSF) to design and implement schedulers with a high-degree of reusability and run-time evolvability. The utility of the framework is demonstrated with a set of canonical examples and evolution scenarios. The framework is fully implemented and tested.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-11-15, 15:45, Cubicus B101
+AU  - Enno Ruijters
+ED  - Vincent Bloemen (FMT)
+TI  - Importance sampling for dynamic fault trees
+AB  - Fault trees are a popular industrial method for reliability engineering, and Monte Carlo simulation is an important technique to estimate common dependability metrics from fault trees, such as the system reliability and availability. A severe drawback of Monte Carlo simulation is that the number of simulations required for accurate estimations grows extremely large in the presence of rare events. Failures of highly reliable systems are typically such rare events.\nThis presentation describes a method for rare event simulation of dynamic fault trees with repairs, that requires only a modest number of simulations while retaining statistically justified confidence intervals. Our method exploits the importance sampling technique for rare event simulation, together with a compositional state space generation method for dynamic fault trees.\nWe demonstrate that importance sampling allows us to analyse fault trees that are too large to be evaluated using existing analytical techniques, and too reliable for standard Monte Carlo simulation. In addition to published results on analysing availability, we show our progress in extending this approach to cover reliability.\nN.B.: This talk was presented at the ROCKS meeting in October of this year.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-11-01, 15:45, Cubicus B209
+AU  - Mehmet Akşit
+ED  - Vincent Bloemen (FMT)
+TI  - Nine Inherent Problems in Software Engineering
+AB  - This talks identifies and describes nine inherent problems in software engineering. These are namely, the imperfect information problem, the early partitioning problem, the ambiguity resolution problem, the constructability problem, the hermeneutics problem, the value alignment and optimization problem, the separation and composition of concerns problem, the emerging composition problem, and the computational complexity of synthesis problem. The aim of this talk is to provide a novel conceptual framework for researchers and engineers working in the areas of software engineering so that they consciously and effectively seek for feasible solutions to their problems of interest within the constraints of the inherent problems defined. These 9 inherent problems have been also the inspiration of the research activities carried out by the Twente research and Education on Software Engineering (TRESE) group for more than 30 years.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-10-25, 15:45, Cubicus B209
+AU  - Carlos Budde (FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - Rare Event Simulation (Again?) (Yes)
+AB  - Dynamic fault trees (DFT [0,1]) are a powerful formalism to reason about the resilience of complex systems. Simulation-based approaches are a usual way to analyse DFT when the state space is too big to be statically verified. However, simulation falls through when the failure is very unlikely, e.g. in safety-critical processes whose design is fault-tolerant. Rare event simulation techniques (RES [2]) offer a solution, but they are difficult to tune and typically cannot be extended to general classes of systems. In this talk I discuss ongoing endeavours with the University of Florence to develop an automatic framework for the application of RES to DFT.\n[0] J. B. Dugan, S. J. Bavuso, and M. A. Boyd, "Fault trees and sequence dependencies," Annual Proceedings on Reliability and Maintainability Symposium, Los Angeles, CA, USA, 1990.\n[1] Ruijters, E. J. J., and Stoelinga, M. I. A., "Fault Tree Analysis: A survey of the state-of-the-art in modeling, analysis and tools," CTIT Technical Report Series, No. TR-CTIT-14-14, 2014.\n[2] Rubino, G., and Tuffin, B. (eds.), "Rare event simulation using Monte Carlo methods," John Wiley and Sons, 2009.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-10-18, 15:45, Cubicus B209
+AU  - Floris Weers
+ED  - Vincent Bloemen (FMT)
+TI  - Real Time Volumetric Capture
+AB  - Floris Weers did an internship in the Valley for half a year. He joined the R+D team of Jaunt as a programmer and worked on a new real-time volumetric capture project. He will explain what he made and how it works.
+LK  - https://www.broadcastingcable.com/news/jaunt-offers-xr-immersive-content-platform-as-software
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-10-11, 10:00, Zilverling 2126
+AU  - Yeray Del Cristo
+ED  - Ida den Hamer (FMT)
+TI  - Design, development and validation of a collaborative platform for hospital education
+AB  - Hospital education can be defined as a way of supporting and delivering education to hospitalized children in order to ensure and cover some well-defined educational goals. In this context, hospital teachers arise as the specialists in charge of teaching and following this educational process while bearing in mind the special situation of their students. In this work, we investigate and analyze the main difficulties arising in this environment and propose a collaborative platform aimed at supporting hospital teachers. The result of it is an intelligent repository with an abstraction layer that acts as a social network. This way, this platform allows to (i) create a community and network of hospital teachers, (ii) share contributions with the rest of the community while raising virtual recognition through gamification, and (iii) provide a launcher space for applications and tools for supporting hospital teaching.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-10-11, 15:45, Cubicus B209
+AU  - Christopher Gerking (Paderborn University)
+ED  - Vincent Bloemen (FMT)
+TI  - Tracing Information Flow Security in Model-Driven Engineering of Cyber-Physical Systems
+AB  - Cyber-physical systems are developed collaboratively between software engineers and other engineering disciplines. This collaboration has coined the term "systems engineering". Model-driven engineering is widely used to integrate these different disciplines, regarding models as primary development artefacts. Due to the increased attack surface of cyber-physical systems, security has evolved into a key quality factor that needs to be taken into account at an early stage of the engineering process to prevent information leaks "by design". In this talk, I will present my work on the integration of formal methods from the area of "information flow security" into a model-driven engineering approach for cyber-physical systems. The goal is to trace confidentiality and integrity requirements between their specification at the level of systems engineering and their verification at the level of software engineering. In my work, I am facing challenges such as the specification of security policies, the application of formal verification techniques, and the preservation of security on composition of systems. Pre-existing results on these challenges are not easily applicable due to specific characteristics of cyber-physical systems like real-time behavior or message passing communication.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-10-04, 12:30, Carré 1438
+AU  - Zubaria Inayat
+ED  - Ida den Hamer (FMT)
+TI  - CMMI Compliant Processes for Small Outsourced Projects
+AB  - This research work is about the software development process improvement for small scale outsourced projects. The small outsourced projects face challenges such as time, cost overrun and even outright project cancellation failures. The major reason behind these challenges is the lack of process (software development life cycle) quality compliance with standard procedures i.e. CMMI framework. The process improvement framework like CMMI ensures that the organization building product is following the standards. This thesis proposes a lifecycle process for small scale outsourcing organizations based on the practices of CMMI. The aim is to improve the software development process of small scale software development organizations. The proposed process is authored in Eclipse Process Composer. The proposed process is evaluated through multiple case studies of small scale outsourced projects conducted at a local software development organization. The results show improvement in terms of product quality measured in terms of in time project completion and less number of post-delivery maintenance requests.  The proposed process may be used by the small-scale outsourcing organizations for their projects to enhance product quality. However, more empirical results are required to claim that this process can bring useful results for large-scale projects.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-10-04, 15:45, Cubicus B209
+AU  - Lars Stegeman
+ED  - Vincent Bloemen (FMT)
+TI  - Runtime verification of Smart Contracts
+AB  - Ethereum is a decentralized blockchain platform. On this platform smart contracts are deployed and executed. Smart contracts are also called "executable code on the blockchain". It can perform calculations, store information and send/receive transactions. Since these smart contracts control a virtual currency, vulnerabilities can be costly. The code of smart contracts is public and changes to it are impossible since they are committed to the blockchain. Many techniques and tools can be used to detect these vulnerabilities. Formal verification proves a specification against all possible input on a certain contract, while testing only guarantees correct output for a given input. In this research the feasibility of runtime monitoring is analysed.\nThis talk will first introduce the concept of smart contracts and Solidity the language they are written in. Then we will discuss the tool that is developed to do runtime verification on smart contracts.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-09-27, 15:45, Cubicus B209
+AU  - Jaco van de Pol (Aarhus University + FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - Parameter Synthesis Algorithms for Parametric Interval Markov Chains
+AB  - Markov Chains are used to quantify the uncertainties in system modelling by probabilities.  However, one seldom knows the precise value of probabilistic parameters. To this end, Parametric Markov Chains allow symbolic parameters, while Interval Markov Chains specify intervals for the parameters. Both mechanisms are combined in so-called PIMCs.\nThis talk will consider the consistency problem for Parametric Interval Markov Chains.  In particular, we introduce a co-inductive definition of consistency, which improves and simplifies the previous inductive definition considerably. The equivalence of the inductive and co-inductive definitions has been formally proved in the interactive theorem prover PVS.\nThese definitions lead to forward and backward algorithms, respectively, for synthesizing an expression for all parameters for which a given PIMC is consistent. We also improve the algorithms for consistency checking for IMCs. The algorithms are evaluated on a prototype implementation based on Constraint Logic Program and the PARMA library for convex polyhedra.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-09-20, 15:45, Cubicus B209
+AU  - Laure Petrucci
+ED  - Jeroen Meijer (FMT)
+TI  - Layered and Collecting NDFS with Subsumption for Parametric Timed Automata
+AB  - We study the analysis and parameter synthesis problems for Parametric Timed Automata (PTA) with properties in Linear-time Temporal Logic (LTL). We introduce a series of variations of Nested Depth-First Search (NDFS).\nWe first study the LTL model checking problem for PTA. Based on a careful analysis of parametric zones, we introduce a new layered NDFS approach to LTL model checking. We integrate this with several techniques to prune the search space. In particular, we apply subsumption abstraction to PTA for the first time. We also propose heuristics on the search order to improve the performance.\nNext, we study parameter synthesis. To this end, this new layered approach and subsumption are added to a Collecting NDFS scheme. We implemented all algorithms in the IMITATOR tool and analyse their efficiency in a number of experiments.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-09-13, 15:45, Cubicus B209
+AU  - Antoine Veenstra
+ED  - Jeroen Meijer (FMT)
+TI  - Demo new FMT website
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-08-30, 13:00, Hal B 2A
+AU  - Marieke Huisman (FMT)
+ED  - Jeroen Meijer (FMT)
+TI  - Reasoning about JML: Differences between KeY and OpenJML
+AB  - To increase the impact and capabilities of formal verification, it should be possible to apply different verification techniques on the same specification. However, this can only be achieved if verification tools agree on the syntax and underlying semantics of the specification language and unfortunately, in practice, this is often not the case.\nIn this talk, we concentrate on one particular example, namely Java programs annotated with JML, and we present a case study in understanding differences in the treatment of these specifications. Concretely, we take a collection of JML-annotated programs, that we tried to reverify using KeY and OpenJML. This effort led to a list of syntactical and semantical differences in the JML support between KeY and OpenJML. We discuss these differences, and then derive some general principles on how to improve interoperability between verification tools, based on the experiences from this case study.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-07-31, 12:30, Hal B 2A
+AU  - Yuliya Butkova (Saarland University)
+ED  - Vincent Bloemen (FMT)
+TI  - Continuous-Time Markov Decisions based on Partial Exploration
+AB  - We provide a framework for speeding up algorithms for timebounded reachability analysis of continuous-time Markov decision processes. The principle is to find a small, but almost equivalent subsystem of the original system and only analyse the subsystem. Candidates for the subsystem are identified through simulations and iteratively enlarged until runs are represented in the subsystem with high enough probability. The framework is thus dual to that of abstraction refinement. We instantiate the framework in several ways with several traditional algorithms and experimentally confirm orders-of-magnitude speed ups in many cases.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-07-26, 15:45, Hal B 2A
+AU  - Carlos Budde (FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - (Importance) Splitting (for) fault trees
+AB  - The importance splitting technique for rare event simulation has mostly been used to analyse queueing systems, and also high resilience systems with regular or flat failure dynamics.\nFault trees offer rich and structured ways to decompose system failures, but present several challenges to apply the standard splitting approach.\nIn this talk I'll describe my latest research with Marco Biagi (from the Università di Firenze) to identify and solve one of these challenges.\nDisclaimer: this is ongoing research and the talk will be rather informal, but
+hopefully very insightful.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-07-19, 15:45, Hal B 2A
+AU  - Arend Rensink (FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - Defining Software Agility
+AB  - Software Engineering is a pseudo-science, and that is one of the reasons why software systems tend to deteriorate over time to a state of low maintainabilty. Rather than relying on well-understood phenomena with corresponding measurements, in the analogy of natural science, in software engineering we have been using metrics that are thought to be correlated to the quality of software with little (if any) understanding of the properties themselves that these metrics supposedly express.\nIn this (work-in-progress) presentation I will attempt to improve this situation by inventorising the concepts involved in the notion of software agility, loosely defined as the "amount of change needed to adapt an existing system to new requirements". It is a follow-up to the presentation on "defining software change" that I gave in January. I hope for your critical attitude and feedback.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-07-13, 11:00, Hal B 2A
+AU  - Wojtek Jamroga (Polish Academy of Sciences)
+ED  - Vincent Bloemen (FMT)
+TI  - Model Checking Strategic Ability: Why, What, and Especially: How?
+AB  - Automated verification of discrete-state systems has been a hot topic in computer science for over 35 years. Model checking of temporal and strategic properties is one of the most prominent and most successful approaches here. I will present a brief introduction to the topic, and mention some relevant properties that one might like to verify this way. Then, I will talk about some recent results on approximate model checking and model reductions, which can be applied to facilitate verification of notoriously hard cases.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-07-12, 15:45, Hal B 2A
+AU  - Jaco van de Pol (Aarhus University + FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - High-performance Model Checking - 10 years of LTSmin
+AB  - We will provide an overview of the data structures and algorithms in the LTSmin toolset, a high-performance model checker for explicit-state and symbolic model checking. After a broad overview of LTSmin and its related research line, the focus will be on multicore decision diagrams, and their application in reachability analysis, symbolic bisimulation minimisation, and solving parity games.
+LK  - http://ltsmin.utwente.nl
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-07-05, 15:45, Ravelijn 3231
+AU  - Sebastiaan Joosten
+ED  - Vincent Bloemen (FMT)
+TI  - Experiences of an Isabelle/HOL user doing Static Verification
+AB  - In the last half year, I did static program verification in many ways. Often, static verification tools are the right tool for doing static verification. In some cases, my Isabelle/HOL experience allowed me to work around inconveniences in static verification tools. In other cases, I was not being able to prove things that would have been simple in Isabelle/HOL. In this talk, I reflect on my experiences, and relate them to what verification was like when I was doing proofs in Isabelle/HOL. I make three bold claims on what's wrong in static verification, show how things work better in Isabelle/HOL, and provide a concrete suggestion on how static verification would need to be improved.
+LK  - https://isabelle.in.tum.de
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-06-28, 15:45, Ravelijn 3334
+AU  - Rob van Glabbeek
+ED  - Vincent Bloemen (FMT)
+TI  - Is speed-independent mutual exclusion implementable?
+AB  - A mutual exclusion algorithm is called speed independent if its correctness does not depend on the relative speed of the components. Famous mutual exclusion protocols such as Dekker's, Peterson's and Lamport's bakery are meant to be speed independent.\nIn this talk I argue that speed-independent mutual exclusion may not be implementable on standard hardware, depending on how we believe reading and writing to a memory location is really carried out. It can be implemented on electrical circuits, however.\nThis builds on previous work showing that mutual exclusion cannot be accurately modelled in standard process algebras.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-06-21, 15:45, Ravelijn 3334
+AU  - Gert Kienhuis (Polder Valley) + Peter Klijndijk (Polder Valley)
+ED  - Vincent Bloemen (FMT)
+TI  - Application Performance Monitoring Products
+AB  - In the continuously changing world of IT, Application Performance Monitoring is one of the most interesting and fast-growing developments for organizations.\n<em><a href="https://www.gartner.com">Gartner</a> defines application performance monitoring (APM) as one or more software and hardware components that facilitate monitoring to meet five main functional dimensions: end-user experience monitoring (EUM), runtime application architecture discovery modeling and display, user-defined transaction profiling, component deep-dive monitoring in application context, and analytics.</em>\nIn today’s reality many companies are transforming their IT infrastructure into a modern (hybrid) cloud infrastructure. The biggest barriers to cloud adoption, security and data privacy risks, are well understood and processes have been put in place to mitigate them. Enterprises now also recognize that most cloud companies invest heavily in the security of their cloud infrastructure, platforms and cloud applications. From that perspective organizations increasingly acknowledge the importance of end user monitoring, the most important dimension of APM. More than anything else, applications are the "products" of IT, the core services through which businesses perform. Organizations must organize their IT in such a way that their users, such as employees, customers, students and citizens, are satisfied with the services that are offered. To increase control, different IT monitoring tools are being used, each with their own specifications and added value. The most common techniques to monitor the end-user experience are synthetic monitoring, and real user measurement. Synthetic monitoring simulates user interactions with applications, including fully scripted transactions, from any location around the world. By simulating user interactions in this way, you can constantly test applications for availability and performance (time). It provides detailed information on what’s causing application performance issues. By constantly simulating the end-user, performance issues can be recognized before the users are impacted. With real user measurement you can monitor end-user interactions with applications. You can observe their behaviour on the application. This can help you drill-down into specific application issues.\nIn this session we are going to take a deep dive into the APM products that Polder Valley develops, such as the design, architecture, languages, security and user experience.
+C2  - Polder Valley is the youngest organization and start-up of the Invinitiv-group. Invinitiv, a spin-off of the University of Twente, consisting of a result-oriented group of independent organizations that work closely together at the headquarters in Hengelo. Our specialisations are IT-automation for Application Performance Monitoring; implementation of monitoring solutions; hybrid cloud solutions and training, coaching and the embedding of “21st Century Skills”. Polder Valley is a product development organization that develops intelligent software products for the APM market. Our sales area is focused on the Netherlands and the rest of the world. In the Netherlands we sell our products and combine this sale with consultancy, engineering and training by our sister organizations: The Backbone, ExplainiT and IT2IT. Our goal is to create added value for our customers with IT-automation products to fulfil their information needs. We develop “intelligent solutions for a smarter world.” To accomplish this, we have a tight-knit, experienced and intelligent team with master degreed colleagues. We work closely together with students of Inter-Actief and with the University of Twente.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-06-14, 15:45, Ravelijn 3231
+AU  - Tao Tian
+ED  - Vincent Bloemen (FMT)
+TI  - Sufficient degree conditions for traceability of claw-free graphs
+AB  - In this talk, we are mainly interested in degree and neighborhood conditions for traceability of 2-connected claw-free graphs, motivated by recent results on counterparts for hamiltonicity, and in an attempt to unify several existing results. In particular, we consider sufficient minimum degree and degree sum conditions that imply that these graphs admit a Hamilton path, unless they have a small order or they belong to well-defined classes of exceptional graphs. Our main result implies that a 2-connected claw-free graph G of sufficiently large order n with minimum degree more than or equals to 22 is traceable if the degree sum of any set of t independent vertices of G is at least t(2n-5) /14, where t=1,2,..,7, unless G belongs to one of a number of well-defined classes of exceptional graphs depending on t. Our results also imply that a 2-connected claw-free graph G of sufficiently large order n with minimum degree more than or equals to 18 is traceable if the degree sum of any set of six independent vertices is larger than n-6, and that this lower bound on the degree sums is sharp.\nThis talk is a practice presentation for an upcoming workshop in Paris.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-06-07, 15:45, Ravelijn 3334
+AU  - Dan Hu
+ED  - Vincent Bloemen (FMT)
+TI  - On the spectra of general random mixed graphs
+AB  - A mixed graph is a graph that can be obtained from a simple undirected graph by replacing some of the edges by arcs in precisely one of the two possible directions. In this talk we study the spectra of the Hermitian adjacency matrix and the normalized Hermitian Laplacian matrix of general random mixed graphs, i.e., in which all arcs are chosen independently with different probabilities (and an edge is regarded as two oppositely oriented arcs joining the same pair of vertices). For our first main result, we derive a new probability inequality and apply it to obtain an upper bound on the eigenvalues of the Hermitian adjacency matrix. Our second main result shows that the eigenvalues of the normalized Hermitian Laplacian matrix can be approximated by the eigenvalues of a closely related weighted expectation matrix, with error bounds depending on the minimum expected degree of the underlying undirected graph.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2018-05-31, 15:45, Ravelijn 3334
+AU  - Vincent Bloemen (FMT)
+ED  - Vincent Bloemen (FMT)
+TI  - Symbolically Aligning Observed and Modelled Behaviour and Maximizing Synchronization
+AB  - Conformance checking is a branch of process mining that aims to assess to what degree a given set of log traces and a corresponding reference model conform to each other. The state-of-the-art approach in conformance checking is based on the concept of alignments. Alignments express the observed behaviour in terms of the reference model while minimizing the number of mismatches between the event data and the model (using a function that maps log-model pairs to costs). The currently known best algorithm for constructing alignments applies the A* shortest path algorithm for each trace of event data.\nIn our ACSD'18 paper, we apply insights from the field of model checking to aid conformance checking. We investigate whether alignments can be computed efficiently via symbolic reachability with decision diagrams. We designed a symbolic algorithm for computing shortest-paths on graphs restricted to 0- and 1-cost edges (which is typical for alignments).\nIn our BPM'18 paper, we take a look at the cost function itself. The standard and oft-used cost-function treats mismatches in the model and log as equal. We consider a variant of this standard cost function which maximizes the number of correct matches instead. We study the effects of using this cost-function compared to the standard cost function. We also present a new algorithm for the computation of alignments by exploiting our cost function.
 ER  - 
