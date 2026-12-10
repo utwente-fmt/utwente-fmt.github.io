@@ -16,6 +16,7 @@ AU  - Laurens van der Wal (MSc CS Capita Selecta)
 A2  - Arnd Hartmanns (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Hybrid automata are a type of automaton that combines the non-determinism of Labelled Transition Systems with continuous dynamics. These automata make use of the definition of derivatives for their variables within the locations. To be able to apply model checking to these automaton, we need to apply techniques to accurately evaluate these dynamics in an efficient manner. The Modest Toolset makes use of a modified version of the PHAVer tool. This tool however is outdated, and no longer being updated. For this reason we will look into three other tools that provide similar functionalities. These tools are PHAVerLite, SpaceEx, and HyPro. We will present a conversion tool that translates Modest models into the source language of these tools, and evaluate their performance on a set of Hybrid model. We will also compare the tools on ease of use, and readability of input language. In the end we will comment on possible candidates to replace the modified version of PHAVer currently integrated in the Modest Toolset.
+LK  - https://www.modestchecker.net
 ER  - 
 
 TY  - ADVS
@@ -97,6 +98,7 @@ AU  - Lukas Armborst (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Deductive verifiers can be used to prove the correctness of programs by specifying the program’s intended behaviour using annotations such as pre- and postconditions. Unfortunately, most verifiers use their own unique specification language for those contract-based annotations. While many of them have similar concepts and syntax, there are numerous semantic differences and subtleties that make it very difficult to reuse specifications between verifiers. But reusing specifications could help overcome one of the bottlenecks of deductive verification, namely writing specifications. Therefore, we present the Specification Translator, a tool to automatically translate annotations for deductive verifiers. It currently supports Java programs annotated for OpenJML, Krakatoa and VerCors. Using the Specification Translator, we show that we can reuse 81% of the annotations, which would otherwise need to be manually translated. Moreover, it allows to reuse tools such as Daikon that generate annotations only in the syntax of one specific tool.
 C1  - iFM paper with Sophie and Marieke
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -172,6 +174,7 @@ AU  - Rafael Castro Gonçalves Silva (University of Copehnagen)
 ED  - Marijn Peppelman (FMT)
 AB  - Non-termination is an essential behavior of many computer programs. For example, interactive software employs end-less loops to react to various user's inputs, and these loops only terminate when an exit command is received. In particular, stream processing systems are non-terminating programs widely used in the data-processing industry. Despite their popularity, stream processing systems are notorious for correctness issues, and the most common countermeasure in the stream processing community is testing. Formal verification is an approach that can do better than testing because it is about proving the absence of certain classes of bugs.\nMy PhD project aims for formal verification of stream processing. I have accomplished a basic model of verified stream processing using Isabelle/HOL, which I will outline in this talk. But this model is not efficient: it relies on immutable inefficient data structures, and the code generation to purely functional code. My next research step is to use the Isabelle-LLVM framework to generate efficient code from my formalization. But to do that, the Isabelle-LLVM framework must be extended to support reasoning about non-terminating programs, which is the focus of my research during my stay in the University of Twente. In this talk, I will explain Isabelle-LLVM and the challenges of this next step.
 C1  - Intro. by Peter Lammich, from Uni. of Copenhagen
+LK  - https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -192,6 +195,7 @@ AU  - Reiko Heckel (University of Leicester)
 ED  - Arend Rensink (FMT)
 AB  - Graphs are an essential data and conceptual model across computer science, and often we are interested in how they evolve or can be transformed. Graph rewriting, the rule-based transformation of graphs, provides a set of concepts and languages, theories and tools to support the transformation of graphs and the analysis of the resulting systems.\nThis talk aims to highlight applications of graph rewriting in three different areas:\n- Pointer structures: Teaching C pointer manipulation, by visualising the evolution of graphs representing pointer structures;\n- Software Verification: Developing role-based access control policies for smart contracts, by modelling policies as graph rewrite systems and model checking them;\n- Graph Neural Networks: Modelling incremental updates in heterogeneous GNNs, by representing them as typed attributed graph rewrite systems\nApart from discussing the applications at a general level we will illustrate them in the Groove, Twente’s very own graph rewriting tool.
 C1  - Intro. by Arend, from Uni. of Leicester
+LK  - https://groove.cs.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -212,6 +216,7 @@ AU  - Suzanne van der Veen (MSc CS Final Project)
 A2  - Tom van Dijk (FMT) + Peter Lammich (FMT)
 ED  - Bram Kohlen (FMT)
 AB  - Tangle Learning is an algorithm for solving parity games. These are two-player games played on a finite graph, where each player owns a set of nodes in the graph and gets to decide where to move from their nodes. Each node has a natural number assigned to it, its priority, and a game is won by the even player if the highest priority encountered infinitely often in a play is even, with odd winning otherwise. There exists a pen-and-paper proof for the correctness of this algorithm, but no formal computer-checked proof exists to date. In this presentation, we will discuss the progress in an attempted correctness proof for Tangle Learning using the interactive theorem prover Isabelle/HOL.
+LK  - https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -272,6 +277,7 @@ AU  - Arend Rensink (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Graph Transformation is a modelling formalism to to quickly prototype your graph-like domain. Tooling is essential for practical applications; for Graph Transformation, one of the available tools is GROOVE, a standalone tool that will give you isomorphism checking, state space exploration and model checking based on a graph grammar consisting of a set of (optionally typed) rules and start graph, optionally complemented with a control program.\nIn this talk I will present the basic principles of Graph Transformation and show the capabilities of the tool, especially touching on the more advanced features such as nested rules, attribute manipulation, recipes (aka transactions) and various analysis techniques.
 C1  - FMT member
+LK  - https://groove.cs.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -312,6 +318,7 @@ AU  - Mark van Wijk (MSc CS Capita Selecta)
 A2  - Arnd Hartmanns (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Multi-objective properties can focus on not only one variable at a time but also on the dependencies between variables. This allows for more sophisticated, real-world applications to leverage probabilistic models. Several model checkers have already supported these properties for years, therefore we deem it time to assess whether such a feature would be useful for Modest. To accomplish this, we implemented a value iteration approach for multi-objective properties developed by the PRISM team and compared our implementation with that of the PRISM model checker. With this approach, we tried to reproduce their results.
+LK  - https://www.modestchecker.net
 ER  - 
 
 TY  - ADVS
@@ -362,6 +369,7 @@ AU  - Marieke Huisman (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Over the last years, deductive program verifiers have substantially improved, and their applicability on non-trivial applications has been demonstrated. However, a major bottleneck is that for every new programming language, a new deductive verifier has to be built. This paper describes the first steps in a project that aims to address this problem, by language-agnostic support for deductive verification: Rather than building a deductive program verifier for every programming language, we develop deductive program verification technology for a widely-used intermediate representation language (LLVM IR), such that we eventually get verification support for any language that can be compiled into the LLVM IR format.\nConcretely, this paper describes the design of VCLLVM, a prototype tool that adds LLVM IR as a supported language to the VerCors verifier. We discuss the challenges that have to be addressed to develop verification support for such a low-level language. Moreover, we also sketch how we envisage to build verification support for any specified source program that can be compiled into LLVM IR on top of VCLLVM.
 C1  - 15-min prep for ETAPS
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -372,6 +380,7 @@ AU  - Lars van den Haak (TU/e)
 ED  - Nhat Bui (FMT)
 AB  - The HaliVer tool integrates deductive verification into the popular scheduling language Halide, used for image processing pipelines and array computations. HaliVer uses Vercors, a separation logic-based verifier, to verify the correctness of (1) the Halide algorithms and (2) the optimised parallel code produced by \halide when an optimisation schedule is applied to the algorithm. This allows proving complex, optimised code correct while reducing the effort to provide the required verification annotations. For both approaches, the same specification is used.\nWe evaluated the tool on several optimised programs generated from characteristic Halide algorithms, using all but one of the essential scheduling directives available in Halide. Without annotation effort, Haliver proves memory safety in almost all programs. With annotations Haliver, additionally, proves functional correctness properties.\nWe show that the approach is viable and reduces the manual annotation effort by an order of magnitude.
 C1  - 30-min prep for ETAPS, Intro. by Marieke, from TU/e
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -476,6 +485,7 @@ AU  - Bram Kohlen (FMT)
 ED  - Nhat Bui (FMT)
 AB  - We use Model checkers for the verification of safety critical software, yet the algorithms in these model checkers are not verified themselves. We have used Isabelle/HOL to verify two algorithms that are prominent in probabilistic model checking: Strongly connected component (SCC) and maximal end-component (MEC) decompositions. Using the Isabelle Refinement Framework, we have refined these algorithms to executable LLVM code which we have embedded into the mcsta model checker of the Modest toolset.
 C1  - FMT member
+LK  - https://www.modestchecker.net + https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -496,6 +506,7 @@ AU  - Peter Lammich (FMT)
 ED  - Nhat Bui (FMT)
 AB  - We describe a formally verified checker for unsatisfiability certificates in the LRAT format, which can be run in parallel with the SAT solver, processing the certificate while it is being produced. It is implemented time and memory efficiently, thus increasing the trust into the SAT solver at low additional cost. The verification is done wrt. a grammar of the DIMACS format and a semantics of CNF formulas, down to the LLVM code of the checker. In this paper, we report on the checker and its design process using the Isabelle-LLVM stepwise refinement approach.
 C1  - FMT member, practice for IJCAR 2024
+LK  - https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -606,6 +617,7 @@ AU  - Ellen Wittingen (MSc CS Final Project)
 A2  - Ömer Şakar (FMT)
 ED  - Nhat Bui (FMT)
 AB  - SYCL is a C++ programming model for the development of heterogeneous programs. It uses the concept of kernels, where multiple instances of a computation are executed concurrently on a computing unit. Formal verification could be used to ensure the correctness of SYCL programs. However, there did not exist any formal verification tools for SYCL. Therefore, SYCL support was added to VerCors by encoding SYCL constructs into VerCors’ internal language COL, making it the first deductive verification tool for SYCL. Of the added SYCL support to VerCors, the encodings of the two most novel concepts will be covered, namely: (1) memory transfers between the host and devices through SYCL’s buffers and data accessors, and (2) the (out-of-order) scheduling of SYCL kernels. The usability of the added support and how it was evaluated will be discussed as well.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -657,6 +669,7 @@ AU  - Aleksandar Petrov (MSc CS Capita Selecta)
 A2  - Arnd Hartmanns (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Value Iteration (VI) is a widely used algorithm in verifying Markov Decision Processes (MDPs). While it is the best-performing algorithm in practice, we try to further improve its performance by leveraging modern CPU features. In this talk, I will first introduce MDPs and VI. Then I will discuss how I tried to apply Single Instruction Multiple Data (SIMD) and Fused Multiply-Add (FMA) instructions to improve the implementation of VI in the mcsta model checker, part of the MODEST TOOLSET. Finally, I will present the results of these optimizations and discuss the challenges of applying SIMD to Value Iteration.
+LK  - https://www.modestchecker.net
 ER  - 
 
 TY  - ADVS
@@ -768,6 +781,7 @@ AU  - Wander Nauta (MSc CS Final Project)
 A2  - Marieke Huisman (FMT)
 ED  - Nhat Bui (FMT)
 AB  - The VerCors toolset can show the correctness of annotated programs written in a variety of programming languages. VerCors cannot yet be used to verify itself: it is written in Scala, which is not one of the supported languages. Instead, a suite of automated tests, largely written by VerCors experts, is used to increase confidence in its correctness and robustness, and so confidence in its results. By its nature, the test suite does not contain many inputs that are faulty in unexpected ways, or that use combinations of features never envisioned by the toolset developers.\nI am investigating whether adding a grammar-based, coverage-guided fuzzer to the VerCors testing strategy could aid in finding robustness issues in VerCors itself, specifically crashes in the face of unexpected inputs, such as those that may be attempted by beginning users not yet familiar with the toolset. I will discuss the different approaches I am comparing, characterize the findings collected thus far, and share some early conclusions.
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -879,6 +893,7 @@ AU  - Bram Kohlen (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Model checking has proven to be a solid tool to verify systems and software. Supported by a strong theoretical foundation, it provides strong guarantees that a system satisfies the given specifications. Core algorithms for probabilistic model checking like interval iteration are provably correct when using real arithmetic. But how can we trust these guarantees if our implementations have limited precision? E.g. implementations often use floating-point arithmetic for efficiency. In this work, we have extended the Isabelle Refinement Framework (IRF) with refinement from real numbers to floating-point numbers and applied it to generate correct-by-construction LLVM code for Interval Iteration. We additionally show that we can still provide meaningful guarantees in this case.
 C1  - FMT member
+LK  - https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -939,6 +954,7 @@ AU  - Ömer Şakar (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - GPU programs are widely used in industry. To obtain the best performance, a typical development process involves the manual or semi-automatic application of optimizations prior to compiling the code. To avoid the introduction of errors, we can augment GPU programs with (pre- and postcondition-style) annotations to capture functional properties. However, keeping these annotations correct when optimizing GPU programs is labor-intensive and error-prone.\nIn this colloquium, I present Alpinist, an annotation-aware GPU program optimizer. It applies frequently-used GPU optimizations, but besides transforming code, it also transforms the annotations. We evaluate Alpinist, in combination with the VerCors program verifier, to automatically optimize a collection of verified programs and reverify them.
 C1  - FMT member
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -959,6 +975,7 @@ AU  - Philip Tasche (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - Embedded systems are used in many safety-critical domains, including in medicine, traffic and critical infrastructure. Due to the strict timing requirements such systems usually have to fulfill, they often run on real-time operating systems (RTOS). As the RTOS influences the function and the timing behavior of the system, it becomes important to rigorously ensure the correctness and safety of applications running on them while taking into account the semantics of the operating system. Existing verification approaches are either limited to specific RTOS components or based on explicit state space exploration techniques such as model checking, which do not scale well for concurrent or timed applications. In this talk, I will present a deductive approach to verify crucial safety properties about applications written for the widely-used RTOS FreeRTOS using the VerCors verifier.
 C1  - FMT member, OWL needed
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -1005,7 +1022,7 @@ TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2025-10-16, 14:00, Ravelijn 2501
 TI  - Bridging CPU and GPU in Rust
-AU  - Niek Aukes + Andrei Begu
+AU  - Niek Aukes + Andrei Begu (MSc CS)
 A2  - Georgiana Caltais (FMT)
 ED  - Aimé Ntagengerwa (FMT)
 AB  - As heterogeneous computing becomes widespread, fragmented workflows for managing separate CPU and GPU codebases create significant challenges for software evolution. This paper introduces a unified compilation model for Rust that addresses this fragmentation by treating GPU kernels as native functions. Using a prototype compiler, we demonstrate the benefits of treating GPU kernels as native code with a case study: migrating an existing multi-threaded CPU program to use GPU acceleration. We introduce a unified compilation model that contributes to reducing maintenance overhead and technical debt in migrating and evolving heterogeneous systems.
@@ -1061,6 +1078,7 @@ AU  - Mark van Wijk (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - Statistical model checking delivers quantitative verification results with statistical guarantees by applying Monte Carlo simulation to formal models. It scales to model sizes and model types that are out of reach for exhaustive, analytical techniques. So far, it has been used to evaluate one property value at a time only. Many practical problems, however, require finding the Pareto front of optimal tradeoffs between multiple possibly conflicting optimisation objectives. We present the first statistical model checking approach for such multi-objective Pareto queries, using lightweight strategy sampling to optimise over the model's nondeterministic choices. We first introduce an incremental scheme that almost surely converges to a statistically sound confidence band bounding the true Pareto front from both sides in the long run. To obtain a close underapproximation of the true front in finite time, we then propose three heuristic approaches that try to make the best of an a-priori fixed sampling budget. We implement our new techniques in the Modest Toolset’s modes simulator, and experimentally show their effectiveness on quantitative verification benchmarks.
 C1  - FMT member
+LK  - https://www.modestchecker.net
 ER  - 
 
 TY  - ADVS
@@ -1131,6 +1149,7 @@ AU  - Ömer Şakar (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Concurrent programming under weak memory concurrency faces substantial challenges to ensure correctness due to program behaviors that cannot be explained by thread interleaving, a.k.a sequential consistency. While several program logics are proposed to reason about weak memory concurrency, their usage has been limited to intricate manual proofs. On the other hand, the VerCors verifier provides a rich toolset for automated deductive verification for sequential consistency.\nIn this presentation, we present an approach to encode weak memory concurrency in VerCors, the deductive verifier.\nWe focus our presentation on the concepts of protocols and views which are encoded into VerCors, by which we can reason about weak memory programs. We present several examples highlighting different interesting aspects of weak memory programs and show how we reason about (in)correct executions.
 C1  - FMT member
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -1141,6 +1160,7 @@ AU  - Robert Mensing (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - While deductive verification is a promising approach for providing guarantees about the correctness of software, its application is often hindered by verification tools lagging behind the fast evolution and development of programming languages. To solve this issue, we propose to utilize existing compilers to translate programs together with their specifications into LLVM-IR and to perform verification on the level of this intermediate representation.\nBy using shared intermediate representations for programs and specifications, verification tools can abstract from concrete language features. This enables the reuse of verification tools across different languages and easier adaptation to new language versions. This approach however requires a way to provide specifications in a readable way, while also making them available to verification tools on the level of LLVM-IR.\nTo address this issue, we define two specification formats: a source-level format that can easily be applied to different programming languages and a shared intermediate format on the level of LLVM-IR.\nWe further present Spectral, a framework for translating specifications from the source-level to the IR-level format. Spectral is designed to be easily extendable to\nsupport highly different LLVM-based source languages. We demonstrate the applicability of our approach by implementing support for translating specifications written in C, C++ and Swift and by verifying examples that use these specifications using the deductive verifier VerCors.
 C1  - FMT member
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -1161,6 +1181,7 @@ AU  - Alexander Stekelenburg (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - The Pallas project aims to utilize LLVM-IR as an intermediate language for deductive verification. There are a lot more programming languages than there are verifiers for these languages. By reusing the LLVM compiler framework and its intermediate representation we aim to make it as easy as possible to verify programs written in a new language. We are implementing an LLVM-IR frontend in a deductive verifier for concurrent programs called VerCors. To support LLVM-IR we needed to improve our treatment of pointers and structs. The semantics of LLVM-IR closely match the semantics of C so we implemented pointer and struct support in the C frontend to evaluate the encoding. This talk will describe the challenges and solutions we encountered along the way.
 C1  - FMT member
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -1191,6 +1212,7 @@ AU  - Edoardo Putti (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - A challenge in software verification is that we may start from inconsistent axiomatizations. This is a concrete problem when verifiers let the user extend the axioms and specification language and do not guard against inconsistencies explicitly. The VerCors deductive verifier assumes any user extension is consistent and does not support a workflow for establishing consistency. We implemented a translation for VerCors' Axiomatic Data Types (ADTs) to the Isabelle theorem prover and created a workflow to prove them consistent. The translation allowed us to prove consistency of the 12 ADTs distributed with VerCors. During the proofs we found and investigated three consistency problems that led to one true consistency bug. We have also used the same workflow to prove consistent a more complex pointer arithmetic ADT. The manual effort in the Isabelle prover depends on the complexity of the input ADTs but simple automation eliminates most manual work for straightforward cases.
 C1  - FMT member
+LK  - https://vercors.ewi.utwente.nl + https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -1281,6 +1303,7 @@ AU  - Robert Modderman (FMT)
 ED  - Nhat Bui (FMT)
 AB  - The classical definition of discrete-time Markov chains maps pairs of states to transition probabilities. An alternative, proposed in the context of path abstraction in probabilistic counterexample refinement, is to view them as a transition kernel on the free monoid on the state space, mapping paths directly to path probabilities. We extend the free monoid view and path abstraction algorithm to cumulative rewards on Markov reward models. We then use Isabelle/HOL to formalise Markov chains and reward models in this view, exploiting the discrete finite-prefix semantics to work with Isabelle's standard HOL-Analysis library. We mechanise the path abstraction algorithm and its key correctness properties of well-definedness and monotonic absorption, establishing the preservation of reachability probabilities and expected rewards. Proving the convergence of these quantities on relevant path sets is aided by our use of the lightweight free monoid semantics in place of the standard measure-theoretic one used in established Isabelle formalisations of Markov models. We obtain a verified abstract implementation of path abstraction in Isabelle/HOL, providing a foundation for refinement to efficient executable code and integration with probabilistic model checkers.
 C1  - FMT member
+LK  - https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -1368,6 +1391,7 @@ AU  - Bob Rubbens (FMT) + Ömer Şakar (FMT) + Lukas Armborst (FMT)
 AB  - At the end of last year, we took the LoVe (Logical Verification) course at the VU Amsterdam. The course covered the basics of interactive theorem proving, using the Lean prover. We finished the course with a project of our choice. In this colloquium, we give a quick impression of our projects. Bob's Project: Proving lemmas over a small imperative language with pointers Lukas' Project: Complementing a VerCors verification: proving some lemmas that were not yet proved in VerCors, and re-verifying some of the methods. Ömer's project: Proving consistency for Axioms over Maps. The VerCors tool uses an axiomatic Map definition, consisting of a map definition and axioms over it. This project attempts to prove the map axioms correct.
 ED  - Stefano Nicoletti (FMT)
 C1  - PhD Students
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -1496,6 +1520,7 @@ TI  - Optimistic Value Iteration
 AU  - Arnd Hartmanns (FMT)
 AB  - Markov decision processes are widely used for planning and verification in settings that combine controllable or adversarial choices with probabilistic behaviour. The standard analysis algorithm, value iteration, only provides lower bounds on infinite-horizon probabilities and rewards. Two sound variations, which also deliver an upper bound, have recently appeared. In this talk, which is based on joint work with Benjamin L. Kaminski presented at CAV 2020, I will present our new sound approach that leverages value iteration's ability to usually deliver good lower bounds: obtain a lower bound via standard value iteration, use the result to guess an upper bound, and prove the latter's correctness. This optimistic value iteration approach is easy to implement and performs well, as we showed experimentally using our implementation within the mcsta model checker of the Modest Toolset.
 ED  - Stefano Nicoletti (FMT)
+LK  - https://www.modestchecker.net
 ER  - 
 
 TY  - ADVS
@@ -1547,6 +1572,7 @@ AU  - Peter Lammich (FMT)
 AB  - We present a stepwise refinement approach to develop verified parallel algorithms, down to efficient LLVM code. The resulting algorithms' performance is competitive with their counterparts implemented in C/C++. Our approach is backwards compatible with the Isabelle Refinement Framework, such that existing sequential formalizations can easily be adapted or re-used. As case study, we verify a simple parallel sorting algorithm, and show that it performs on par with its C++ implementation, and is competitive to state-of-the-art parallel sorting algorithms.
 ED  - Stefano Nicoletti (FMT)
 C1  - Assistant Professor UTwente
+LK  - https://isabelle.in.tum.de
 ER  - 
 
 TY  - ADVS
@@ -1590,6 +1616,7 @@ TI  - Static verification of Ford-Fulkerson Algorithm for maximum flow
 AU  - Andrej Pistek
 AB  - The Ford-Fulkerson algorithm is a greedy algorithm that computes maximum flow in a flow network. The maximum flow problem involves finding a flow through a flow network that obtains the maximum flow rate. Among others, the applications of maxflow are in bipartite matching, network reliability, image segmentation or network connectivity. Static software verification is a verification performed without executing any program with respect to a given formal specification. In this talk, I will present how the static verification tool VerCors can be used to formally verify the Ford-Fulkerson algorithm.
 ED  - Stefano Nicoletti (FMT)
+LK  - https://vercors.ewi.utwente.nl
 ER  - 
 
 TY  - ADVS
@@ -1599,6 +1626,7 @@ TI  - Correct Probabilistic Model Checking with Floating-Point Arithmetic
 AU  - Arnd Hartmanns (FMT)
 AB  - Probabilistic model checking computes probabilities and expected values related to designated behaviours of interest in Markov models. As a formal verification approach, it is applied to critical systems; thus we trust that probabilistic model checkers deliver correct results. To achieve scalability and performance, however, these tools use finite-precision floating-point numbers to represent and calculate probabilities and other values. As a consequence, their results are affected by rounding errors that may accumulate and interact in hard-to-predict ways. In this presentation, I show how to implement fast *and* correct probabilistic model checking by exploiting the ability of current hardware to control the direction of rounding in floating-point calculations. I outline the complications in achieving correct rounding from higher-level programming languages, describe the implementation as part of the Modest Toolset's mcsta model checker, and exemplify the tradeoffs between performance and correctness based on an extensive experimental evaluation across different operating systems and CPU architectures. This presentation is based on my paper of the same title presented at TACAS 2022.
 ED  - Stefano Nicoletti (FMT)
+LK  - https://www.modestchecker.net
 ER  - 
 
 TY  - ADVS

@@ -5,6 +5,19 @@ import csv
 where = dict()
 alias = dict()
 
+def link_usual_suspects(t, a):
+	links = []
+	if t.find('groove') > -1 or a.find('groove') > -1:
+		links.append('https://groove.cs.utwente.nl')
+	if t.find('vercors') > -1 or a.find('vercors') > -1:
+		links.append('https://vercors.ewi.utwente.nl')
+	if t.find('modest') > -1 or a.find('modest') > -1:
+		links.append('https://www.modestchecker.net')
+	if t.find('isabelle') > -1 or a.find('isabelle') > -1:
+		links.append('https://isabelle.in.tum.de')
+	return ' + '.join(links)
+
+
 def normalise_human(x):
 	global alias, where
 	x = x.strip()
@@ -209,6 +222,9 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				# one time "fix"
 				joint = 'Andrea Corradini (University of Pisa)'
 
+			if not link:
+				link = link_usual_suspects(title.lower(), abstract.lower())
+
 			# print(f'[PORT] {row[0]} {row[1]}')
 			ris.write(f'TY  - ADVS\n')
 			ris.write(f'DS  - Nhat/Ömer’s spreadsheet\n')
@@ -350,6 +366,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 				author = author.replace('Aanstroot', 'Aanstoot') # another misspelling
 				link = 'https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2021/11/197534/using-an-api-for-groove-in-different-use-cases + https://purl.utwente.nl/essays/92857 + https://groove.cs.utwente.nl/'
 
+			if not link:
+				link = link_usual_suspects(title.lower(), abstract.lower())
 			if note:
 				print(f'[NOTE] {note}')
 

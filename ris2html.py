@@ -17,12 +17,14 @@ def name_this_uri(x):
 		return f'<a href="{x}">ESSAY №{x.split('/')[-1]}</a>'
 	if x.startswith('https://bachelorshowcase-eemcs.apps.utwente.nl/'):
 		return f'<a href="{x}">Bachelor Showcase {x.split('/')[-2]}</a>'
-	if x == 'https://groove.cs.utwente.nl/':
+	if x.startswith('https://groove.cs.utwente.nl'):
 		return f'<a href="{x}">GROOVE</a>'
-	if x == 'https://www.modestchecker.net':
+	if x.startswith('https://www.modestchecker.net'):
 		return f'<a href="{x}">Modest Toolset</a>'
-	if x == 'https://isabelle.in.tum.de':
+	if x.startswith('https://isabelle.in.tum.de'):
 		return f'<a href="{x}">Isabelle</a>'
+	if x.startswith('https://vercors.ewi.utwente.nl'):
+		return f'<a href="{x}">VerCors</a>'
 	if x.find('.apps.utwente.nl/') > -1:
 		# https://sekhmet.apps.utwente.nl/login.html
 		# https://utml2.apps.utwente.nl/

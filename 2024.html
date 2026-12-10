@@ -95,6 +95,7 @@ Vasilios Andrikopoulos is associate professor at the University of Groningen, wh
 <summary>Abstract</summary>
 Graph Transformation is a modelling formalism to to quickly prototype your graph-like domain. Tooling is essential for practical applications; for Graph Transformation, one of the available tools is GROOVE, a standalone tool that will give you isomorphism checking, state space exploration and model checking based on a graph grammar consisting of a set of (optionally typed) rules and start graph, optionally complemented with a control program.<br><br>In this talk I will present the basic principles of Graph Transformation and show the capabilities of the tool, especially touching on the more advanced features such as nested rules, attribute manipulation, recipes (aka transactions) and various analysis techniques.
 </details></li>
+<li><span class="title">Link</span>: <a href="https://groove.cs.utwente.nl">GROOVE</a></li>
 </ul>
 <h3 id="2024-02-13-Antonowycz"><a href="#2024-02-13-Antonowycz">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Solving Markov Decision Processes using Deep Q-Learning</span></h3>
 <ul>
@@ -139,6 +140,7 @@ There are various techniques and implementations when it comes to metaprogrammin
 <summary>Abstract</summary>
 Multi-objective properties can focus on not only one variable at a time but also on the dependencies between variables. This allows for more sophisticated, real-world applications to leverage probabilistic models. Several model checkers have already supported these properties for years, therefore we deem it time to assess whether such a feature would be useful for Modest. To accomplish this, we implemented a value iteration approach for multi-objective properties developed by the PRISM team and compared our implementation with that of the PRISM model checker. With this approach, we tried to reproduce their results.
 </details></li>
+<li><span class="title">Link</span>: <a href="https://www.modestchecker.net">Modest Toolset</a></li>
 </ul>
 <h3 id="2024-03-07-Zameni"><a href="#2024-03-07-Zameni">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">An Intermediate Language to Integrate Behavior-Driven Development Scenarios and Model-Based Testing</span></h3>
 <ul>
@@ -192,6 +194,7 @@ Linting tools are valuable for enhancing code quality and reducing maintenance c
 <summary>Abstract</summary>
 Over the last years, deductive program verifiers have substantially improved, and their applicability on non-trivial applications has been demonstrated. However, a major bottleneck is that for every new programming language, a new deductive verifier has to be built. This paper describes the first steps in a project that aims to address this problem, by language-agnostic support for deductive verification: Rather than building a deductive program verifier for every programming language, we develop deductive program verification technology for a widely-used intermediate representation language (LLVM IR), such that we eventually get verification support for any language that can be compiled into the LLVM IR format.<br><br>Concretely, this paper describes the design of VCLLVM, a prototype tool that adds LLVM IR as a supported language to the VerCors verifier. We discuss the challenges that have to be addressed to develop verification support for such a low-level language. Moreover, we also sketch how we envisage to build verification support for any specified source program that can be compiled into LLVM IR on top of VCLLVM.
 </details></li>
+<li><span class="title">Link</span>: <a href="https://vercors.ewi.utwente.nl">VerCors</a></li>
 </ul>
 <h3 id="2024-04-04-Haak"><a href="#2024-04-04-Haak">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">HaliVer: Deductive Verification and Scheduling Languages Join Forces</span></h3>
 <ul>
@@ -202,6 +205,7 @@ Over the last years, deductive program verifiers have substantially improved, an
 <summary>Abstract</summary>
 The HaliVer tool integrates deductive verification into the popular scheduling language Halide, used for image processing pipelines and array computations. HaliVer uses Vercors, a separation logic-based verifier, to verify the correctness of (1) the Halide algorithms and (2) the optimised parallel code produced by \halide when an optimisation schedule is applied to the algorithm. This allows proving complex, optimised code correct while reducing the effort to provide the required verification annotations. For both approaches, the same specification is used.<br><br>We evaluated the tool on several optimised programs generated from characteristic Halide algorithms, using all but one of the essential scheduling directives available in Halide. Without annotation effort, Haliver proves memory safety in almost all programs. With annotations Haliver, additionally, proves functional correctness properties.<br><br>We show that the approach is viable and reduces the manual annotation effort by an order of magnitude.
 </details></li>
+<li><span class="title">Link</span>: <a href="https://vercors.ewi.utwente.nl">VerCors</a></li>
 </ul>
 <h3 id="2024-04-18-Simionescu"><a href="#2024-04-18-Simionescu">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">ETAPS Conference Support System 1.1: Optimizing Stakeholder Experience</span> (<span class="kind">M11</span>)</h3>
 <ul>
@@ -310,6 +314,8 @@ Model-based testing has been the promising next step in test-automation for a wh
 <summary>Abstract</summary>
 We use Model checkers for the verification of safety critical software, yet the algorithms in these model checkers are not verified themselves. We have used Isabelle/HOL to verify two algorithms that are prominent in probabilistic model checking: Strongly connected component (SCC) and maximal end-component (MEC) decompositions. Using the Isabelle Refinement Framework, we have refined these algorithms to executable LLVM code which we have embedded into the mcsta model checker of the Modest toolset.
 </details></li>
+<li><span class="title">Link</span>: <a href="https://www.modestchecker.net">Modest Toolset</a></li>
+<li><span class="title">Link</span>: <a href="https://isabelle.in.tum.de">Isabelle</a></li>
 </ul>
 <h3 id="2024-06-13-Tomov"><a href="#2024-06-13-Tomov">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Extensibility Of Domain-Specific Languages: A Case Study of an Industrial DSL</span></h3>
 <ul>
@@ -331,6 +337,7 @@ Domain-specific languages (DSLs) provide an interface for domain experts to writ
 <summary>Abstract</summary>
 We describe a formally verified checker for unsatisfiability certificates in the LRAT format, which can be run in parallel with the SAT solver, processing the certificate while it is being produced. It is implemented time and memory efficiently, thus increasing the trust into the SAT solver at low additional cost. The verification is done wrt. a grammar of the DIMACS format and a semantics of CNF formulas, down to the LLVM code of the checker. In this paper, we report on the checker and its design process using the Isabelle-LLVM stepwise refinement approach.
 </details></li>
+<li><span class="title">Link</span>: <a href="https://isabelle.in.tum.de">Isabelle</a></li>
 </ul>
 <h3 id="2024-06-27-Argyris"><a href="#2024-06-27-Argyris">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Reduction of Discrete Dynamical Systems over Monoids</span></h3>
 <ul>
@@ -443,6 +450,7 @@ Deductive verification is often more efficient than alternative techniques like 
 <summary>Abstract</summary>
 SYCL is a C++ programming model for the development of heterogeneous programs. It uses the concept of kernels, where multiple instances of a computation are executed concurrently on a computing unit. Formal verification could be used to ensure the correctness of SYCL programs. However, there did not exist any formal verification tools for SYCL. Therefore, SYCL support was added to VerCors by encoding SYCL constructs into VerCors’ internal language COL, making it the first deductive verification tool for SYCL. Of the added SYCL support to VerCors, the encodings of the two most novel concepts will be covered, namely: (1) memory transfers between the host and devices through SYCL’s buffers and data accessors, and (2) the (out-of-order) scheduling of SYCL kernels. The usability of the added support and how it was evaluated will be discussed as well.
 </details></li>
+<li><span class="title">Link</span>: <a href="https://vercors.ewi.utwente.nl">VerCors</a></li>
 </ul>
 <h3 id="2024-11-05-Gouriye"><a href="#2024-11-05-Gouriye">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">FietsWay, the bicycle-routing APP</span> (<span class="kind">M11</span>)</h3>
 <ul>
@@ -497,6 +505,7 @@ Reasoning about risk fundamentally requires reasoning about uncertainty. Uncerta
 <summary>Abstract</summary>
 Value Iteration (VI) is a widely used algorithm in verifying Markov Decision Processes (MDPs). While it is the best-performing algorithm in practice, we try to further improve its performance by leveraging modern CPU features. In this talk, I will first introduce MDPs and VI. Then I will discuss how I tried to apply Single Instruction Multiple Data (SIMD) and Fused Multiply-Add (FMA) instructions to improve the implementation of VI in the mcsta model checker, part of the MODEST TOOLSET. Finally, I will present the results of these optimizations and discuss the challenges of applying SIMD to Value Iteration.
 </details></li>
+<li><span class="title">Link</span>: <a href="https://www.modestchecker.net">Modest Toolset</a></li>
 </ul>
 <h3 id="2024-12-05-Blohm"><a href="#2024-12-05-Blohm">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Towards Quantitative Analysis of Simulink Models using Stochastic Hybrid Automata</span></h3>
 <ul>
