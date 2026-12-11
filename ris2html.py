@@ -27,6 +27,10 @@ def name_this_uri(x, simple=False):
 		return f'<a href="{x}">Bachelor Showcase {x.split('/')[-2]}</a>'
 	if x.startswith('https://groove.cs.utwente.nl'):
 		return f'<a href="{x}">GROOVE</a>'
+	if x.startswith('https://llvm.org'):
+		return f'<a href="{x}">The LLVM Compiler Infrastructure</a>'
+	if x.startswith('https://uppaal.org'):
+		return f'<a href="{x}">UPPAAL</a>'
 	if x.startswith('https://www.modestchecker.net'):
 		return f'<a href="{x}">Modest Toolset</a>'
 	if x.startswith('https://isabelle.in.tum.de'):

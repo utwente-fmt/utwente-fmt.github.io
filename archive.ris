@@ -174,7 +174,7 @@ AU  - Rafael Castro Gonçalves Silva (University of Copehnagen)
 ED  - Marijn Peppelman (FMT)
 AB  - Non-termination is an essential behavior of many computer programs. For example, interactive software employs end-less loops to react to various user's inputs, and these loops only terminate when an exit command is received. In particular, stream processing systems are non-terminating programs widely used in the data-processing industry. Despite their popularity, stream processing systems are notorious for correctness issues, and the most common countermeasure in the stream processing community is testing. Formal verification is an approach that can do better than testing because it is about proving the absence of certain classes of bugs.\nMy PhD project aims for formal verification of stream processing. I have accomplished a basic model of verified stream processing using Isabelle/HOL, which I will outline in this talk. But this model is not efficient: it relies on immutable inefficient data structures, and the code generation to purely functional code. My next research step is to use the Isabelle-LLVM framework to generate efficient code from my formalization. But to do that, the Isabelle-LLVM framework must be extended to support reasoning about non-terminating programs, which is the focus of my research during my stay in the University of Twente. In this talk, I will explain Isabelle-LLVM and the challenges of this next step.
 C1  - Intro. by Peter Lammich, from Uni. of Copenhagen
-LK  - https://isabelle.in.tum.de
+LK  - https://isabelle.in.tum.de + https://llvm.org
 ER  - 
 
 TY  - ADVS
@@ -369,7 +369,7 @@ AU  - Marieke Huisman (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Over the last years, deductive program verifiers have substantially improved, and their applicability on non-trivial applications has been demonstrated. However, a major bottleneck is that for every new programming language, a new deductive verifier has to be built. This paper describes the first steps in a project that aims to address this problem, by language-agnostic support for deductive verification: Rather than building a deductive program verifier for every programming language, we develop deductive program verification technology for a widely-used intermediate representation language (LLVM IR), such that we eventually get verification support for any language that can be compiled into the LLVM IR format.\nConcretely, this paper describes the design of VCLLVM, a prototype tool that adds LLVM IR as a supported language to the VerCors verifier. We discuss the challenges that have to be addressed to develop verification support for such a low-level language. Moreover, we also sketch how we envisage to build verification support for any specified source program that can be compiled into LLVM IR on top of VCLLVM.
 C1  - 15-min prep for ETAPS
-LK  - https://vercors.ewi.utwente.nl
+LK  - https://vercors.ewi.utwente.nl + https://llvm.org
 ER  - 
 
 TY  - ADVS
@@ -485,7 +485,7 @@ AU  - Bram Kohlen (FMT)
 ED  - Nhat Bui (FMT)
 AB  - We use Model checkers for the verification of safety critical software, yet the algorithms in these model checkers are not verified themselves. We have used Isabelle/HOL to verify two algorithms that are prominent in probabilistic model checking: Strongly connected component (SCC) and maximal end-component (MEC) decompositions. Using the Isabelle Refinement Framework, we have refined these algorithms to executable LLVM code which we have embedded into the mcsta model checker of the Modest toolset.
 C1  - FMT member
-LK  - https://www.modestchecker.net + https://isabelle.in.tum.de
+LK  - https://www.modestchecker.net + https://isabelle.in.tum.de + https://llvm.org
 ER  - 
 
 TY  - ADVS
@@ -506,7 +506,7 @@ AU  - Peter Lammich (FMT)
 ED  - Nhat Bui (FMT)
 AB  - We describe a formally verified checker for unsatisfiability certificates in the LRAT format, which can be run in parallel with the SAT solver, processing the certificate while it is being produced. It is implemented time and memory efficiently, thus increasing the trust into the SAT solver at low additional cost. The verification is done wrt. a grammar of the DIMACS format and a semantics of CNF formulas, down to the LLVM code of the checker. In this paper, we report on the checker and its design process using the Isabelle-LLVM stepwise refinement approach.
 C1  - FMT member, practice for IJCAR 2024
-LK  - https://isabelle.in.tum.de
+LK  - https://isabelle.in.tum.de + https://llvm.org
 ER  - 
 
 TY  - ADVS
@@ -787,7 +787,7 @@ ER  -
 TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2025-03-13, 14:00, Carré 2H
-TI  - Building a Grammar: Generating samples for Weighted Attribute Grammars.
+TI  - Building a Grammar: Generating samples for Weighted Attribute Grammars
 AU  - Nick Wolters (MSc CS Final Project)
 A2  - Vadim Zaytsev (FMT)
 ED  - Nhat Bui (FMT)
@@ -894,7 +894,7 @@ AU  - Bram Kohlen (FMT)
 ED  - Nhat Bui (FMT)
 AB  - Model checking has proven to be a solid tool to verify systems and software. Supported by a strong theoretical foundation, it provides strong guarantees that a system satisfies the given specifications. Core algorithms for probabilistic model checking like interval iteration are provably correct when using real arithmetic. But how can we trust these guarantees if our implementations have limited precision? E.g. implementations often use floating-point arithmetic for efficiency. In this work, we have extended the Isabelle Refinement Framework (IRF) with refinement from real numbers to floating-point numbers and applied it to generate correct-by-construction LLVM code for Interval Iteration. We additionally show that we can still provide meaningful guarantees in this case.
 C1  - FMT member
-LK  - https://isabelle.in.tum.de
+LK  - https://isabelle.in.tum.de + https://llvm.org
 ER  - 
 
 TY  - ADVS
@@ -1064,7 +1064,7 @@ ER  -
 TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2025-12-11, 14:00, Ravelijn 2503
-TI  - Visualising CTL witnesses and counterexamples.
+TI  - Visualising CTL witnesses and counterexamples
 AU  - Arend Rensink (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - One of the advantages of LTL over CTL is that the notion of a counterexample is easy to grasp, visualise and process: it is a trace that violates the property. In this presentation we propose a notion of evidence for CTL properties on explicit-state models --- which equally serves as witness for satisfied properties and counterexample for violated ones --- and how to visualise it, with the main aim of (human) comprehension. The contribution consists of a formal model of evidence and a concrete, implemented proposal for its visualisation.
@@ -1161,7 +1161,7 @@ AU  - Robert Mensing (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - While deductive verification is a promising approach for providing guarantees about the correctness of software, its application is often hindered by verification tools lagging behind the fast evolution and development of programming languages. To solve this issue, we propose to utilize existing compilers to translate programs together with their specifications into LLVM-IR and to perform verification on the level of this intermediate representation.\nBy using shared intermediate representations for programs and specifications, verification tools can abstract from concrete language features. This enables the reuse of verification tools across different languages and easier adaptation to new language versions. This approach however requires a way to provide specifications in a readable way, while also making them available to verification tools on the level of LLVM-IR.\nTo address this issue, we define two specification formats: a source-level format that can easily be applied to different programming languages and a shared intermediate format on the level of LLVM-IR.\nWe further present Spectral, a framework for translating specifications from the source-level to the IR-level format. Spectral is designed to be easily extendable to\nsupport highly different LLVM-based source languages. We demonstrate the applicability of our approach by implementing support for translating specifications written in C, C++ and Swift and by verifying examples that use these specifications using the deductive verifier VerCors.
 C1  - FMT member
-LK  - https://vercors.ewi.utwente.nl
+LK  - https://vercors.ewi.utwente.nl + https://llvm.org
 ER  - 
 
 TY  - ADVS
@@ -1182,7 +1182,7 @@ AU  - Alexander Stekelenburg (FMT)
 ED  - Ömer Sayilir (FMT)
 AB  - The Pallas project aims to utilize LLVM-IR as an intermediate language for deductive verification. There are a lot more programming languages than there are verifiers for these languages. By reusing the LLVM compiler framework and its intermediate representation we aim to make it as easy as possible to verify programs written in a new language. We are implementing an LLVM-IR frontend in a deductive verifier for concurrent programs called VerCors. To support LLVM-IR we needed to improve our treatment of pointers and structs. The semantics of LLVM-IR closely match the semantics of C so we implemented pointer and struct support in the C frontend to evaluate the encoding. This talk will describe the challenges and solutions we encountered along the way.
 C1  - FMT member
-LK  - https://vercors.ewi.utwente.nl
+LK  - https://vercors.ewi.utwente.nl + https://llvm.org
 ER  - 
 
 TY  - ADVS
@@ -1342,7 +1342,7 @@ ER  -
 TY  - ADVS
 DS  - Nhat/Ömer’s spreadsheet
 DA  - 2026-12-10, 14:00, Carré 3H
-TI  - Actual Causality in fault trees with limited intervenability.
+TI  - Actual Causality in fault trees with limited intervenability
 AU  - Merijn Posthuma (MSc CS Final Project)
 A2  - Milan Lopuhaä-Zwakenberg (FMT)
 ED  - Ömer Sayilir (FMT)
@@ -1575,7 +1575,7 @@ AU  - Peter Lammich (FMT)
 AB  - We present a stepwise refinement approach to develop verified parallel algorithms, down to efficient LLVM code. The resulting algorithms' performance is competitive with their counterparts implemented in C/C++. Our approach is backwards compatible with the Isabelle Refinement Framework, such that existing sequential formalizations can easily be adapted or re-used. As case study, we verify a simple parallel sorting algorithm, and show that it performs on par with its C++ implementation, and is competitive to state-of-the-art parallel sorting algorithms.
 ED  - Stefano Nicoletti (FMT)
 C1  - Assistant Professor UTwente
-LK  - https://isabelle.in.tum.de
+LK  - https://isabelle.in.tum.de + https://llvm.org
 ER  - 
 
 TY  - ADVS

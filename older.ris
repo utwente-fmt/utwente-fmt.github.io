@@ -134,6 +134,7 @@ AU  - Rom Langerak (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - Modelling Diagnostic Strategies to Manage Toxic Adverse-Events following Cancer Immunotherapy
 AB  - Although immunotherapy (IMT) has provided significant survival benefits in lung cancer patients, approximately 10% of patients experience (serious) adverse events (irAEs), which are mostly auto-immune related. Early detection of adverse events will prevent irAEs to progress to severe stages, and routine testing for irAEs therefor has become common practice. The occurrence of false-positive and false-negative test outcomes is strongly dependent on the test performance, test frequency, and the probability an irAE may occur. This study explores the UPPAAL modelling environment to evaluate the impact of test accuracy on the probability of patients entering palliative care.\nAn UPPAAL model was constructed based on real-world data and expert consultation. A sensitivity analysis using the proposed UPPAAL model was performed to evaluate the effect of changes in test accuracy on the probability of patients transitioning to palliative care within 11 IMT cycles.\nThe sensitivity analysis showed that the specificity of laboratory tests for routine monitoring has a strong effect on the probability of patients transitioning to palliative care.
+LK  - https://uppaal.org
 ER  - 
 
 TY  - ADVS
@@ -211,7 +212,7 @@ AU  - Peter Lammich (University of Manchester)
 ED  - Mohsen Safari (FMT)
 TI  - Isabelle-LLVM: Generating Verified LLVM from Isabelle/HOL
 AB  - We present a framework to generate verified LLVM programs from Isabelle/HOL. It is based on a code generator that generates LLVM text from a simplified fragment of LLVM, shallowly embedded into Isabelle/HOL. On top, we have developed a separation logic, a verification condition generator, and an LLVM backend to the Isabelle Refinement Framework.\nAs case studies, we have produced verified LLVM implementations of the hybrid sorting algorithm Introsort and its extension Pdqsort, whose efficiency is on par with the unverified state-of-the-art implementations from The GNU C++ standard library and the Boost C++ Libraries.\nThe trusted code base of our approach is the shallow embedding of the LLVM fragment and the code generator, which is a pretty printer combined with some straightforward compilation steps.
-LK  - https://isabelle.in.tum.de
+LK  - https://isabelle.in.tum.de + https://llvm.org
 ER  - 
 
 TY  - ADVS
@@ -529,6 +530,7 @@ AU  - Ramon Onis
 ED  - Yeray Barrios Fleitas (FMT)
 TI  - Making a sanity checker for Uppaal
 AB  - Uppaal is a prominent tool that can be used to model and verify timed systems. However, where modern programming IDEs these days have advanced methods to detect human errors and bad practices, Uppaal lacks such functionality. This makes the modelling process in Uppaal error-prone. Mistakes may go undetected and can influence the behaviour of the model, which might have serious consequences depending on the real-world system it represents. To solve this problem, we introduce a sanity checker: a tool that automatically analyses the model for common made modelling errors, such as unreachable locations/edges, unwanted deadlocks and more. We list the different types of errors for which we can develop sanity checks, look at the methods used to implement the sanity checks and finally look at the end result.
+LK  - https://uppaal.org
 ER  - 
 
 TY  - ADVS
@@ -582,6 +584,7 @@ AU  - Rom Langerak (FMT)
 ED  - Vincent Bloemen (FMT)
 TI  - Uppaal and tooth wear monitoring
 AB  - In this lightweight pre-holidays presentation I will talk about how my military career (some 30 years ago) has unexpectedly  resulted in a collaboration with the ACTA (Academic Centre for Dentistry Amsterdam). Monitoring and treatment protocols for tooth wear have been modeled and analyzed using UPPAAL. This is the start of a golden future for model based design in dentistry.
+LK  - https://uppaal.org
 ER  - 
 
 TY  - ADVS
@@ -591,6 +594,7 @@ AU  - Freark van der Berg (FMT)
 ED  - Vincent Bloemen (FMT)
 TI  - Model checking LLVM IR in the context of relaxed memory models
 AB  - During this week's colloquium I aim to introduce you into the world of model checking software in the context of relaxed memory models. I will describe the problem and how model checkers can be used to mitigate this. Existing solutions have limitations that I want to overcome with my work. A comparison is made between the tools and I will describe what I want to do to tackle the problem.
+LK  - https://llvm.org
 ER  - 
 
 TY  - ADVS

@@ -1108,6 +1108,7 @@ A2  - Jaco van de Pol (Aarhus University) + Arnd Hartmanns (FMT)
 ED  - Mohsen Safari (FMT)
 TI  - LLMC: Verifying High-performance Multi-threaded Software
 AB  - Multi-threaded unit tests for high-performance thread-safe data structures typically do not test all behaviour, because only a single scheduling of threads is witnessed per invocation of the unit tests. Model checking such unit tests allows to verify all interleavings of threads. We introduce LLMC, a multi-core model checker of multi-threaded LLVM IR. A test suite of 20 tests shows that on average LLMC is 6.7x and 3.8x faster than state-of-the-art tools Divine and Nidhugg, respectively. This performance is achieved by leveraging DMC with its Dtree tree compression and delta interface for incremental changes to states.
+LK  - https://llvm.org
 ER  - 
 
 TY  - ADVS

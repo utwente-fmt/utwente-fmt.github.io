@@ -7,6 +7,8 @@ alias = dict()
 
 def link_usual_suspects(t, a):
 	links = []
+	if t.find('uppaal') > -1 or a.find('uppaal') > -1:
+		links.append('https://uppaal.org')
 	if t.find('groove') > -1 or a.find('groove') > -1:
 		links.append('https://groove.cs.utwente.nl')
 	if t.find('vercors') > -1 or a.find('vercors') > -1:
@@ -15,6 +17,8 @@ def link_usual_suspects(t, a):
 		links.append('https://www.modestchecker.net')
 	if t.find('isabelle') > -1 or a.find('isabelle') > -1:
 		links.append('https://isabelle.in.tum.de')
+	if t.find('llvm') > -1 or a.find('llvm') > -1:
+		links.append('https://llvm.org')
 	return ' + '.join(links)
 
 
@@ -232,6 +236,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 
 			if not link:
 				link = link_usual_suspects(title.lower(), abstract.lower())
+			if title.endswith('.'):
+				title = title[:-1]
 
 			# print(f'[PORT] {row[0]} {row[1]}')
 			ris.write(f'TY  - ADVS\n')
@@ -379,6 +385,8 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 
 			if not link:
 				link = link_usual_suspects(title.lower(), abstract.lower())
+			if title.endswith('.'):
+				title = title[:-1]
 			if note:
 				print(f'[NOTE] {note}')
 
