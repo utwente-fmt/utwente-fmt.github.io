@@ -26,17 +26,164 @@
       </h2>
     </div>
     <h2>
-      List of presentations (28) in 2018
+      List of presentations (43) in 2018
     </h2>
     <hr>
-    <h3 id="2018-05-31-Bloemen"><a href="#2018-05-31-Bloemen">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Symbolically Aligning Observed and Modelled Behaviour and Maximizing Synchronization</span></h3>
+    <h3 id="2018-01-08-Rensink"><a href="#2018-01-08-Rensink">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Defining software change</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-01-08, 12:35, Hal B 2A</li>
+<li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/arend.rensink">Arend Rensink</a></li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+In this presentation I will take the position that it should be possible to study software change as though it were a natural phenomenon. I believe that a better fundamental understanding of this phenomenon is helpful, or even necessary, in getting a grip on the evolution and maintainability of software systems, which in turn is crucial in today's world where legacy systems are found to be an increasing problem.<br><br>The first question in such a study is how to <em>define</em> software change, the second is how to <em>measure</em> and <em>predict</em> it. In this presentation I will address the issue of definition. As an initial idea, I will take the view that a program (or software system) is essentially a directed acyclic graph, or possibly even a tree, and that the change from one program to another can be captured by partial tree morphisms (which I will call delta). The magnitude of a change thus corresponds to the size of a delta. On trees, this is quite similar, but not exactly the same, as the notion of tree edit distance that is relatively well-studied.<br><br>This is very preliminary work. I'd like to use the lunch colloquium as a brainstorm session to kill or fertilise these initial ideas.
+</details></li>
+</ul>
+<h3 id="2018-01-23-Kumar"><a href="#2018-01-23-Kumar">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Quantitative security and safety analysis with attack-fault trees</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-01-23, 12:35, Hal B 2A</li>
+<li><span class="title">Speaker</span>: Rajesh Kumar</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Cyber physical systems, like power plants, medical devices and data centers have to meet high standards, both in terms of safety (i.e. absence of unintentional failures) and security (i.e. no disruptions due to malicious attacks). This paper presents attack fault trees (AFTs), a formalism that marries fault trees (safety) and attack trees (security). We equip AFTs with stochastic model checking techniques, enabling a rich plethora of qualitative and quantitative analyses. Qualitative metrics pinpoint to root causes of the system failure, while quantitative metrics concern the likelihood, cost, and impact of a disruption. Examples are: (1) the most likely attack path; (2) the most costly system failure; (3) the expected impact of an attack. Each of these metrics can be constrained, i.e., we can provide the most likely disruption within time t and/or budget B. Finally, we can use sensitivity analysis to find the attack step that has the most influence on a given metric. We demonstrate our approach through three realistic cases studies.
+</details></li>
+</ul>
+<h3 id="2018-01-30-Fleur"><a href="#2018-01-30-Fleur">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Static Analysis of Symbolic Transition Systems with Goose</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-01-30, 12:35, Hal B 2A</li>
+<li><span class="title">Speaker</span>: Sebastiaan la Fleur</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+ING is working on a DSL called Rebel to be able to specify banking products from which code bases may be generated. The underlying formalism of Rebel is symbolic transition systems (STSs) which are directed graph structures with a set of state variables where each transition has a guard and a relation constraint. Transitions may be 'taken' for each state which is reachable in an origin node and which satisfies the guard. The relation specifies which states are reachable from the origin node to the destination node.<br><br>The main goal of our research is to find useful properties to verify for arbitrary STSs and an approach to verify these properties. We have found existing tools such as MCMT, nuXmv and Z3 (pdr) which are able to verify safety properties for infinite state systems; a class of systems to which STSs belong. Mappings have been found to specify arbitrary STSs in nuXmv and Z3 but evaluation has shown that certain issues exist which are significant for the ING use case. This has led to the development of the algorithm nicknamed Goose to verify more than safety properties for STSs. This talk will give an overview of the issues with existing systems and how Goose solves these issues. We will also show initial results which show that Goose is suitable for the ING usecase.
+</details></li>
+</ul>
+<h3 id="2018-02-08-Wiefferink"><a href="#2018-02-08-Wiefferink">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Verification of the Parallel Prefix Sum Program with VerCors</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-02-08, 15:45, Ravelijn 3336</li>
+<li><span class="title">Speaker</span>: Thijs Wiefferink</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+This project proves the parallel Prefix Sum program data race free. The program is intended for running on a GPU using OpenCL, the used algorithm is suitable for this purpose. The verification is done using Permissions Based Separation Logic and PVL (a toy language for verification purposes) to create a specification and VerCors to verify this specification. The Prefix Sum program has been proven data race free in this project. The result of the program has not yet been verified, but a specification has been made to start with this verification. During the project improvements have been made to VerCors by its authors to support this research and make future use easier.
+</details></li>
+<li><span class="title">Link</span>: <a href="https://vercors.ewi.utwente.nl">VerCors</a></li>
+</ul>
+<h3 id="2018-02-15-Petrucci"><a href="#2018-02-15-Petrucci">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Efficient Parameter Synthesis Using Optimized State Exploration Strategies</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-02-15, 15:45, Ravelijn 3336</li>
+<li><span class="title">Speaker</span>: Laure Petrucci</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Parametric timed automata are a powerful formalism to reason about, model and verify real-time systems in which some constraints are unknown, or subject to uncertainty. Parameter synthesis using parametric timed automata is very sensitive to the state space explosion problem. To mitigate this problem, we propose two new exploration orders, i.e. the “ranking strategy" and the "priority based strategy", and compare them with existing strategies. We consider both complete parameter synthesis, and counterexample synthesis where the analysis stops as soon as some parameter valuations are found. Besides, the ranking will be adapted in order to first synthesize only our desired parameters. Here, we discuss exploring strategy making parameter synthesizing more efficient. Experimental results using IMITATOR show that our new strategies significantly outperform existing approaches, especially in the counterexample synthesis.
+</details></li>
+</ul>
+<h3 id="2018-02-22-Sebastiaan"><a href="#2018-02-22-Sebastiaan">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">ST colloquium with Nedap</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-02-22, 15:45, Horst Toren 500B</li>
+<li><span class="title">Speaker</span>: Sebastiaan</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+</ul>
+<h3 id="2018-03-06-Kester"><a href="#2018-03-06-Kester">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">A System for Risk Assessment of Code Merges</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-03-06, 15:00, Zilverling 2042</li>
+<li><span class="title">Speaker</span>: Jan-Jelle Kester</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Merging different versions of a software program can result in broken code due to conflicting changes that are not detected by the line-based merge algorithms of many version control systems. For my master’s thesis I designed a system for detecting changes that, when combined, have side effects. For the detection I have come up with new, naive algorithms. At the moment more testing is still required, and for a future in the real world some improvements have to be made.
+</details></li>
+</ul>
+<h3 id="2018-03-08-Fehnker"><a href="#2018-03-08-Fehnker">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">The Smell of Processing</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-03-08, 15:45, Ravelijn 3336</li>
+<li><span class="title">Speaker</span>: <a href="https://researchers.mq.edu.au/en/persons/ansgar-fehnker/">Ansgar Fehnker</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Most novice programmers write code that contains design smells which indicates that they are not understanding and applying important design concepts. This is especially true for students in degrees where programming, and by extension software design, is only a small part of the curriculum.<br><br>This talk will discuss design smells in PROCESSING, a language for new media and visual arts derived from Java. Language features – as well as common practices in the PROCESSING community – lead to language-specific design smells. We extended PMD to detect these smells, and we applied the tool to student code, community code, and code examples used by textbooks and instructors. This analysis also gives a good sense of common design problems in PROCESSING, their prevalence in novice code, and the quality of resources that students use for reference.
+</details></li>
+</ul>
+<h3 id="2018-03-15-Nguyen"><a href="#2018-03-15-Nguyen">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Enhanced Distributed Behavioral Cartography of Parametric Timed Automata</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-03-15, 15:45, Ravelijn 3334</li>
+<li><span class="title">Speaker</span>: Hoang Gia Nguyen (LIPN, Univ. Paris 13 & CNRS)</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Parametric timed automata (PTA) allow the specification and verification of timed systems incompletely specified, or subject to future changes. The behavioral cartography splits the parameter space of PTA in tiles in which the discrete behavior is uniform. Applications include the optimization of timing constants, and the measure of the system robustness w.r.t. the untimed language. Here, we present enhanced distributed algorithms to compute the cartography efficiently. Experimental results show that our new algorithms significantly outperform previous distribution techniques.
+</details></li>
+</ul>
+<h3 id="2018-03-22-Safari"><a href="#2018-03-22-Safari">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Locality-Based Relaxation: An Efficient Method for GPU-Based Computation of Shortest Paths</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-03-22, 15:45, Ravelijn 3334</li>
+<li><span class="title">Speaker</span>: <a href="https://scholar.google.com/citations?user=C7qnLgUAAAAJ">Mohsen Safari</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Graph processing algorithms have a significant impact on several domains of applications as graphs are used to model conceptual networks, systems and natural phenomena. One of the most important problems in graph processing is the Single-Source Shortest Path (SSSP) problem that has applications in a variety of contexts (e.g., traffic routing, circuit design, formal analysis of computing systems). Due to the significance of the time/space efficiency of solving SSSP on large graphs, researchers have proposed parallel/distributed algorithms. Amongst these, the algorithms that harness the computational power of Graphical Processing Units (GPUs) using NVIDIA’s Compute Unified Device Architecture (CUDA) have attracted noticeable attention in research community. However, efficient utilization of the computational power of GPUs is a challenging (and problem-dependent) task. In this talk we present a highly efficient method that solves SSSP on GPUs for road networks with large dimensions.
+</details></li>
+</ul>
+<h3 id="2018-03-29-Katoen"><a href="#2018-03-29-Katoen">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">How to prove that a program almost surely terminate?</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-03-29, 15:45, Ravelijn 3336</li>
+<li><span class="title">Speaker</span>: <a href="https://personen.utwente.nl/j.p.katoen">Joost-Pieter Katoen</a> (FMT + RWTH Aachen)</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+A key question for a probabilistic program is whether the probability mass of all its diverging runs is zero, that is, that it terminates "almost surely". Proving that is a notoriously hard problem, it is Pi2-hard, to be precise. Whereas for ordinary programs a ranking (or variant) function suffices to prove certain termination, this is no longer the case for probabilistic programs.<br><br>In this talk, I'll present a new proof rule that allows for proving almost-sure termination for a rich set of programs and give some simple, though counter-intuitive examples of almost-surely terminating programs.
+</details></li>
+</ul>
+<h3 id="2018-04-26-Safari"><a href="#2018-04-26-Safari">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Computation and Communication-Efficient Algorithms for Solving the Shortest Path Problem on GPUs</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-04-26, 15:45, Ravelijn 3336</li>
+<li><span class="title">Speaker</span>: <a href="https://scholar.google.com/citations?user=C7qnLgUAAAAJ">Mohsen Safari</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+In my <a href="#2018-03-22-Safari">previous talk</a>, I introduced a vertex-based algorithm to solve Single Source Shortest Path (SSSP) problem in sparse graphs on GPUs. In this talk, I will describe a different algorithm, arc-based SSSP, to solve this problem in non-sparse graphs. Moreover, I will explain how we can solve Shortest Path Query Problem (SPQP) according to these two SSSP algorithms. Finally, I will show you the experimental results of our proposed algorithms.
+</details></li>
+</ul>
+<h3 id="2018-05-03-Laan"><a href="#2018-05-03-Laan">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">HermieLab: learning models of GUI-based Java programs made easy!</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-05-03, 15:45, Ravelijn 3334</li>
+<li><span class="title">Speaker</span>: Hans van der Laan</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+“The wealth of model-based techniques developed in Software Engineering such as model checking or model-based testing – is starkly contrasted with a frequent lack of formal models”*. However, don’t despair, a solution exists: Automata Learning. With automata learning, models of a target system can be reverse engineered by active interaction with it and reasoning about the observed output behavior. In practice, this has been used to learn models from various systems such as botnets, embedded control software and the biometric chips in our passports.<br><br>During this talk we will introduce the concepts of Automata Learning and show a framework we have developed on top of LearnLib, the most popular Automata Learning Library, which can be used to easily learn models of GUI-Based Java programs.<br><br>* = Isberner, Malte, Howar, Falk, and Steffen, Bernhard. The TTT Algorithm: A Redundancy-Free Approach to Active Automata Learning. In RV 2014, 307-322.
+</details></li>
+</ul>
+<h3 id="2018-05-17-Riemsdijk"><a href="#2018-05-17-Riemsdijk">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Formal Methods for Intimate Computing</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-05-17, 15:45, Ravelijn 3334</li>
+<li><span class="title">Speaker</span>: Birna van Riemsdijk</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Personal and intimate technologies such as mobile location sharing technology, quantified self, social media, high-tech fashion, and virtual coaches “come close” to us in our daily lives, affecting physical, personal and social aspects of our identity. Intimate computing is about creating software that can take into account people's vulnerability arising from the intimate nature of these technologies. As part of this broader aim, we investigate software that can adapt its behaviour to norms and values of people at run-time, in particular in the context of behaviour support technology. Viewing norms as expressions of desired behaviour, we use logic and accompanying formal semantics to make precise when people's behaviour can be viewed as norm compliant. In particular, considering the temporal nature of people's daily activities, we present recent explorations in defining a variant of the real-time temporal logic TPTL to represent and reason about activities of daily living. This logical framework forms the foundation for a generic framework for monitoring, reasoning, and supporting people in their daily lives with respect for their norms and values.
+</details></li>
+</ul>
+<h3 id="2018-05-24-Oortwijn"><a href="#2018-05-24-Oortwijn">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Combined Static and Runtime Verification of Distributed Objects</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2018-05-24, 15:45, Ravelijn 3334</li>
+<li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/wytse.oortwijn">Wytse Oortwijn</a></li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+During my research visit to Chalmers university in Gothenburg, Sweden, I worked on runtime verification of distributed Java programs in the context of the StaRVOOrS project. We target distributed Java programs written in the ProActive programming platform, which implements the "Active Objects" design pattern. In essence, ProActive allows to register Java objects as being 'active', thereby enabling other JVM instances to call the public methods of these objects, even by JVM instances that are located on different machines. Runtime verification is performed by assigning to each participating JVM instance a runtime monitor, which describes its allowed behaviour. To keep this setup compositional and efficient, we use assumption-commitment reasoning, so that the runtime monitors can efficiently distinguish between violations from the environment and (local) violations from the Java implementation that is being monitored.<br><br>In this informal talk I will give an overview of our verification approach and demonstrate this. I will also discuss how our approach can be combined with static verification.
+</details></li>
+</ul>
+<h3 id="2018-05-31-Bloemen"><a href="#2018-05-31-Bloemen">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Symbolically Aligning Observed and Modelled Behaviour and Maximizing Synchronization</span></h3>
 <ul>
 <li><span class="title">Time and place</span>: 2018-05-31, 15:45, Ravelijn 3334</li>
 <li><span class="title">Speaker</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
 <li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
 <li><span class="title">Materials</span>: <details>
 <summary>Abstract</summary>
-Conformance checking is a branch of process mining that aims to assess to what degree a given set of log traces and a corresponding reference model conform to each other. The state-of-the-art approach in conformance checking is based on the concept of alignments. Alignments express the observed behaviour in terms of the reference model while minimizing the number of mismatches between the event data and the model (using a function that maps log-model pairs to costs). The currently known best algorithm for constructing alignments applies the A* shortest path algorithm for each trace of event data.<br><br>In our ACSD'18 paper, we apply insights from the field of model checking to aid conformance checking. We investigate whether alignments can be computed efficiently via symbolic reachability with decision diagrams. We designed a symbolic algorithm for computing shortest-paths on graphs restricted to 0- and 1-cost edges (which is typical for alignments).<br><br>In our BPM'18 paper, we take a look at the cost function itself. The standard and oft-used cost-function treats mismatches in the model and log as equal. We consider a variant of this standard cost function which maximizes the number of correct matches instead. We study the effects of using this cost-function compared to the standard cost function. We also present a new algorithm for the computation of alignments by exploiting our cost function.
+Conformance checking is a branch of process mining that aims to assess to what degree a given set of log traces and a corresponding reference model conform to each other. The state-of-the-art approach in conformance checking is based on the concept of alignments. Alignments express the observed behaviour in terms of the reference model while minimizing the number of mismatches between the event data and the model (using a function that maps log-model pairs to costs). The currently known best algorithm for constructing alignments applies the A</em> shortest path algorithm for each trace of event data.<br><br>In our ACSD'18 paper, we apply insights from the field of model checking to aid conformance checking. We investigate whether alignments can be computed efficiently via symbolic reachability with decision diagrams. We designed a symbolic algorithm for computing shortest-paths on graphs restricted to 0- and 1-cost edges (which is typical for alignments).<br><br>In our BPM'18 paper, we take a look at the cost function itself. The standard and oft-used cost-function treats mismatches in the model and log as equal. We consider a variant of this standard cost function which maximizes the number of correct matches instead. We study the effects of using this cost-function compared to the standard cost function. We also present a new algorithm for the computation of alignments by exploiting our cost function.
 </details></li>
 </ul>
 <h3 id="2018-06-07-Hu"><a href="#2018-06-07-Hu">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">On the spectra of general random mixed graphs</span></h3>
@@ -320,7 +467,7 @@ In this lightweight pre-holidays presentation I will talk about how my military 
        — <a href="2027.html">2027</a> — <a href="2026.html">2026</a> — <a href="2025.html">2025</a> — <a href="2024.html">2024</a> — <a href="2023.html">2023</a> — <a href="2022.html">2022</a> — <a href="2021.html">2021</a> — <a href="2020.html">2020</a> — <a href="2019.html">2019</a> — <a href="2018.html">2018</a>
     </h2>
     <hr>
-      <p>Page generated on 2026-12-10.
+      <p>Page generated on 2026-12-11.
       All material on this website is © by FMT Colloquium speakers unless stated otherwise.
       <br>The list is maintained by <a href="mailto:v.zaytsev@utwente.nl">Vadim Zaytsev</a>.</p>
     </div>
