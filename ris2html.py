@@ -80,6 +80,7 @@ template = '''<!DOCTYPE html>
       li .title {{ font-weight: bolder; }}
       h3 .title {{ font-style: italic; color: #AF362F; }}
       h3 .kind {{ color: #148315; }}
+      h2 a:not(.this, .up) {{ font-size: smaller; }}
       a:link, a:visited {{ color: #4893B7; text-decoration: none; }}
       body {{ background-color: #f0f1f2; font-family: Arial, Helvetica, sans-serif; }}
     </style>
@@ -91,7 +92,7 @@ template = '''<!DOCTYPE html>
       </a>
       <h1>FMT Colloquium</h1>
       <h2>
-        <a href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">Upcoming</a>
+        <a class="up" href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">Upcoming</a>
         {1}
       </h2>
     </div>
@@ -103,7 +104,7 @@ template = '''<!DOCTYPE html>
     <hr>
     <div class="footer">
     <h2>
-    	<a href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">Upcoming</a>
+    	<a class="up" href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">Upcoming</a>
       {1}
     </h2>
     <hr>
@@ -214,6 +215,7 @@ for key in data:
 		text.append('</ul>')
 
 	with open(f'{key}.html', 'w', encoding='utf-8') as html:
-		html.write(template.format(key, nav, today, len(data[key]), '\n'.join(text)))
+		mynav = nav.replace(f'<a href="{key}', f'<a class="this" href="{key}')
+		html.write(template.format(key, mynav, today, len(data[key]), '\n'.join(text)))
 
 print(f'[DONE] {cx} entries in total visualised')
