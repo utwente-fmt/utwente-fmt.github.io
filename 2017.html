@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <title>FMT Colloquium (2017)</title>
+    <style media="screen">
+      .header, .footer h2 { text-align: center; }
+      .footer p { text-align: right; font-style: italic; font-size: smaller; }
+      h1 { margin-top: -.9em; }
+      li .title { font-weight: bolder; }
+      h3 .title { font-style: italic; color: #AF362F; }
+      h3 .kind { color: #148315; }
+      h2 a:not(.this, .up) { font-size: smaller; }
+      a:link, a:visited { color: #4893B7; text-decoration: none; }
+      body { background-color: #f0f1f2; font-family: Arial, Helvetica, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <a href="http://fmt.cs.utwente.nl/">
+        <img src="fmt.png" alt="Formal Methods and Tools" title="Formal Methods and Tools research group of the University of Twente">
+      </a>
+      <h1>FMT Colloquium</h1>
+      <h2>
+        <a class="up" href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">Upcoming</a>
+         — <a href="2027.html">2027</a> — <a href="2026.html">2026</a> — <a href="2025.html">2025</a> — <a href="2024.html">2024</a> — <a href="2023.html">2023</a> — <a href="2022.html">2022</a> — <a href="2021.html">2021</a> — <a href="2020.html">2020</a> — <a href="2019.html">2019</a> — <a href="2018.html">2018</a> — <a class="this" href="2017.html">2017</a>
+      </h2>
+    </div>
+    <h2>
+      List of presentations (20) in 2017
+    </h2>
+    <hr>
+    <h3 id="2017-07-04-Pol"><a href="#2017-07-04-Pol">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Generation of Sequential and Parallel Model-Checking Benchmarks</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-07-04, 12:30, Hal B 2B</li>
+<li><span class="title">Speaker</span>: <a href="https://www.cs.au.dk/~jaco/">Jaco van de Pol</a></li>
+<li><span class="title">Joint work with</span>: Marc Jasper + <a href="https://scholar.google.nl/citations?user=my0ip6sAAAAJ">Jeroen Meijer</a> + Bernhard Steffen</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Competitions and challenges can lead to scientific progress, since a whole community wants to produce the best results and starts building upon each other’s achievements.<br><br>The problem is how to generate benchmark problems that are really hard to solve, but for which the solutions are still known. We show how to solve this by synthesis and property-preserving transformations. In this way, the RERS challenge generates sequential C-code and parallel models, guaranteeing the validity of a number of predefined LTL or CTL properties.<br><br>Among the advanced techniques used are: synthesis algorithms, model checking, SAT solving, code motion, and refinement of modal transition  systems.<br><br> Invited lecture at ACSD/Petri Nets 2017
+</details></li>
+</ul>
+<h3 id="2017-07-11-Gerhold"><a href="#2017-07-11-Gerhold">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Model-Based Testing of Probabilistic Systems with Stochastic Time</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-07-11, 12:30, Hal B 2B</li>
+<li><span class="title">Speaker</span>: <a href="https://mgerhold.personalweb.utwente.nl/">Marcus Gerhold</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Model-Based testing is a method to automatically generate, execute and evaluate test cases, thus making the validation of software faster and cheaper. Over recent years a wide variety of testing frameworks was developed, capable of handling different system aspects such as functional properties, real-time or quantitative aspects.<br><br>In this talk we show how we extend our previous results that established an MBT framework capable of handling probabilistic aspects in a system specification by also incorporating stochastically delayed time.<br><br>We present a small case study in form of the Bluetooth Device Discovery Protocol to illustrate our method.
+</details></li>
+</ul>
+<h3 id="2017-08-04-Shukla"><a href="#2017-08-04-Shukla">⚓</a> ☐☐☐☐<span title="Friday">■</span> <span class="title">Biology, Graphs and reachability</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-08-04, 9:30, Zilverling 2126</li>
+<li><span class="title">Speaker</span>: Ankit Shukla</li>
+<li><span class="title">Chair</span>: <a href="https://www.linkedin.com/in/ida-den-hamer-86705625/">Ida den Hamer</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+A eukaryotic cell contains multiple membrane-bound compartments. Transport vesicles move cargo between these compartments, just as trucks move cargo between warehouses. These processes are regu lated by specific molecular interactions, as summarized in the Rothman- Schekman-Sudhof model of vesicle traffic. The whole structure can be represented as a transport graph: each organelle is a node, and each vesicle route is a directed edge. What constraints must such a graph satisfy, if it is to represent a biologically realizable vesicle traffic network? Graph connectedness is an informative feature: 2-connectedness is necessary and sufficient for mass balance, but stronger conditions are required to ensure correct molecular specificity.<br><br>We used quantifier-free Boolean satisfiability (SAT) and Bounded Model Checking (BMC) as a framework to discover and verify required graph constraints for biological realizability. The poor scalability of SAT model checkers often prevents their broad application. We were successfully able to scale our encoding to a several numbers of compartments (N=8). Model checker performs really well in comparison to simulation and statistical techniques, as we were able to efficiently predict results with more generalized and detailed witnesses to failure via SAT counter-examples. The other challenges in the project were due to non-support of quantification by our tool CBMC (C-Bounded Model Checker), which required us to specify properties with quantifier alternation by means of a technique of combining enumeration with non-determinism. We improved our encoding by modeling steady state and connectivity specification as a reachability constraints and used Z3 SMT solver to solve the same. Using our new novel encoding, we were able to scale to biological interesting results. To extract full power of formal methods we explored solutions to the problem with by trying advanced techniques to eliminate quantifiers. This allowed us to test a range of additional hypotheses of relating graph connectivity to the vesicular transport system. This talk will present our experience of this SAT application case-study.
+</details></li>
+</ul>
+<h3 id="2017-08-29-Ruijters"><a href="#2017-08-29-Ruijters">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Rare event simulation for dynamic fault trees</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-08-29, 12:30, Hal B 2B</li>
+<li><span class="title">Speaker</span>: Enno Ruijters</li>
+<li><span class="title">Joint work with</span>: Daniël Reijsbergen + Pieter-Tjerk de Boer + <a href="https://personen.utwente.nl/m.i.a.stoelinga">Mariëlle Stoelinga</a></li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Fault trees are a popular industrial method for reliability engineering, and Monte Carlo simulation is an important technique to estimate common dependability metrics from fault trees, such as the system reliability and availability. A severe drawback of Monte Carlo simulation is that the number of simulations required for accurate estimations grows extremely large in the presence of rare events. Failures of highly reliable systems are typically such rare events.<br><br>This presentation describes a novel method for rare event simulation of dynamic fault trees with repairs, that requires only a modest number of simulations while retaining statistically justified confidence intervals. Our method exploits the importance sampling technique for rare event simulation, together with a compositional state space generation method for dynamic fault trees.<br><br>We demonstrate our technique using three parameterized sets of case studies, showing that our method can handle fault trees that could not be evaluated with either existing analytical techniques, nor with standard simulation techniques.
+</details></li>
+<li><span class="title">Paper</span>: <a href="https://doi.org/10.1007/978-3-319-66266-4_2">DOI 10.1007/978-3-319-66266-4_2</a></li>
+</ul>
+<h3 id="2017-09-12-Oortwijn"><a href="#2017-09-12-Oortwijn">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">The VerCors Tool Set - Verification of Parallel and Concurrent Software</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-09-12, 12:30, Hal B 2B</li>
+<li><span class="title">Speaker</span>: <a href="https://people.utwente.nl/wytse.oortwijn">Wytse Oortwijn</a></li>
+<li><span class="title">Link</span>: <a href="https://vercors.ewi.utwente.nl">VerCors</a></li>
+</ul>
+<h3 id="2017-09-18-Jakubeit"><a href="#2017-09-18-Jakubeit">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">NewHope for ARM - An Efficient Implementation of the Post-Quantum Ephemeral Key Exchange NewHope for the ARMv6-M Architecture</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-09-18, 14:00, Carré 1333</li>
+<li><span class="title">Speaker</span>: Philipp Jakubeit</li>
+<li><span class="title">Chair</span>: <a href="https://www.linkedin.com/in/ida-den-hamer-86705625/">Ida den Hamer</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+This presentation starts by sketching the relevance of quantum resistant cryptography in the near future. It gives a short overview of potential mathematical problems to build upon. After this introduction, it dives into the mathematical background information and details of our ARM Cortex-M0 implementation of the post-quantum key exchange NewHope. NewHope was designed and published in 2015 by Alkim, Ducas, Pöppelmann and Schwabe. It bases its security claims on lattice problems, the ring-learning-with-errors problem which is reducible to the shortest vector problem. No quantum algorithm is known which could solve them in polynomial time.<br><br>Actors like the NIST, the NSA or the Tor project have recognized the relevance of post-quantum cryptography. Key exchanges prove relevant as they form the basis of forward secrecy in a world with large-scale quantum computers at the horizon. These key exchanges must be designed and proven to be efficiently implementable. We performed an implementation of NewHope on the embedded ARMv6M architecture based Cortex-M0. The main computation of the key exchange lies in computing the multiplication of polynomials. We optimized this multiplication realized by the number theoretic transform by 54% compared to the reference implementation and by 6% to 45% compared to research in the literature.
+</details></li>
+</ul>
+<h3 id="2017-09-19-Biagi"><a href="#2017-09-19-Biagi">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Exploiting Non-deterministic Analysis in the Integration of Transient Solution Techniques for Markov Regenerative Processes</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-09-19, 12:30, Hal B 2B</li>
+<li><span class="title">Speaker</span>: Marco Biagi</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Transient analysis of Markov Regenerative Processes (MRPs) can be performed through the solution of Markov renewal equations defined by global and local kernels, which respectively characterize the occurrence of regenerations and transient probabilities between them. To derive kernels from stochastic models (e.g., stochastic Petri nets), existing methods exclusively address the case where at most one generally-distributed timer is enabled in each state, or where regenerations occur in a bounded number of events. In this work, we analyze the state space of the underlying timed model to identify epochs between regenerations and apply distinct methods to each epoch depending on the satisfied conditions. For epochs not amenable to existing methods, we propose an adaptive approximation of kernel entries based on partial exploration of the state space, leveraging heuristics that permit to reduce the error on transient probabilities. The case study of a polling system with generally-distributed service times illustrates the effect of these heuristics and how the approach extends the class of models that can be analyzed.
+</details></li>
+</ul>
+<h3 id="2017-09-25-Fattohi"><a href="#2017-09-25-Fattohi">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Competitive Online Virtual Cluster Embedding Algorithms</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-09-25, 9:00, Zilverling 2126</li>
+<li><span class="title">Speaker</span>: Feras Fattohi</li>
+<li><span class="title">Chair</span>: <a href="https://www.linkedin.com/in/ida-den-hamer-86705625/">Ida den Hamer</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Cloud providers offer an abundant amount of computational and network resources to tenants. Recently, researchers have focused on guaranteeing network performance (Quality-of-Service) inside the data center to improve the predictability of services. In particular, the virtual cluster abstraction has arisen as a simple model for services in the cloud.  While related work mostly considers online algorithms for embedding virtual clusters inside data centers, no competitive online algorithms are known thus far. Competitiveness here refers to a performance guarantee on the achieved overall revenue by the cloud provider compared to the optimal (offline) solution.<br><br>Accordingly, the objective of the thesis is to develop and evaluate competitive online virtual cluster embedding algorithms. In particular, from a theoretic side obtaining competitive algorithms that minimize resource violations are seeked while from a practical side, the impact of more advanced admission control schemes will be studied in computational valuations.
+</details></li>
+</ul>
+<h3 id="2017-09-26-Jansen"><a href="#2017-09-26-Jansen">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Graph-based Abstract Interpretation for Pointer Programs</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-09-26, 12:30, Hal B 2B</li>
+<li><span class="title">Speaker</span>: Christina Jansen</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+The automated analysis and verification of pointer-manipulating programs operating on a heap is a challenging task. It requires abstraction techniques for dealing with complex program behaviour and unbounded state spaces that arise from both dynamic data structures and recursive procedures. In this talk I am going to present a static analysis for pointer programs, which fits into the standard abstract interpretation framework. Its abstraction and (local) concretisation functions are defined by graph grammar application, more precisely utilising hyperedge replacement grammars. We will have a look into the prototypic analysis tool Attestor and briefly consider some case studies including list reversal, the Deutsch-Schorr-Waite tree traversal algorithm and operations on AVL tree. Moreover I will give a glimpse on an extension of the approach featuring an interprocedural as well as thread-modular analysis.
+</details></li>
+</ul>
+<h3 id="2017-10-03-Pol"><a href="#2017-10-03-Pol">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Distributed Binary Decision Diagrams for Model Checking</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-10-03, 12:35, Hal B 2B</li>
+<li><span class="title">Speaker</span>: <a href="https://www.cs.au.dk/~jaco/">Jaco van de Pol</a></li>
+<li><span class="title">Joint work with</span>: <a href="https://people.utwente.nl/wytse.oortwijn">Wytse Oortwijn</a> + <a href="https://www.tvandijk.nl/">Tom van Dijk</a></li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+I will give a high-level introduction on model checking with LTSmin, Then I will focus on one technique, symbolic model checking, which is based on Binary Decision Diagrams. Finally, I will present a distributed implementation of Binary Decision Diagrams and present some experiments.<br><br>This research won the best-paper award at SPIN 2017.
+</details></li>
+<li><span class="title">Paper</span>: <a href="https://doi.org/10.1145/3092282.3092284">DOI 10.1145/3092282.3092284</a></li>
+</ul>
+<h3 id="2017-10-10-Schivo"><a href="#2017-10-10-Schivo">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Efficient Domain-Specific Tool Development for UPPAAL via Model-Driven Engineering</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-10-10, 12:35, Hal B 2B</li>
+<li><span class="title">Speaker</span>: Stefano Schivo</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+We propose a model-driven engineering approach that facilitates the production of tool chains that use the popular model checker Uppaal as a back-end analysis tool. In this approach, we introduce a metamodel for Uppaal’s input model, containing both timed-automata concepts and syntax-related elements for C-like expressions. We also introduce a metamodel for Uppaal’s query language to specify temporal properties; as well as a metamodel for traces to interpret Uppaal’s counterexamples and witnesses. The approach provides a systematic way to build software bridging tools (i.e., tools that translate from a domain-specific language to Uppaal’s input language) such that these tools become easier to debug, extend, reuse and maintain. We demonstrate our approach on five different domains: cyber-physical systems, hardware-software co-design, cyber-security, reliability engineering and software timing analysis.
+</details></li>
+</ul>
+<h3 id="2017-10-12-University"><a href="#2017-10-12-University">⚓</a> ☐☐☐<span title="Thursday">■</span>☐ <span class="title">Software Technology Colloquium First Edition: “Solving legacy and complexity with Rebel”</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-10-12, 16:00, Zilverling 2042</li>
+<li><span class="title">Speaker</span>: Corebank University (ING)</li>
+<li><span class="title">Chair</span>: Sebastiaan la Fleur</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+ING is currently struggling with an enormous amount of software complexity and legacy in a world where regulations and laws are changing every day. New releases of systems are needed on a regular basis. ING struggles to keep up while preserving the reliability and other quality measures which are expected of a bank. Corebank University (ING R&D) is searching for ways to improve or even solve the issues ING is currently facing. Currently they are constructing the DSL language Rebel and are researching how this DSL can be used to generate, verify and test code. With Rebel at its core, the goal is to generate a complete new ecosystem which can be easily and reliability regenerated whenever necessary. Changes are made to specifications and not to the verified code generator. The generated target language is Scala which allows for a hybrid imperative and functional code base while the transactional and storage concerns are handled by Akka.<br><br>With this edition of the ST Colloquium, ING will delve deep within this new technology stack and explain its architecture, code generation principles, use cases and formal methods. You are invited to see the status on this research and to ask critical questions within a discussion-based talk.
+</details></li>
+</ul>
+<h3 id="2017-10-16-Budde"><a href="#2017-10-16-Budde">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Better Automated Importance Splitting for Transient Rare Events</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-10-16, 12:35, Hal B 2B</li>
+<li><span class="title">Speaker</span>: <a href="https://orbit.dtu.dk/en/persons/carlos-esteban-budde/">Carlos Budde</a> (FMT)</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Statistical model checking uses simulation to overcome the state space explosion problem in formal verification. Yet its runtime explodes when faced with rare events, unless a rare event simulation method like importance splitting is used. The effectiveness of importance splitting hinges on nontrivial model-specific inputs: an importance function with matching splitting thresholds. This prevents its use by non-experts for general classes of models. In this paper, we propose new method combinations with the goal of fully automating the selection of all parameters for importance splitting. We focus on transient (reachability) properties, which particularly challenged previous techniques, and present an exhaustive practical evaluation of the new approaches on case studies from the literature. We find that using Restart simulations with a compositionally constructed importance function and thresholds determined via a new expected success method most reliably succeeds and performs very well. Our implementation within the Modest Toolset supports various classes of formal stochastic models and is publicly available.
+</details></li>
+<li><span class="title">Link</span>: <a href="https://www.modestchecker.net">Modest Toolset</a></li>
+</ul>
+<h3 id="2017-10-23-Joosten"><a href="#2017-10-23-Joosten">⚓</a> <span title="Monday">■</span>☐☐☐☐ <span class="title">Graph Saturation for Logic Programming for Graph Transformations for</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-10-23, 12:35, Hal B 2B</li>
+<li><span class="title">Speaker</span>: Sebastiaan Joosten</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+As a distinction between low-level and high-level programming, one might say that a low-level program manipulates the computer memory: a sequence of bits, whereas a high-level program manipulates structured data. Graphs are a generic way to model data structures, and therefore a graph transformation is a high-level program.<br><br>In this talk, we describe a part of a program I built, Amperspiegel. Amperspiegel describes graph transformations in a high level way, through a form of logic programming (though in a language different from Prolog). True to the paradigm of seeing programs as graph transformations, the engine to evaluate the logic program is implemented as a graph transformation. This particular graph transformation is a saturation procedure that uses ideas from graph rewriting.
+</details></li>
+</ul>
+<h3 id="2017-10-31-Kechagia"><a href="#2017-10-31-Kechagia">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Using Type Checking to Guard Risky APIs from Runtime Exceptions</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-10-31, 12:35, Hal B 2B</li>
+<li><span class="title">Speaker</span>: Maria Kechagia</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+We propose to configure at compile time the checking associated with Application Programming Interfaces' methods that can receive possibly malformed values (e.g. erroneous user inputs and problematic retrieved records from databases) and thus cause application execution failures. To achieve this, we design a type system that guarantees that methods receiving potentially erroneous input catch the corresponding exceptions. Our system also identifies redundant exception handling when methods receive input that its correctness can be verified at compile time. We believe that our technique can improve Java developers' productivity, by using exception handling only when it is required, and ensure client applications' stability. For the evaluation of our system, we have checked open source Java projects using our approach.
+</details></li>
+</ul>
+<h3 id="2017-11-14-Li"><a href="#2017-11-14-Li">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Graph parameters and chemistry: the augmented Zagreb index</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-11-14, 12:35, Hal B 2B</li>
+<li><span class="title">Speaker</span>: Fengwei Li</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+In theoretical chemistry and biology, molecular descriptors are used for modeling structural information of molecules, with the purpose of capturing interesting physical and chemical properties of these molecules in single numerical values. These molecular descriptors are also referred to as topological indices. Over the years, many topological indices have been introduced.  In this presentation, we introduce and study the augmented Zagreb index (AZI index for short), which has been proven to be a valuable predictive index in the study of the heat of formation in octanes and heptanes. We give an expression for the AZI index of f-benzenoid systems in terms of their inlet features, and deduce the minimal and maximal value of the AZI index over the set of cata-catacondensed f-benzenoid systems. We also discuss the minimal values of the AZI indices of f-benzenoid systems with a given number of hexagons.  Finally, we present several sharp upper bounds on the AZI index of graphs with fixed parameters such as the independence number, the edge-connectivity and the chromatic number respectively, and characterize the corresponding extremal graphs.
+</details></li>
+</ul>
+<h3 id="2017-11-21-Pérez"><a href="#2017-11-21-Pérez">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Logical Foundations for Message-Passing Concurrency</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-11-21, 12:35, Hal B 2A</li>
+<li><span class="title">Speaker</span>: Jorge A. Pérez</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+The so-called Curry-Howard(-de Bruijn) isomorphism is key to the theory of programming languages: it tightly relates, on the one hand, logical propositions and types; on the other hand, it connects proofs and functional programs. This isomorphism has proved essential to endow reasoning techniques over sequential programs with clean principles, which have both operational and logical meanings.<br><br>In 2010, Caires and Pfenning put forward an interpretation of linear logic propositions as session types for communicating processes.  Remarkably, this result defines a propositions-as-types/proofs-as-programs correspondence, in the style of the Curry-Howard isomorphism, but in the context of message-passing, concurrent processes in the pi-calculus.<br><br>In this talk, I will give an overview to Caires and Pfenning's interpretation, from the perspective of languages for concurrency. I will also overview two recent further developments:<br><br>- The first concerns the analysis of choreographies (multiparty protocols) using the (binary) type discipline induced by Caires and Pfenning's interpretation.<br><br>- The second result extends Caires and Pfenning's interpretation with (internal) non-determinism and abortable behaviors.<br><br>If time permits, I will also discuss ongoing work aimed at systematising different type systems for concurrency under the canonical perspective of Caires and Pfenning's interpretation.
+</details></li>
+</ul>
+<h3 id="2017-11-28-Hartmanns"><a href="#2017-11-28-Hartmanns">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Efficient Statistical Model Checking of Probabilistic Timed Automata with Nondeterminism</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-11-28, 12:35, Hal B 2A</li>
+<li><span class="title">Speaker</span>: <a href="https://arnd.hartmanns.name/">Arnd Hartmanns</a> (FMT)</li>
+<li><span class="title">Joint work with</span>: Pedro D'Argenio + Sean Sedwards</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Probabilistic timed automata are a formal model for real-time systems with discrete probabilistic and nondeterministic choices. To overcome the state space explosion problem of exhaustive verification, a statistical model checking approach that soundly treats nondeterminism to approximate maximum and minimum reachability probabilities has recently become available. Its use of difference-bound matrices to handle continuous real time however leads to poor performance: most operations are cubic or even exponential in the number of clock variables. In this talk, I present a novel region-based approach and data structure that reduce the complexity of all operations to being linear. It relies on a particular mapping between symbolic regions and concrete representative valuations. Using an implementation within the Modest Toolset, I show that the new approach is not only easier to implement, but indeed significantly outperforms all current alternatives on standard benchmark models. These results are based on joint work with Pedro D'Argenio and Sean Sedwards that will be presented at the Winter Simulation Conference on December 5.
+</details></li>
+<li><span class="title">Link</span>: <a href="https://www.modestchecker.net">Modest Toolset</a></li>
+<li><span class="title">Paper</span>: <a href="https://doi.org/10.1109/WSC.2017.8247885">DOI 10.1109/WSC.2017.8247885</a></li>
+</ul>
+<h3 id="2017-11-28-Noltes"><a href="#2017-11-28-Noltes">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">Software Technology Colloquium Second First Edition</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-11-28, 15:35, Zilverling 2042</li>
+<li><span class="title">Speaker</span>: Pepijn Noltes (Thales)</li>
+<li><span class="title">Chair</span>: Sebastiaan la Fleur</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+Just a reminder that the Software Technology Colloquium is coming up (details in the previous mail of this thread). Thales will be sending Pepijn Noltes to give us a tech demo and high-level overview on how Thales develops software for radar systems.<br><br>Schedule:<br><br>15:45 - 16:00 Walk-in<br><br>16:00 - 16:15 Announcements & introduction<br><br>16:15 - 16:45 Presentation part 1<br><br>16:45 - 17:00 Break<br><br>17:00 - 17:30 Presentation part 2<br><br>17:30 - 17:45 Questions<br><br>17:45 - 18:15 Informal drinks & discussions
+</details></li>
+</ul>
+<h3 id="2017-12-19-Coenraad"><a href="#2017-12-19-Coenraad">⚓</a> ☐<span title="Tuesday">■</span>☐☐☐ <span class="title">A Tool for Improved Static Type Inference for Ruby</span></h3>
+<ul>
+<li><span class="title">Time and place</span>: 2017-12-19, 12:35, Hal B 2A</li>
+<li><span class="title">Speaker</span>: Twan Coenraad</li>
+<li><span class="title">Chair</span>: <a href="https://scholar.google.nl/citations?user=-aYkxikAAAAJ">Vincent Bloemen</a> (FMT)</li>
+<li><span class="title">Materials</span>: <details>
+<summary>Abstract</summary>
+For this graduation project, a tool is build in Ruby to analyze Ruby source
+</details></li>
+</ul>
+    <hr>
+    <div class="footer">
+    <h2>
+    	<a class="up" href="https://www.utwente.nl/en/eemcs/fmt/neo-group-colloquium/2026/9/999538/upcoming-fmt-group-colloquia">Upcoming</a>
+       — <a href="2027.html">2027</a> — <a href="2026.html">2026</a> — <a href="2025.html">2025</a> — <a href="2024.html">2024</a> — <a href="2023.html">2023</a> — <a href="2022.html">2022</a> — <a href="2021.html">2021</a> — <a href="2020.html">2020</a> — <a href="2019.html">2019</a> — <a href="2018.html">2018</a> — <a class="this" href="2017.html">2017</a>
+    </h2>
+    <hr>
+      <p>Page generated on 2026-12-15.
+      All material on this website is © by FMT Colloquium speakers unless stated otherwise.
+      <br>The list is maintained by <a href="mailto:v.zaytsev@utwente.nl">Vadim Zaytsev</a>.</p>
+    </div>
+  </body>
+</html>
