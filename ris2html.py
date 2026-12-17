@@ -127,7 +127,7 @@ with open('people.csv', 'r', encoding='utf-8') as people:
 		people_links[values[0]] = values[2]
 
 lines = []
-for csv in Path().glob('*.ris'):
+for csv in Path().glob('data/*.ris'):
 	cx = 0
 	with open(csv, 'r', encoding='utf-8') as ris:
 		for line in ris.readlines():

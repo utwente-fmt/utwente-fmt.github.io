@@ -1,0 +1,9 @@
+TY  - ADVS
+DS  - https://web.archive.org/web/20190507054153/https://fmt.ewi.utwente.nl/news/events/view/589/
+DA  - 2019-05-09, 15:45, Ravelijn 3231
+AU  - Ansgar Fehnker (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - A Distributed Blockchain Model of Selfish Mining
+AB  - Bitcoin miners expect a reward proportional to the computational power they provide to the network. However, Eyal and Sirer introduced a strategy for a miner to time the publishing of blocks that will give them a significant edge in profits. This talk will introduce a Uppaal-SMC model of honest and selfish mining pools. It was used to analyse the mining process in the presence of network delay and takes into account the distributed nature of the process. The analysis shows what effects selfish mining would have on the share of profits, but also on the number of orphaned blocks in the blockchain. This analysis allows us to compares those results to real-world data,  to establish if there is evidence for the presence of selfish miners.
+LK  - https://uppaal.org
+ER  - 

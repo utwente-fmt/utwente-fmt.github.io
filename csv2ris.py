@@ -102,7 +102,7 @@ with open('people.csv', 'r', encoding='utf-8') as people:
 		for aka in values[3:]:
 			alias[aka] = values[0]
 
-with open('archive.ris', 'w', encoding='utf-8') as ris:
+with open('data/nhat.ris', 'w', encoding='utf-8') as ris:
 	with open('archive1.csv', 'r') as csvfile:
 		xlsreader = csv.reader(csvfile, delimiter=';')
 		header = True
@@ -266,6 +266,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 					ris.write(f'LK  - {link}\n')
 			ris.write(f'ER  - \n')
 			ris.write('\n')
+with open('data/stefano.ris', 'w', encoding='utf-8') as ris:
 	with open('archive2.csv', 'r') as csvfile:
 		xlsreader = csv.reader(csvfile, delimiter=';')
 		header = True
