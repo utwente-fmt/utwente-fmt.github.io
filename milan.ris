@@ -1,0 +1,9 @@
+TY  - ADVS
+DS  - Milan’s email archive
+DA  - 2022-05-12
+AU  - Milan Lopuhaä-Zwakenberg (FMT)
+ED  - Stefano Nicoletti (FMT)
+TI  - Attack tree metrics are operad algebras
+AB  - Attack trees (ATs) are an important model for security analysis. Security is quantified through AT metrics, that assign a security value to the system based on the values of low-level attack steps.  However, quantitative analysis is hampered by several problems: existing formal approaches do not capture all metrics, different formal approaches lead to incompatible definitions, and every extension of the AT formalism requires a new analysis. In this talk, I show that the mathematical theory of operad algebras provides a natural language for describing general AT metrics, that can be used for multiple extensions of ATs. Furthermore, operad algebras neatly connect to category theory, and many properties of AT metrics can be framed in terms of categories.
+L1  - slides/2022-05-12.pdf
+ER  - 

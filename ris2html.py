@@ -57,6 +57,8 @@ def name_this_uri(x, simple=False):
 def linkify(x, simple=False):
 	if x.find(' + ') > -1:
 		return ' + '.join([linkify(z) for z in x.split(' + ')])
+	if simple and x.startswith('slides/'):
+		return f'<a href="{x}">{x.split('/')[-1]}</a>'
 	if x.startswith('http'):
 		return name_this_uri(x, simple)
 	if x.find(' (') > -1:
