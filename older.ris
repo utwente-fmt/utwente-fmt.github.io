@@ -1397,3 +1397,21 @@ ED  - Enno Ruijters (FMT) + Inter-<em>Actief</em>
 TI  - Is your software on dope?: Formal analysis of surreptitiously “enhanced” programs.
 AB  - Usually, it is the software manufacturer who employs verification or testing to ensure that the software embedded in a device meets its main objectives. However, these days we are confronted with the situation that economical or technological reasons might make a manufacturer become interested in the software slightly deviating from its main objective for dubious reasons. Examples include lock-in strategies and the NOx emission scandals in automotive industry. This phenomenon is what we call software doping. It is turning more widespread as software is embedded in ever more devices of daily use.\nThe primary contributions of the presentation is to provide a hierarchy of simple but solid formal definitions that enable to distinguish whether a program is clean or doped. Moreover, we show that these characterisations provide an immediate framework for analysis by using already existing verification techniques. We exemplify this by applying self-composition on sequential programs and model checking of HyperLTL formulas on reactive models.
 ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2017-01-17, 12:30, Ravelijn 1501
+AU  - Pedro R. D’Argenio (Cordoba)
+ED  - Enno Ruijters (FMT) + Inter-<em>Actief</em>
+TI  - Is your software on dope?: Formal analysis of surreptitiously “enhanced” programs.
+AB  - Usually, it is the software manufacturer who employs verification or testing to ensure that the software embedded in a device meets its main objectives. However, these days we are confronted with the situation that economical or technological reasons might make a manufacturer become interested in the software slightly deviating from its main objective for dubious reasons. Examples include lock-in strategies and the NOx emission scandals in automotive industry. This phenomenon is what we call software doping. It is turning more widespread as software is embedded in ever more devices of daily use.\nThe primary contributions of the presentation is to provide a hierarchy of simple but solid formal definitions that enable to distinguish whether a program is clean or doped. Moreover, we show that these characterisations provide an immediate framework for analysis by using already existing verification techniques. We exemplify this by applying self-composition on sequential programs and model checking of HyperLTL formulas on reactive models.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-12-06, 12:30, Hal B 2A
+AU  - Mariëlle Stoelinga (FMT)
+ED  - Enno Ruijters (FMT)
+TI  - How risk happens, and stochastic model checking can help
+AB  - How do we ensure that self-driving cars, nuclear power plants and Internet-of-things devices are safe and reliable? That is the topic of risk management. Fault tree analysis is a very popular technique here, deployed by many institutions like NASA, ESA, Honeywell, Airbus, the FDA, Toyota, Shell etc.\nIn this presentation, I will elaborate how the deployment of stochastic model checking can improve the capabilities of fault tree analysis, making them more powerful, flexible and efficient, allowing one to analyze a richer variety of questions faster.\nOne crucial element in reliability engineering is maintenance. Maintenance reduced the number of failures and extends a system's life time. At the same time, maintenance is expensive, as it requires specialized personnel and equipment. As such, maintenance is a multi-objective optimization problem, trading of (planned / unplanned) downtime, and several cost parameters.\nFinally, I will report on our experience with the application and validation of these techniques in industrial practice; in particular in the railroad and nuclear domain.
+ER  - 
