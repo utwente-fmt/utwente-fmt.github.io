@@ -43,3 +43,72 @@ ED  - Rajesh Kumar (FMT)
 TI  - Model-based Critical Path Analysis and Deriving Models from the Source Code Using Model-Transformation Techniques
 AB  - To support the automation of verification of models derived from source code and to provide a suitable platform for the experiments, we have developed a model transformation framework using model-driven engineering techniques. We automatically derive control-flow model from source code and subsequently, apply a group of transformations to this model to get a timed-automata model compatible with UPPAAL. The framework can be extended by adding new meta-models with related model instances and new model transformations while existing modules and meta-models can be reused. This helps us to reuse the framework for variety of purposes and example cases.
 ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-02-03, 12:30, Hal B 2F
+AU  - Marcus Gerhold (FMT)
+ED  - Rajesh Kumar (FMT)
+TI  - ioco theory for probabilistic automata
+AB  - A number of MBT frameworks have been developed to test systems with real-time, continuous behaviour, symbolic data and quantitative system aspects. Notably, these frameworks are all based on Tretmans' classical input/output conformance (ioco) framework. However, a model-based test theory handling probabilities does not yet exist.\nIn this presentation, we recall the classical ioco theory and present the ingredients for such a probabilistic test theory. We define the pioco relation and show that it conservatively extends ioco and describe concepts of test case, execution and evaluation.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-01-27, 12:30, Hal B 2F
+AU  - Stefano Schivo (FMT)
+ED  - Rajesh Kumar (FMT)
+TI  - ANIMO - an update/introduction
+AB  - ANIMO (Analysis of Networks with Interactive Modeling) is a software tool developed for biologists with the help of biologists. Its objective is to help understand how the networks that drive cellular life work, and how they direct the response to external stimuli (medicines, changes in the environment etc). Those networks are very complex, and sometimes expert biologists have a hard time keeping track of "what is going on there". Biologists feel the need to formalize their (group's) current knowledge on biological networks, so that they can better plan, integrate and share the research carried out in the laboratory. However, training in formal methods is definitely not one of the strong points of a biology curriculum. ANIMO was built to bridge the gap between biology and formal methods, allowing to produce models and analyze them with the proper tools, without the necessity to learn about new formalisms.\nThe presentation comes (mostly) from courses aimed at biology/medicine students, so it can also be interesting to see how "they" see "us" ;)
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-01-20, 12:30, Hal B 2F
+AU  - Tom van Dijk (FMT)
+ED  - Rajesh Kumar (FMT)
+TI  - IC3: Incremental Induction; SAT-based Model Checking Without Unrolling
+AB  - In recent years a trending topic in Model Checking is using sophisticated techniques based around SAT checkers. These tools take a Boolean satisfiability problem, typically formulated as a set of clauses, and either return a satisfying assignment or a proof of unsatisfiability. This allows model checking without creating BDD representations of states and transitions, thus allowing checking much larger systems than in BDD-based symbolic model checking. A famous example is Bounded Model Checking, based around unrolling the transition relation for a bounded number of steps. While this method is great for finding bugs in a limited number of steps, it is much harder to prove correctness of a system, i.e., the inductive strengthening of some property. A new approach that is effective in proving the correctness of systems is called IC3. IC3 is based on incrementally refining abstractions of the state space based on counterexamples to induction and it is this topic that will be presented and discussed during the lunch lecture.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-01-13, 12:30, Hal B 2F
+AU  - Arend Rensink (FMT)
+ED  - Rajesh Kumar (FMT)
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-12-16, 12:30, Carré 2G
+AU  - Jeroen Vonk
+ED  - Afshin Amighi (FMT)
+TI  - Test guidance for the Nedap test automation tool
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-12-09, 12:30, Carré 2G
+AU  - Yanbo Zhang
+ED  - Afshin Amighi (FMT)
+TI  - The story of Ramsey numbers
+AB  - In this presentation, we give a very brief introduction to Ramsey theory. We present four classical theorems in the theory, and pay much attention to generalization and specialization. We also narrate some stories of how the theorems were found and people who found them. Then we introduce our works on graph Ramsey theory.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-11-25, 12:30, Carré 2G
+AU  - Lesley Wevers
+ED  - Afshin Amighi (FMT)
+TI  - Analysis of the Behaviour of Online Transactional Schema Transformations
+AB  - We want to draw the attention of the database community to the problem of online schema changes: changing the schema of a database without blocking concurrent transactions. We have identified important classes of relational schema transformations that we want to perform online, and we have identified general requirements for the mechanisms that execute these transformations. Using these requirements, we have developed an experiment based on the standard TPC-C benchmark to assess the behaviour of existing systems. We look at PostgreSQL, which does not support online schema changes; MySQL, which supports basic online schema changes; and pt-online-schema-change, which is a tool for MySQL that uses triggers to implement online schema changes. We found that none of the existing systems fulfill our requirements. In particular, existing non-blocking solutions can not maintain the ACID guarantees when composing schema transformations. This leads to intermediate states being exposed to database programs, which are non-trivial to handle correctly. As a solution direction, we propose lazy schema transformations, which can naturally be composed into complex schema transformations that properly guarantee the ACID properties, and which have minimal impact on concurrent transactions.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-11-18, 12:30, Carré 2G
+AU  - Sebastian Junges
+ED  - Afshin Amighi (FMT)
+TI  - Graph rewriting on Dynamic Fault Trees for faster state space generation
+AB  - Fault Tree Analysis is a widespread industrial standard for Reliablility, Availabilty, Maintainability & Safety (RAMS) analysis.\nDynamic Fault Trees (DFTs) are a particular expressive modeling language for FTA, which extend standard fault trees with order-dependent failures and spare management.\nThe omni-present state space explosion also applies to DFTs. While compositional semantics as presented in (1) efficiently reduce the resulting state space of the underlying model, the state space generation time still poses challenges. Inspired by the observation that the size of many DFTs can be reduced on the level of DFTs, we propose a framework for graph rewriting on fault trees. First results indicate that the underlying state space of the reduced fault trees is generated notably faster.\nIn this presentation, we introduce DFTs and give examples for reductions that can be obtained. We then shortly sketch the underlying theory - from a denotational-style semantics to a proper embedding in graphs for rewriting. Afterwards, we shortly present the implementation in Groove (2).\n(1) Boudali, H. and Crouzen, P. and Stoelinga, M.I.A. (2010) A Rigorous, Compositional, and Extensible Framework for Dynamic Fault Tree Analysis. IEEE Transactions on Dependable and Secure Computing, 7 (2). pp. 128-143. ISSN 1545-5971\n(2) Ghamarian, A.H. and de Mol, M.J. and Rensink, A. and Zambon, Eduardo and Zimakova, M.V. (2012) Modelling and analysis using GROOVE. International journal on software tools for technology transfer, 14 (1). pp. 15-40. ISSN 1433-2779.
+ER  - 

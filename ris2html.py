@@ -178,7 +178,10 @@ for key in data:
 		else:
 			suffix = ''
 		if 'DS' in entry:
-			src = f' title="Source: {entry['DS']}"'
+			if entry['DS'].startswith('https://web.archive.org/'):
+				src = f' title="Source: Internet Archive Wayback Machine"'
+			else:
+				src = f' title="Source: {entry['DS']}"'
 		else:
 			src = ''
 			print(f'[WARN] Entry {entry_id} has not DS!')
