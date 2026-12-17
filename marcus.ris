@@ -1394,16 +1394,7 @@ DS  - Marcus’s email archive
 DA  - 2017-01-17, 12:30, Ravelijn 1501
 AU  - Pedro R. D’Argenio (Cordoba)
 ED  - Enno Ruijters (FMT) + Inter-<em>Actief</em>
-TI  - Is your software on dope?: Formal analysis of surreptitiously “enhanced” programs.
-AB  - Usually, it is the software manufacturer who employs verification or testing to ensure that the software embedded in a device meets its main objectives. However, these days we are confronted with the situation that economical or technological reasons might make a manufacturer become interested in the software slightly deviating from its main objective for dubious reasons. Examples include lock-in strategies and the NOx emission scandals in automotive industry. This phenomenon is what we call software doping. It is turning more widespread as software is embedded in ever more devices of daily use.\nThe primary contributions of the presentation is to provide a hierarchy of simple but solid formal definitions that enable to distinguish whether a program is clean or doped. Moreover, we show that these characterisations provide an immediate framework for analysis by using already existing verification techniques. We exemplify this by applying self-composition on sequential programs and model checking of HyperLTL formulas on reactive models.
-ER  - 
-
-TY  - ADVS
-DS  - Marcus’s email archive
-DA  - 2017-01-17, 12:30, Ravelijn 1501
-AU  - Pedro R. D’Argenio (Cordoba)
-ED  - Enno Ruijters (FMT) + Inter-<em>Actief</em>
-TI  - Is your software on dope?: Formal analysis of surreptitiously “enhanced” programs.
+TI  - Is your software on dope? Formal analysis of surreptitiously “enhanced” programs
 AB  - Usually, it is the software manufacturer who employs verification or testing to ensure that the software embedded in a device meets its main objectives. However, these days we are confronted with the situation that economical or technological reasons might make a manufacturer become interested in the software slightly deviating from its main objective for dubious reasons. Examples include lock-in strategies and the NOx emission scandals in automotive industry. This phenomenon is what we call software doping. It is turning more widespread as software is embedded in ever more devices of daily use.\nThe primary contributions of the presentation is to provide a hierarchy of simple but solid formal definitions that enable to distinguish whether a program is clean or doped. Moreover, we show that these characterisations provide an immediate framework for analysis by using already existing verification techniques. We exemplify this by applying self-composition on sequential programs and model checking of HyperLTL formulas on reactive models.
 ER  - 
 
@@ -1415,3 +1406,337 @@ ED  - Enno Ruijters (FMT)
 TI  - How risk happens, and stochastic model checking can help
 AB  - How do we ensure that self-driving cars, nuclear power plants and Internet-of-things devices are safe and reliable? That is the topic of risk management. Fault tree analysis is a very popular technique here, deployed by many institutions like NASA, ESA, Honeywell, Airbus, the FDA, Toyota, Shell etc.\nIn this presentation, I will elaborate how the deployment of stochastic model checking can improve the capabilities of fault tree analysis, making them more powerful, flexible and efficient, allowing one to analyze a richer variety of questions faster.\nOne crucial element in reliability engineering is maintenance. Maintenance reduced the number of failures and extends a system's life time. At the same time, maintenance is expensive, as it requires specialized personnel and equipment. As such, maintenance is a multi-objective optimization problem, trading of (planned / unplanned) downtime, and several cost parameters.\nFinally, I will report on our experience with the application and validation of these techniques in industrial practice; in particular in the railroad and nuclear domain.
 ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-11-29, 12:30, Hal B 2A
+AU  - Mohammadsadegh Mohagheghi
+ED  - Enno Ruijters (FMT)
+TI  - Improving Utility-Aware Scheduling Heuristics for Soft Real-time Systems with Stochastic Running Times
+AB  - Time Utility Functions are used to precisely specify the semantics of soft time constraints in many real-time cyber-physical systems. These functions characterize the utility of completing jobs as a function of time and can be considered as a generalization for the concept of classical deadlines.\nThe scheduling criteria of TUF-based soft real-time systems are based on optimizing accrued utility from those jobs, i.e. maximizing the expected sum of the jobs' attained utilities. Such criteria are called Utility Accrual (or UA) criteria and UA scheduling algorithms are those ones that consider UA criteria and should compute the optimal expected values and policies. Because of time and memory constraints that are usual in real-time embedded systems, a good heuristic should be used to compute near-optimal scheduling.\nIn this presentation we review some previous heuristics and improve them to give better approximations of the optimal scheduling. We also present an extension of these heuristics for battery based UA scheduling and compare our improvement with previous heuristics.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-11-22, 12:30, Hal B 2A
+AU  - Richard Heijblom (MSc CS-MTV)
+C2  - Richard is a master student following the MTV track, having completed the bachelor TI. He is currently conducting his graduation project supervised by Jaco van de Pol, Jeroen Meijer, and Maurice van Keulen.
+A2  - Jaco van de Pol + Jeroen Meijer + Maurice van Keulen
+ED  - Enno Ruijters (FMT)
+TI  - Using Features of Models to Improve State Space Exploration
+AB  - State space methods are a popular approach to perform formal verification. However, these methods suffer from the state space explosion problem. In the past decades many methods did arise to cope with the state spaces of larger models. As result, a user has many different strategies in which state space methods can be applied on new models.\nDue to the wide variety of strategies and models is may be hard for a user to select an appropriate strategy. If a bad strategy is selected, the given model can be unsolvable or the process may waste resources like time and memory. Moreover, the intervention of the user makes state space methods less automated. Therefore, it would be convenient if model checking tools itself determine the strategy for a given model. In this way, model checking tools can determine the most suitable strategy for a given model such that the available resources are optimally utilized.\nThis process requires model checking tools to predict a strategy based on the information presented in a given model. Our research investigates to what extent characteristics of a model can be used to predict an appropriate strategy. The performance of 784 different PNML and DVE models was determined using LTSmin for 60 selected strategies. This information was used to create several classifiers using machine learning techniques. The classifiers should predict an appropriate strategy given eleven selected features of a model.\nThe performance data of the models show that each strategy has some set of models it is not appropriate for. None of the strategies was able to solve all models. Hence, for a given set of models a dynamic selection of the strategy is recommended. Unfortunately, the classifiers did not outperform all of the strategies. But each of the examined features did contribute in providing useful information for predicting an appropriate strategy.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-11-15, 12:30, Hal B 2B
+AU  - Enno Ruijters (FMT)
+ED  - Enno Ruijters (FMT)
+TI  - ArRangeer
+AB  - As the critical systems we rely on every day, such as nuclear power plants and airplanes, become ever more complex, the need to rigorously verify the safety and dependability of these systems is becoming very clear. Furthermore, deliberate attacks have become a prominent cause of concern for safety and reliability.\nOne of the most prominent techniques for analyzing such systems is fault tree analysis (FTA), and a whole forest of variants, extensions, and analysis tools has been developed. In the security field, FTA was the inspiration for attack trees, used to analyze systems for vulnerability to malicious attacks.\nThis presentation presents a meta-model describing many varieties of fault and attack trees, as well as combined attack-fault trees. We provide translations to and from different formalisms, as well as our own analysis engine for combined models. We demonstrate the framework on three case studies.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-11-08, 12:30, Hal B 2B
+AU  - Carlos Budde
+ED  - Enno Ruijters (FMT)
+TI  - Compositional Construction of Importance Functions in Fully Automated Importance Splitting
+AB  - Importance splitting is a technique to accelerate discrete event simulation when the value to estimate depends on the occurrence of rare events. It requires a guiding "importance function", typically defined in an ad hoc fashion by an expert in the field of the model under study. Besides the lack of generality, this strategy may result in the choice of an inadequate function, in detriment of the efficiency gain which is sought.\nIn this talk I will present a compositional and automatic technique to derive the importance function from the model description[0]. This technique is linear in the number of modules, in contrast to the exponential nature of our previous proposal. The models we study are expressed in the IOSA formalism[1]. I will also analyse different composition heuristics for the resulting "local importance functions".\nWe compared our approach to crude simulation and to importance splitting using typical ad hoc importance functions. Experimentation was carried out on several models taken from the literature, using a prototypical tool we developed. By means of an example I will depict the feasibility and overall efficiency of our technique.\n[0]: Carlos E. Budde, Pedro R. D'Argenio, and Raúl E. Monti: Compositional Construction of Importance Functions in Fully Automated Importance Splitting. Accepted for publication at VALUETOOLS '16 (PDF available upon request).\n[1]: Pedro R. D'Argenio, Matias David Lee, and Raúl E. Monti: Input/Output Stochastic Automata: Compositionality and Determinism. In Proceedings of FORMATS 2016 (doi: 10.1007/978-3-319-44878-7_4).
+C2  - Carlos Esteban Budde finished his MSc in Computer Science ("Licenciatura en Ciencias de la Computación") in 2012 at FAMAF, Universidad Nacional de Córdoba, Argentina. He is now performing his PhD studies in the area of rare events simulation via importance splitting. These studies are funded by a scholarship provided by CONICET and are supervised by Pedro D'Argenio, head of the Dependable Systems Group (DSG) at FAMAF.\nCarlos' current research interests include rare events simulation, process semantics, labelled Markov processes and Markov chains, GPGPU for scientific calculations, high performance computing and a longing for quantum computing.\nFor more info on Carlos' activities visit the homepage of the DSG: <a href="http://dsg.famaf.unc.edu.ar/">http://dsg.famaf.unc.edu.ar</a>
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-10-25, 12:30, Hal B 2B
+AU  - Arend Rensink (FMT)
+ED  - Enno Ruijters (FMT)
+TI  - Model Patterns
+AB  - We know by now that evolution in software is inevitable. Given that that is so, we should not just allow for but accomodate for change throughout the software lifecycle. The claim of this paper is that, in order to accomodate for change effectively, we need a modelling discipline with a built-in notion of refinement, so that domain concepts can be defined and understood on their appropriate level of abstraction, and change can be captured on that same level. Refinement serves to connect levels of abstraction within the same model, enabling a simultaneous understanding of that same model on different levels. We propose the term model pattern for the central concept in such a modelling discipline.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-10-18, 12:30, Hal B 2B
+AU  - Enno Ruijters + Buğra Veysel Yıldız
+ED  - Enno Ruijters (FMT)
+TI  - Work in Progress
+AB  - We will have multiple speakers (currently myself and Bugra) giving short presentations about current work-in-progress that doesn’t merit a full colloquium, but is still interesting to share with the rest of the group.\nSince we have time for three speakers, if anyone else can present something for about 15 minutes, please contact me.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-10-11, 12:30, Hal B 2B
+AU  - Vincent Bloemen
+ED  - Enno Ruijters (FMT)
+TI  - Multi-core SCC-based LTL Model Checking and Ongoing Work on Checking ω-Automata
+AB  - In this talk I will talk about my work on multi-core SCC-based LTL model checking, to be presented at HVC. Additionally, I will talk about some related ongoing work, where I investigate different types of ω-automata and how these may be more suitable for (parallel) model checking, to be presented at the FM doctoral symposium.\nHVC abstract: We investigate and improve the scalability of multi-core LTL model checking. Our algorithm, based on parallel DFS-like SCC decomposition, is able to efficiently decompose large SCCs on-the-fly, which is a difficult problem to solve in parallel. To validate the algorithm we performed experiments on a 64-core machine. We used an extensive set of well-known benchmark collections obtained from the BEEM database and the Model Checking Contest. We show that the algorithm is competitive with the current state-of-the-art model checking algorithms. For larger models we observe that our algorithm outperforms the competitors. We investigate how graph characteristics relate to and pose limitations on the achieved speedups.\nFM doctoral symposium abstract: Specifications for non-terminating reactive systems are described by ω-regular properties. Such properties can be translated in various types of automata, e.g. Büchi, Rabin, and Parity. A model checker can then check for language containment and determine whether the system meets the specification. Checking these automata becomes more complex when introducing probabilities and/or an adversary, e.g. the uncontrollable environment, to the automaton.\nParallel algorithms have become crucial for fully utilizing current hardware systems. With respect to model checking we therefore focus on designing scalable parallel algorithms for emptiness checking. This research focuses on designing and improving parallel graph searching algorithms for emptiness checking on various types of ω-automata. As a basis, we developed a scalable multi-core on-the-fly algorithm for the detection of strongly connected components (SCCs). Our aim is to contribute to the state-of-the-art techniques in parallel model checking, based on both theoretical complexity analysis and empirical studies on suitable benchmarks.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-10-04, 12:30, Carré 3446
+AU  - Iddo Bante + Nienke Nijenhuis-Broersma + Maarten van Steen (CTiT)
+ED  - Enno Ruijters (FMT)
+TI  - CTIT Positioning
+AB  - Next week Tuesday, 04-10-2016, instead of our regular lunch colloquium, our group will be visited by Iddo Bante, Nienke Nijenhuis-Broersma, and Maarten van Steen of CTiT, to discuss how our research fits within the position of CTiT and to find an example or description of our research that matches that position. The most recent description of that position is attached to this e-mail, and you are all requested to read it before the meeting.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-09-27, 12:30, Hal B 2B
+AU  - Arnd Hartmanns
+A3  - Michael Bungert + Holger Hermanns (Saarland University)
+ED  - Enno Ruijters (FMT)
+TI  - Flexible Support for Time and Costs in Scenario-Aware Dataflow
+L3  - https://doi.org/10.1145/2968478.2968496
+AB  - Scenario-aware dataflow is a formalism to model modern dynamic embedded applications whose behaviour is heavily dependent on input data or the operational environment. Key behavioural aspects are the execution times and energy consumption of a system's components. In this paper, we introduce flexible scenario-aware dataflow: a proper generalisation of previous definitions that allows any execution time to be specified as discretely or continuously random or nondeterministic. Additionally, it supports the modelling of abstract costs like the energy usage of components. We give a formal compositional semantics in terms of networks of stochastic timed automata. We have implemented support for analysing performance properties of flexible scenario-aware dataflow graphs via simulation and model checking. A number of reduction techniques are applied to make the underlying state spaces tractable for model checking. We evaluate the scalability and performance of our new model and implementation on standard benchmarks.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-09-13, 12:30, Hal B 2B
+AU  - Waheed Ahmad
+ED  - Enno Ruijters (FMT)
+TI  - Synthesizing Energy-Optimal Controllers for Multiprocessor Dataflow Applications with Uppaal Stratego
+AB  - Streaming applications for mobile platforms impose high demands on a system's throughput and energy consumption. Dynamic system-level techniques have been introduced, to reduce power consumption at the expense of performance. We consider DPM (Dynamic Power Management) and DVFS (Dynamic Voltage and Frequency Scaling). The complex programming task now includes mapping and scheduling every task onto a heterogeneous multi-processor hardware platform. Moreover, DPM and DVFS parameters must be controlled, to meet all throughput constraints while minimizing the energy consumption.\nPrevious work proposed to automate this process, by modeling streaming applications in SDF (Synchronous Data Flow), modeling the processor platform, translating both models to PTA (Priced Timed Automata, where prices model energy), and using Uppaal Cora to compute energy-optimal schedules that adhere to the throughput constraints.\nIn this work, we experiment with an alternative approach, based on stochastic hybrid games. We investigate the applicability of Uppaal Stratego to first synthesize a permissive controller satisfying a throughput constraint, and then select a near-optimal strategy that additionally minimizes the energy consumption. Our goal is to compare the Uppaal Cora and Uppaal Stratego approaches in terms of modeling effort, results and computation times, and to reveal potential limitations.
+LK  - https://uppaal.org
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-09-06, 12:30, Hal B 2B
+AU  - Haoran Li
+ED  - Enno Ruijters (FMT)
+TI  - Model checking on key rollover method of DNSSEC
+AB  - DNS is a basic infrastructure and an important part in today's internet. However, there are severe security problems in this system. To solve these problems, some security extensions are added to the DNS and upgraded it to DNSSEC. In DNSSEC, timing of key renewal is a big concern. Maloperations may cause some severe mistakes and make some domains "invisible". I looked into a method of key rollover which is newly applied in OpenDNSSEC software, and tried to build a model to verify its correctness and robustness.\nIn this talk I will first introduce how DNS and DNSSEC work, and then talk about how I tried to model the key rollover method.
+C2  - Haoran Li is an undergraduate student from China, visiting us for a summer internship. He is currently majoring in Information Security, with a research interest in algorithm design, and will soon be returning to China for his senior year.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-07-12, 12:30, Hal B 2B
+AU  - Jaco van de Pol
+ED  - Enno Ruijters (FMT)
+TI  - Parametric Interval Markov Chains
+AB  - Using Markov Chains is complicated, since the actual probabilistic values are often unknown. One way out is to specify intervals and allow any value in the interval. Another possibility is to allow parameters. We study the combination: intervals with parametric bounds.\nWe review the algorithm to check if a parametric Interval Markov Chain (pIMC) is consistent. The consistency problem resembles a two-player game. Our contributions are coinductive definitions and results for infinite pIMCs, shorter proofs (formalized in PVS), and slightly improved algorithms (in Prolog-CLP).
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-06-28, 12:30, Hal B 2B
+AU  - Rick Hindriks (MSc CS-MTV)
+ED  - Enno Ruijters (FMT)
+TI  - Probabilistic Vulnerability Analysis of Network Architectures
+AB  - Currently, Cyber Security experts are faced with an ever-growing amount and complexity of attacks. When combined with large network infrastructures, manual analysis quickly becomes infeasible. The Dutch research institute TNO would like to develop methods for real-time evaluation of emerging security threats. To this end, they have collaborated with the KTH institute in Sweden, who have developed a tool which estimates the probability a potential attacker has to compromise a given network architecture.\nIn this talk, we will examine the current solution which uses a quantified probabilistic model. We will also demonstrate how the same analysis could be performed using probabilistic logic, which shows promising preliminary speedup results.
+C2  - Rick Hindriks is a student following the Methods and Tools for Verification track of the Computer Science master. He is currently performing his Final Project under the supervision of Arend Rensink on behalf of the University of Twente, and Frank Fransen on behalf of TNO.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-06-21, 12:30, Hal B 2B
+AU  - Ruonan Li
+ED  - Enno Ruijters (FMT)
+TI  - Cycle extension in edge-colored complete graphs
+AB  - We study the existence of properly edge-colored cycles in edge-colored complete graphs. In 2011, Fujita and Magnant conjectured that in an edge-colored complete graph on n vertices with minimum color degree at least (n+1)/2, each vertex is contained in a properly edge-colored cycle of length k, for all k with 3<=k<=n. They confirmed the conjecture for k=3 and k=4, and they showed that each vertex is contained in a properly edge-colored cycle of length at least 5 when n>=13. We prove a cycle extension result that implies that each vertex is contained in a properly edge-colored cycle of length at least the minimum color degree, i.e. the smallest number of different colors appearing on the edges incident with the vertices of the graph.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-06-14, 12:30, Hal B 2B
+AU  - Arnd Hartmanns (FMT)
+ED  - Enno Ruijters (FMT)
+TI  - JANI: Quantitative Model and Tool Interaction
+AB  - The formal analysis of critical systems is supported by a vast space of modelling formalisms and tools. The variety of incompatible formats and tools however poses a significant challenge to practical adoption as well as continued research. In this talk, I will present the JANI model format and tool interaction protocol. The format is based on networks of communicating automata and has been designed for ease of implementation without sacrificing readability. The purpose of the protocol is to provide a stable and uniform interface between tools such as model checkers, transformers, and user interfaces. JANI uses the JSON data format, inheriting its ease of use and inherent extensibility. JANI initially targets quantitative model checking, a field that is at a decisive point in its growth where a push for coordination and standardisation is both necessary and maximally beneficial. The ultimate purpose of JANI is to simplify tool development, encourage research cooperation, and pave the way for a future competition in quantitative model checking.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-06-07, 12:30, Hal B 2B
+AU  - Freek van den Berg (DACS)
+A2  - Boudewijn Haverkort + Anne Remke
+ED  - Enno Ruijters (FMT)
+TI  - Efficiently Computing Latency Distributions by Combined Performance Evaluation Techniques
+AB  - Service-oriented systems are designed for interconnecting with other systems. The provided services face timing constraints, the so-called latencies. We present a high-level performance evaluation technique that can be used by a system designer to obtain distributions of these latencies. This technique is capable of capturing nondeterministic, probabilistic and real-time aspects in one go. It comes with an efficient algorithm that combines basic estimates, simulation, and (probabilistic) model checking. Thereby, the techinque makes use of different underlying formalisms, such as Stochastic Timed Automata (STA), Probabilistic Timed Automata (PTA) and Timed Automata (TA).
+C2  - Freek van den Berg is a PhD student at the DACS group, under the supervision of Boudewijn Haverkort and Anne Remke.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-05-31, 12:30, Hal B 2B
+AU  - multiple presenters
+ED  - Enno Ruijters (FMT)
+TI  - Meeting between the FMT and Smart Living Campus groups
+AB  - This colloquium will be a meeting between the FMT and Smart Living Campus groups. Both groups will present their main research, and we hope to find new avenues for collaboration for the future.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-05-24, 12:30, Hal B 2F
+AU  - Lesley Wevers
+ED  - Enno Ruijters (FMT)
+TI  - Lazy Evaluation for Concurrent OLTP and Bulk Transactions
+AB  - Existing concurrency control systems cannot execute transactions with overlapping updates concurrently. This is especially problematic for bulk updates, which usually overlap with all concurrent transactions. To solve this, we have developed a concurrency control mechanism based on lazy evaluation, which moves evaluation of operations from the writer to the reader. This allows readers to prioritize evaluation of those operations in which they are interested, without loss of atomicity of transactions. To handle bulk operations, we dynamically split large transactions into transactions on smaller parts of the data. In this paper we present an abstract lazy index structure for lazy transactions, and show how transactions can be encoded to effectively use this data structure. Moreover, we discuss evaluation strategies for lazy transactions, where trade-offs can be made between latency and throughput. To evaluate our approach, we have implemented a concurrent lazy trie, on which we performed a number of benchmarks.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-05-17, 12:30, Hal B 2B
+AU  - Waheed Ahmad
+ED  - Enno Ruijters (FMT)
+TI  - Evaluating QoS of Batteries in MPSoC Dataflow Applications via Hybrid Automata
+AB  - System lifetime is always a major design impediment for battery-powered mobile embedded systems such as cell phones and satellites. The increasing gap between energy demand of portable devices and their battery capacities is further limiting durability of mobile devices. For example, energy-hungry applications like video streaming pose serious limitations on the system lifetime. Thus, guarantees over Quality of Service (QoS) of battery constrained devices under strict battery capacities is a primary interest for mobile embedded systems' manufacturers and other stakeholders.\nThis work presents a novel approach for deriving QoS, for applications modelled as synchronous dataflow (SDF) graphs. These applications are mapped on heterogeneous multiprocessor platforms that are partitioned into Voltage and Frequency Islands, together with multiple kinetic battery models (KiBaMs). By modelling whole system as hybrid automata, and applying model-checking, we evaluate QoS in terms of (1) achievable application performance within the given batteries' capacities; and (2) minimum required batteries' capacities to achieve desired application performance. We demonstrate that our approach shows a signifcant improvement in terms of scalability, as compared to priced timed automata based KiBaM model. This approach also allows early detection of design errors via model checking.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-05-10, 12:30, Hal B 2B
+AU  - Jeroen Meijer
+ED  - Enno Ruijters (FMT)
+TI  - Bandwidth and Wavefront Reduction for Static Variable Ordering in Symbolic Reachability Analysis
+AB  - We investigate the use of bandwidth and wavefront reduction algorithms to determine a static BDD variable ordering. The aim is to reduce the size of BDDs arising in symbolic reachability. Previous work showed that minimizing the (weighted) event span of the variable dependency graph yields small BDDs. The bandwidth and wavefront of symmetric matrices are well studied metrics, used in sparse matrix solvers, and many bandwidth and wavefront reduction algorithms are readily available in libraries like Boost and ViennaCL. In this paper, we transform the dependency matrix to a symmetric matrix and apply various bandwidth and wavefront reduction algorithms, measuring their influence on the (weighted) event span. We show that Sloan’s algorithm, executed on the total graph of the dependency matrix, yields a variable order with minimal event span. We demonstrate this on a large benchmark of Petri nets, DVE, PROMELA, B, and mCRL2 models. As a result, good static variable orders can now be determined in milliseconds by using standard sparse matrix solvers.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-05-03, 12:30, Hal B 2B
+AU  - Tom van Dijk
+ED  - Enno Ruijters (FMT)
+TI  - Workers in forests: developments in parallel decision diagrams
+AB  - A well-known technique in formal methods to deal with large state spaces is symbolic model checking using decision diagrams. Decision diagrams conveniently and concisely store functions, especially Boolean functions that represent state spaces and transition relations, but also other functions, for example rational functions to encode transition rates. In the last decade, increases in processing power of computers no longer comes from increased processor speed, but mainly from increased parallelism. This has inspired research into scalable parallel techniques, for example using multi-core machines, but also using networks of computers or many-core GPGPUs. Efficient parallelism is not quite trivial. The application of parallelization to symbolic model checking has been problematic and prone to significant overheads in the past, but recent advances in efficient fine-grained task-based parallelism and scalable lock-free datastructures enable effective scalable parallel (multi-core) implementations of algorithms on decision diagrams. This talk discusses the implementation of Sylvan, a parallel decision diagram library implemented in C, and its application to symbolic state space exploration and symbolic bisimulation minimisation.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-04-26, 12:30, Hal B 2B
+AU  - Sven Santema
+ED  - Enno Ruijters (FMT)
+TI  - SDF visualisations: Beyond the Gantt chart
+AB  - This talk will be about the development of a visualisation tool for synchronous dataflow (SDF) graphs and generated schedules. Currently Gantt-like charts are widely used to present these schedules, with the tasks or processors on the vertical axis, and time on the horizontal axis. This tool will automate the generation of such graphs and tries extend this by providing various other visualisations to develop a more comprehensive understanding. In this process various problems are encountered, one major issue is scalability. In research context the amount of actors usually stays within the range of twenties, though in the industry this number can be many times higher.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-04-19, 12:30, Hal B 2B
+AU  - Sven M. Hallberg
+ED  - Enno Ruijters (FMT)
+TI  - Language-Theoretic Lessons in Protocol Design
+AB  - Even though network protocols play an integral part in the security of distributed systems, most are built and specificied in more or less informal ways, featuring ad-hoc designs, "flexible" or "extensible" constructs, and committee decisions. This leads to complex protocols from which rise exploitable systems and implementations. It is well known that complexity is the enemy of security; the emergent discipline of language-theoretic security advocates searching for *language* complexity at all layers of the stack as a valuable and disciplined approach to discovering vulnerabilities. The talk introduces this view and presents techniques and lessons learned from the implementation of a parser for a complex industrial control protocol (DNP3, IEEE Std. 1815-2013).
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-03-29, 12:30, Hal B 2F
+AU  - Dennis Guck
+ED  - Enno Ruijters (FMT)
+TI  - Exploring Model Conformance Relations for ACAS X
+AB  - The next generation airborne collision avoidance system, ACAS X, targets robustness through a probabilistic model that represents sources of uncertainty. Dynamic programming then produces a look-up table, used during deployment to produce advisories. In this presentation, we investigate relations between the probabilistic model and the real world, in an attempt to characterize the quality of the model for the pur- pose of building ACAS X. Our purpose is to develop model comparison metrics. The current measure of model quality is for the resulting system to perform better than the state-of-the-art, TCAS. Our work aims at building confidence beyond this measure, by characterizing the relative quality of different models as used within this context. We discuss conformance relations that we have studied, their application to ACAS X, and the results that we obtained.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-03-15, 12:30, Hal B 2F
+AU  - Ansgar Fehnker
+ED  - Enno Ruijters (FMT)
+TI  - Static program analysis with Goanna
+AB  - In this talk I'll give an overview of the technologies underpinning the commercial C/C++ program analyzer Goanna and we share some of the experiences in applying these technologies to large industrial code bases. In particular, we highlight the core technologies of model checking, abstract interpretation and SMT-based automatic trace refinement as well as their interplay within the Goanna tool.
+L3  - https://doi.org/10.1007/978-3-540-88387-6_17
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-03-08, 12:30, Hal B 2F
+AU  - Clément Poncelet
+ED  - Enno Ruijters (FMT)
+TI  - Interactive Music Systems and Model-Based Testing
+AB  - For this presentation I will quickly introduce the <a href="http://www.ircam.fr/">Institute for Research in Acoustic/Music</a> (ircam) and some of its main research topics. Then, I will detail how Antescofo, an electronic musician software developed in the team <a href="http://repmus.ircam.fr/mutant">Mutant</a>, can be tested by a formal Model-Based method.\nScore-Based Interactive Music Systems such as Antescofo are involved in live performances with human musicians, reacting in realtime to audio signals and asynchronous incoming events according to a pre-specified timed scenario called a mixed score. This implies strong requirements of reliability and robustness to unforeseen errors in input.\nOur Model-Based Testing application follows a formal method for black-box conformance testing of embedded systems and manages 3 main problems in automatic testing reactive and realtime softwares: (i) the generation of relevant input data for testing, including delay values, with the sake of exhaustiveness, (ii) the computation of the corresponding expected output, according to a given mixed score (our specification), (iii) the test execution on input and verdict.\nIt implies an automatic construction of an ad’hoc multi-time model to catch all the expressiveness of the tested implementation that can be translated in another well-known models to use existing test tools. The relevance of the generated input traces in a musical point of view is an additional challenge that has a direct application for compositors and musician. Indeed input trace generation is not well developed in music due to the complexity of its environment.
+C2  - I am a french student in the last year of a Phd.Sc.\nI obtained my M.Sc degree at the University of Pierre et Marie Curie (Paris 6) and I stayed at Paris for my PhD.Sc. Titled "Formal methods for testing Interactive Music Systems in complex scenarios" my Phd deals with Formal methods and Arts, more precisely music where the Institute for Research in Coordination Acoustic/Music (ircam) is the ideal place to gather computer Science and Music. I practice beside some music activities since I’m a drummer in a band (that isn’t a contemporary music band).
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-03-01, 12:30, Hal B 2F
+AU  - Ale Strooisma
+ED  - Enno Ruijters (FMT)
+TI  - Incident Detection and Resolution for the Ovis Telematics Shepherd platform
+AB  - The Ovis Telematics Shepherd platform allows management of a large number of stationary and roaming sensors. Information flows from various sources – both real-time and as periodic batches – and is processed and aggregated into reports which are presented to customers through various means.\nThere are many points of failure in this process complex data processing pipeline and it indeed often happens that reports present false data to customers. Additionally, when a problem is detected, it is hard for developers to get the information required to find and fix the underlying error.\nTo resolve these issues, I am creating a system that monitors the Shepherd platform. When the a failure is detected, the monitor tries to prevent it or recover from it and provides information to help track down the underlying issue.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-02-23, 12:30, Hal B 2F
+AU  - Marieke Huisman (FMT)
+ED  - Enno Ruijters (FMT)
+TI  - Verification of Concurrent Software
+AB  - This talk presents the VerCors approach to verification of concurrent software. In this talk, I will show you some of the highlights of what we achieved during the 5 years of the VerCors project.\nFirst I discuss why verification of concurrent software is important, but also challenging, and I will show how permission-based separation logic allows one to reason about multithreaded Java programs in a thread-modular way. I will briefly discuss the different permission systems that we use (fractional permissions vs. symbolic permissions). I will also discuss how we extend the logic to reason about functional properties in a concurrent setting, using the notion of histories and futures. Further, I will show how the approach is also suited to reason about programs using a different concurrency paradigm, namely kernel programs using the Single Instruction Multiple Data paradigm. Concretely, I will illustrate how permission-based separation logic is used to verify functional correctness properties of OpenCL kernels.
+LK  - https://vercors.ewi.utwente.nl
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-02-17, 12:30, Hal B 2F
+AU  - Joost-Pieter Katoen
+ED  - Enno Ruijters (FMT)
+TI  - Probabilistic Programming: Fun, but Intricate
+AB  - Probabilistic programs are used in different application areas, ranging from machine learning to security and quantum computing. In this talk, I'll discuss semantic issues of probabilistic programming languages and present several nuances of termination: whereas ordinary program termination is about whether a program has an infinite run or not, the termination of probabilistic programs is much more delicate. I'll show that almost-sure termination is "more undecidable" than ordinary termination, and I will argue that whether a program almost surely terminates in a finite expected amount of time is the most interesting notion of termination, and even "more undecidable". Finally, I'll show how to establish the expected run-time of a program — and thus whether this is finite or not — using weakest precondition calculus.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-02-09, 12:30, Hal B 2F
+AU  - Stefan Blom
+ED  - Enno Ruijters (FMT)
+TI  - VerCors: a Layered Approach to Practical Verification of Concurrent Software
+AB  - This presentation discusses how several concurrent program verification techniques can be combined in a layered approach, where each layer is especially suited to verify one aspect of concurrent programs, thus making verification of concurrent programs practical. At the bottom layer, we use a combination of implicit dynamic frames and CSL-style resource invariants, to reason about data race freedom of programs. We illustrate this on the verification of a lock-free queue implementation. On top of this, layer 2 enables reasoning about resource invariants that express a relationship between thread-local and shared variables. This is illustrated by the verification of a reentrant lock implementation, where thread-locality is used to specify for a thread which locks it holds, while there is a global notion of ownership, expressing for a lock by which thread it is held. Finally, the top layer adds a notion of histories to reason about functional properties. We illustrate how this is used to prove that the lock-free queue preserves the order of elements, without having to reverify the aspects related to data race freedom.
+LK  - https://vercors.ewi.utwente.nl
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-02-05, 9:00, Zilverling 2126
+AU  - Ismail Kuru
+ED  - Ida den Hamer (FMT)
+TI  - Verifying Programs under Snapshot Isolation and Similar Relaxed Consistency Models
+AB  - In this talk, I will present a static verification approach for programs running under snapshot isolation (SI) and similar relaxed transactional semantics. Relaxed conflict detection schemes such as snapshot isolation (SI) are used widely. Under SI, transactions are no longer guaranteed to be serializable, and the simplicity of reasoning sequentially within a transaction is lost. In this paper, we present an approach for statically verifying properties of transactional programs operating under SI. Differently from earlier work, we handle transactional programs even when they are designed not to be serializable.
+\nI will present a source-to-source transformation which augments the program with an encoding of the SI semantics. Verifying the resulting program with transformed user annotations and specifications is equivalent to verifying the original transactional program running under SI -- a fact we prove formally. Encoding which I present preserves the modularity and scalability of VCC's verification approach. I will show the application of the method successfully to benchmark programs from the transactional memory literature.
+L3  - https://transact2014.cse.lehigh.edu/kuru.pdf
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-02-02, 12:30, Hal B 2F
+AU  - Waheed Ahmad
+ED  - Enno Ruijters (FMT)
+TI  - Applying Model-Driven Engineering for Hardware/Software Co-design of Dataflow
+AB  - Concurrent programming has seen a major upswing over last few decades. As a result of key advances in the field of multicore processors, concurrent programming has emerged as a dominant paradigm in modern-day embedded computer architecture. However, the advantages of concurrent programming are undermined by the growing power consumption of computing systems.\nHardware/software (HW/SW) co-design is an engineering practice that allows to meet system-level objectives by exploiting the synergism of hardware and software through their concurrent design. Furthermore, HW/SW co-design process helps to analyse the minimum energy consumption by an application to meet its real-time requirements. However, current HW/SW co-designing methods and frameworks cannot cope with rising concurrency and complexity of modern-day systems. Consequently, the time and effort in modelling and validating such designs is adversely affected. Therefore, an automated modelling approach is required that supports: (a) modularity for modelling hardware and software separately, (b) interoperability with other tools, (c) extensibility for satisfying possible future requirements, and (d) completeness so that modelling approach should cover all domain concepts.\nModel-Driven Engineering (MDE) is an approach that fulfils the aforementioned requirements. In MDE, a metamodel captures the important concepts in the target domain in a formally specified way. One can use a metamodel to create models in that domain. Having separate metamodels for domains of interest help to keep the design modular and easily maintainable. The models can be transformed to each other via model transformations defined at metamodel level.\nIn this work, we adopt a MDE approach to HW/SW co-design for optimising power consumption of streaming applications. We applied this framework, to several case studies, including an MPEG-4 Decoder, a MP3 Decoder and an Audio Echo Canceller. The results demonstrate that model-driven engineering fulfils the criteria of interoperability with other tools, modularity by modelling software and hardware separately, completeness by preserving all domain concepts, and extensibility for covering future requirements. Automatic generation of Uppaal Cora models using model transformation further ensures that the model and implementation are consistent, and takes minimal effort and time.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-01-26, 12:30, Ravelijn 2503
+AU  - Harry Buhrman
+ED  - Enno Ruijters (FMT)
+TI  - Quantum Computers and Quantum Software
+AB  - Quantum computers hold great promise as the next generation hardware. They are based on counter-intuitive phenomena from quantum mechanics, like superposition, interference, and entanglement. The basic building block of a quantum computer is a quantum bit or qubit, which unlike a classical bit can be in a quantum superposition (a simultaneous combination) of both 0 and 1. In the 1990s it was demonstrated that, for specific problems, quantum algorithms run on a quantum computer can massively outperform classical computers. The famous quantum algorithm of Peter Shor shows that a quantum computer can factor large numbers and thus breaks most of modern-day cryptography.\nRecent years have witnessed important breakthroughs in the development of the quantum computer. In 2014, the UC Santa Barbara group led by Martinis (now part of Google's Quantum Artificial Intelligence Lab) achieved a high-performance 9-qubit platform. Other labs around the world have reported similar progress. With this growth rate we will have 50 qubits in five years and small scale quantum computers are expected in 10-15 years. What can we do on a quantum computer and how can it be useful? In this talk I will give a short introduction to quantum computing and will highlight the many interesting and challenging computer science questions that lay ahead of us. No prior knowledge of quantum mechanics is necessary.
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-01-19, 12:30, Hal B 2F
+AU  - Rom Langerak (FMT)
+ED  - Enno Ruijters (FMT)
+TI  - Arbitrary precision discretisation of continuous dynamical systems using UPPAAL
+AB  - Discretising a continuous system is a prerequisite to being able to use model checking, thereby enhancing analysis techniques above mere simulation. This problem is especially interesting for us in the context of developing ANIMO, a tool for modelling and analysing kinase pathways in biological cells.\nWe show how naive discretisation may lead to spurious behaviour. We discuss an approach from the literature to solve this. We then discuss our solution, based on an adaptation of the standard Euler approach to make it suitable for UPPAAL. This is all work in progress, so the presentation will be rather informal...
+LK  - https://uppaal.org
+ER  - 
+
+TY  - ADVS
+DS  - Marcus’s email archive
+DA  - 2016-01-11, 12:30, Hal B 2F
+AU  - Niels Wolters
+ED  - Enno Ruijters (FMT)
+TI  - Generating Uppaal Models from Attack Trees
+AB  - Attack Trees are a formalism which can be used to analyse different attacks, they are used to store a lot of information, like the attack costs, execution time, risk, etc. Extracting this information can be hard and is therefore done with multiple tools.\nDuring my thesis I worked on analyzing attack trees in Uppaal and primarily on doing this in a structured and automated way. Using model transformations we transformed instances of our defined attack tree meta-model into our desired Uppaal model. This was done with three of the languages of the Epsilon framework.\nDuring this talk I will introduce and explain these three languages (ETL, EGL and EVL) and will finally display how the example of our last lunch talk (presented by David) would be transformed into the desired Uppaal model.
+LK  - https://uppaal.org
+ER  - 
+
