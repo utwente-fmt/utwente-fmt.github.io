@@ -1,0 +1,45 @@
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-05-06, 12:30, Hal B 2F
+AU  - Stefano Schivo
+ED  - Afshin Amighi (FMT)
+TI  - Setting parameters for biological models with ANIMO
+AB  - ANIMO (Analysis of Networks with Interactive MOdeling) is a software for modeling biological networks, such as e.g. signaling, metabolic or gene networks. An ANIMO model is essentially the sum of a network topology and a number of interaction parameters. The topology describes the interactions between biological entities in form of a graph, while the parameters determine the speed of occurrence of such interactions.\nWhen a mismatch is observed between the behavior of an ANIMO model and experimental data, we want to update the model so that it explains the new data. In general, the topology of a model can be expanded with new (known or hypothetical) nodes, and enables it to match experimental data. However, the unrestrained addition of new parts to a model causes two problems: models can become too complex too fast, to the point of being intractable, and too many parts marked as ”hypothetical” or ”not known” make a model unrealistic. Even if changing the topology is normally the easier task, these problems push us to try a better parameter fit as a first step, and resort to modifying the model topology only as a last resource.\nIn this presentation I will show the support added in ANIMO to ease the task of expanding the knowledge on biological networks, concentrating in particular on the parameter settings.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-03-03, 12:30, Hal B 2A
+AU  - Robson Medeiros
+ED  - Rajesh Kumar (FMT)
+TI  - Cost Management in Service Oriented Computing
+AB  - Nowadays, many companies expose their competencies as services on the Internet to facilitate the cooperation with their customers. This situation has created a new marketplace where services have been provided with similar functionality but different qualities such as cost, performance, and reliability. In this scenario, service composition providers have faced the challenge of choosing services that fulfill an expected quality without compromising a planned budget. This challenge is even more stringent when services have different cost behaviors, i.e., variable, fixed, mixed and step cost. As a consequence, services can be less expensive than others in a scenario and be more expensive in others. Several approaches have been proposed to address cost analysis of service compositions. However, these approaches have not considered all classes of the possible cost behaviors. Therefore, we address this limitation by working on a solution to manage costs of service compositions taking into account all classes of cost behaviors and other non-functional attributes that can affect the cost.
+C2  - Robson Medeiros obtained his B.Sc. degree in Computer Science from the Catholic University of Pernambuco, Brazil, and his M.Sc. degree in Computer Science from the Federal University of Pernambuco, Brazil.\nHe is currently a PhD candidate in the field of Cost Management of Service Composition at Federal University of Pernambuco and University of Twente. Furthermore, he is Assistant Professor of Computer Science at the Department of Statistics and Informatics of Rural Federal University of Pernambuco, Brazil.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-02-24, 12:30, Hal B 2A
+AU  - Martijn Bastiaan
+ED  - Rajesh Kumar (FMT)
+TI  - Preventing the 51%-Attack in Bitcoin: an analysis of Two-Phase Proof-of-Work
+AB  - "Bitcoin has been steadily growing for the last couple of years, but is threatened by the formation of large pools. By forcing pool operators to distribute their coinbase's private key, this effect may be severely limited. This method is analysed using Continuous-time Markov Chains.”\nThe meeting will start with an explanation of Bitcoin itself: why and how does it work? Why is it safe? It will then proceed to explain the potential solution and analysis.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-02-17, 12:30, Hal B 2A
+AU  - G. Orhan
+ED  - Rajesh Kumar (FMT)
+TI  - The Objectives of Product Line for Optimal Schedulers (PLOS) Project
+AB  - In multi-task computer systems, the allocation of resources with respect to time is a life-critical issue, which must be handled accurately. There are lots of constraints that make the schedulers complex. Besides of the constraints, there are also one or more objectives. Optimizing the objectives and satisfying the constraints make the scheduling hard and dependent to a specific domain. At this point, we are planning to use Software Product Line (SPL) concept to find a generic solution to the scheduling problem by clearly defining all commonalities and variabilities; and reusing them in products in the same product family. In addition, SPL provides numerous benefits to optimal schedulers in many ways, which will be mentioned in detail.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-02-10, 12:30, Hal B 2A
+AU  - B.M. Yildiz
+ED  - Rajesh Kumar (FMT)
+TI  - Model-based Critical Path Analysis and Deriving Models from the Source Code Using Model-Transformation Techniques
+AB  - To support the automation of verification of models derived from source code and to provide a suitable platform for the experiments, we have developed a model transformation framework using model-driven engineering techniques. We automatically derive control-flow model from source code and subsequently, apply a group of transformations to this model to get a timed-automata model compatible with UPPAAL. The framework can be extended by adding new meta-models with related model instances and new model transformations while existing modules and meta-models can be reused. This helps us to reuse the framework for variety of purposes and example cases.
+ER  - 

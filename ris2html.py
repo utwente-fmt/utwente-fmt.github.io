@@ -128,11 +128,14 @@ with open('people.csv', 'r', encoding='utf-8') as people:
 
 lines = []
 for csv in Path().glob('*.ris'):
+	cx = 0
 	with open(csv, 'r', encoding='utf-8') as ris:
 		for line in ris.readlines():
+			if line.startswith('TY  - '):
+				cx += 1
 			lines.append(line.strip())
 		lines.append('')
-	print(f'[DONE] {csv}')
+	print(f'[DONE] {csv} — {cx} entries')
 
 i = 0
 while i < len(lines):
@@ -174,7 +177,12 @@ for key in data:
 			suffix = ' (<span class="kind">M11</span>)'
 		else:
 			suffix = ''
-		text.append(f'<h3 id="{entry_id}"><a href="#{entry_id}">⚓</a> {wd} <span class="title">{html_escape(title)}</span>{suffix}</h3>')
+		if 'DS' in entry:
+			src = f' title="Source: {entry['DS']}"'
+		else:
+			src = ''
+			print(f'[WARN] Entry {entry_id} has not DS!')
+		text.append(f'<h3 id="{entry_id}"><a{src} href="#{entry_id}">⚓</a> {wd} <span class="title">{html_escape(title)}</span>{suffix}</h3>')
 		text.append('<ul>')
 		if 'DA' in entry:
 			text.append(item('Time and place', entry['DA']))
