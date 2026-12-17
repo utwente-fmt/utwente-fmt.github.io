@@ -7,3 +7,74 @@ TI  - A Distributed Blockchain Model of Selfish Mining
 AB  - Bitcoin miners expect a reward proportional to the computational power they provide to the network. However, Eyal and Sirer introduced a strategy for a miner to time the publishing of blocks that will give them a significant edge in profits. This talk will introduce a Uppaal-SMC model of honest and selfish mining pools. It was used to analyse the mining process in the presence of network delay and takes into account the distributed nature of the process. The analysis shows what effects selfish mining would have on the share of profits, but also on the number of orphaned blocks in the blockchain. This analysis allows us to compares those results to real-world data,  to establish if there is evidence for the presence of selfish miners.
 LK  - https://uppaal.org
 ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20190507111129/https://fmt.ewi.utwente.nl/news/events/view/590/
+DA  - 2019-05-16, 15:45
+AU  - Djurre van der Wal (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Rewriting TorXakis models symbolically for improved performance
+AB  - TorXakis is a software tool and process algebra used for model-based testing. What I have been working on, is to apply symbolical rewrite techniques to TorXakis models and to measure the resulting change in the performance of TorXakis. The symbolical rewrite techniques that I have implemented originate from the mCRL2 verification tool set, where they are used to significantly reduce the size of state spaces.
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20190507111132/https://fmt.ewi.utwente.nl/news/events/view/586/
+DA  - 2019-05-23, 15:45
+AU  - Paula Herber
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Prepare for the Internet of Things: Correct and Reliable Construction of Embedded Systems
+AB  - In embedded systems, hardware and software are deeply integrated. In the context of Industry 4.0 and the Internet of Things, embedded systems are additionally getting more and more interconnected and distributed, and process increasing amounts of data. At the same time, embedded systems are often used in safety-critical applications, e.g. in energy control, transportation, or medical systems, where a failure may result in huge financial losses or even endanger human lifes. As a consequence, there is a high demand for automated formal methods to construct safe and secure embedded systems. To achieve this, we require a clear understanding of the models and languages that are used in the development process. However, many industrially relevant languages and models, such as Matlab/Simulink and SystemC, are only informally defined. Together with the restricted scalability of formal design and verification techniques, this makes the correct and reliable construction of embedded systems a major challenge. In this talk, I will summarize some of my contributions and current research activities in this field.
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20190507111134/https://fmt.ewi.utwente.nl/news/events/view/592/
+DA  - 2019-06-06, 15:45, Ravelijn 3231
+AU  - Tom van Dijk (FMT)
+ED  - Yeray Barrios Fleitas (FMT)
+TI  - Parity games are a distraction: how simple fixpoint iteration selects successful strategies
+AB  - You can solve model-checking mu-calculus formulas with parity games, but did you know that you can solve parity games by model-checking a mu-calculus formula? It is true! The problems are linearly reducible to each other.\nFor mu-calculus model-checking, an extremely simple method directly computes the nested fixpoints of the second-order variables. Applying this method to parity games, we find an interesting optimization to the procedure that also trivializes finding the winning strategy for both players. The algorithm should be slow and inefficient but we find that it outperforms all other algorithms for practical model-checking games. Heck, why even bother with parity games in the first place?
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20131030003712/http://fmt.ewi.utwente.nl/news/seminar/s226/
+DA  - 2013-11-05, 12:30, Zilverling 5126
+AU  - Alfons Laarman
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20131031150851/http://fmt.ewi.utwente.nl/news/seminar/
+DA  - 2013-11-12
+AU  - Haihan Yin
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20131031150851/http://fmt.ewi.utwente.nl/news/seminar/
+DA  - 2013-11-19
+AU  - Pedro de Carvalho Gomes
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20131031150851/http://fmt.ewi.utwente.nl/news/seminar/
+DA  - 2013-11-26
+AU  - Freark var der Berg
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20131031150851/http://fmt.ewi.utwente.nl/news/seminar/
+DA  - 2013-12-03
+AU  - Marina Zaharieva-Stojanovski
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20131031150851/http://fmt.ewi.utwente.nl/news/seminar/
+DA  - 2014-01-21
+AU  - Lesley Wevers
+ER  - 
+
+TY  - ADVS
+DS  - https://web.archive.org/web/20131031150851/http://fmt.ewi.utwente.nl/news/seminar/
+DA  - 2014-02-04
+AU  - VerCors group
+TI  - Formal Specifications for Java's Synchronisation
+LK  - https://vercors.ewi.utwente.nl
+ER  - 
