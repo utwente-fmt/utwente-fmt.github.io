@@ -42,6 +42,7 @@ AU  - B.M. Yildiz
 ED  - Rajesh Kumar (FMT)
 TI  - Model-based Critical Path Analysis and Deriving Models from the Source Code Using Model-Transformation Techniques
 AB  - To support the automation of verification of models derived from source code and to provide a suitable platform for the experiments, we have developed a model transformation framework using model-driven engineering techniques. We automatically derive control-flow model from source code and subsequently, apply a group of transformations to this model to get a timed-automata model compatible with UPPAAL. The framework can be extended by adding new meta-models with related model instances and new model transformations while existing modules and meta-models can be reused. This helps us to reuse the framework for variety of purposes and example cases.
+LK  - https://uppaal.org
 ER  - 
 
 TY  - ADVS
@@ -73,9 +74,20 @@ ER  -
 
 TY  - ADVS
 DS  - Rom’s email archive
-DA  - 2015-01-13, 12:30, Hal B 2F
-AU  - Arend Rensink (FMT)
-ED  - Rajesh Kumar (FMT)
+DA  - 2015-01-13, 12:30, Carré 3E
+AU  - Bernhard Steffen + Malte Isberner (Dortmund)
+ED  - Jaco van de Pol (FMT)
+TI  - Active Automata Lerning: From DFA to Interface Programs and Beyond
+AB  - Web services or other third party or legacy software components which come without code and/or appropriate documentation, are intrinsically tied to the modern an increasingly popular orchestration-based development style of service-oriented solutions. [Active] automata learning has shown to be a powerful means to overcome the perhaps major drawback of these components, their inherent black box character. The success story began a decade ago, when its application led to major improvements in the context of regression testing. Since then, the technology has undergone an impressive development, in particular concerning the aspect of practical application.\nThe talk will review this development, while focussing on the treatment of data, the major source of undecidability, and therefore the problem with the highest potential for tailored, application-specific solutions.\nIn the first practical applications of active learning, data were typically simply ignored or radically abstracted. In the meantime, extension to data languages have been developed, which led to the introduction of more expressive models like the so-called register automata. They are able to faithfully represent interface programs, i.e. programs describing the protocol of interaction with components and services. We will illustrate along a number of examples that they can be learned rather efficiently, and that their potential concerning both increased expressivity of the model structure and scalability is high.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-01-13, 14:00, Carré 3E
+AU  - Bernhard Steffen + Malte Isberner (Dortmund)
+ED  - Jaco van de Pol (FMT)
+TI  - Tutorial on LearnLib
+AB  - Bernhard Steffen (Dortmund) and his colleague Malte Isberner will give a lecture on automata learning, and a tutorial on LearnLib, a world-class tool in active automata learning.\nActive automata learning is a technique to synthesize a (finite) automaton, based on queries, like membership tests and equivalence queries. It could replace manual modelling, by learning models from system logs, or better active interaction with systems.\nSoftware requirements if you want to participate in the hands-on tutorial\n====================================================\n- A recent Eclipse for Java Developers: <a href="https://www.eclipse.org/downloads/">http://www.eclipse.org/downloads/</a>\n- A Java 8 JDK: <a href="https://www.oracle.com/java/technologies/downloads/#java8">http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html</a>\n- The GraphVIZ toolkit: <a href="https://graphviz.org/download/">http://graphviz.org/Download..php</a>
 ER  - 
 
 TY  - ADVS
@@ -84,6 +96,7 @@ DA  - 2014-12-16, 12:30, Carré 2G
 AU  - Jeroen Vonk
 ED  - Afshin Amighi (FMT)
 TI  - Test guidance for the Nedap test automation tool
+AB  - Nedap Test Automation (NTA) is an in-house model based tester developed at Nedap. Based on a behavioral model this test tool can explore and test a given user interface. Given an interface NTA can optically find certain elements and emulate user input at that location. NTA can emulate user input, both by mouse and keyboard. Furthermore, NTA can start and stop specific services, and even supports some specific SOAP calls. The model consists of building blocks with specific behavior and supports the use of variables. As this behavioral model grows, exploration strategies for the model become essential. As random exploration does not suffice any more, an approach is made to explore the state-space using a meta-model using BDDs.
 ER  - 
 
 TY  - ADVS
@@ -111,4 +124,307 @@ AU  - Sebastian Junges
 ED  - Afshin Amighi (FMT)
 TI  - Graph rewriting on Dynamic Fault Trees for faster state space generation
 AB  - Fault Tree Analysis is a widespread industrial standard for Reliablility, Availabilty, Maintainability & Safety (RAMS) analysis.\nDynamic Fault Trees (DFTs) are a particular expressive modeling language for FTA, which extend standard fault trees with order-dependent failures and spare management.\nThe omni-present state space explosion also applies to DFTs. While compositional semantics as presented in (1) efficiently reduce the resulting state space of the underlying model, the state space generation time still poses challenges. Inspired by the observation that the size of many DFTs can be reduced on the level of DFTs, we propose a framework for graph rewriting on fault trees. First results indicate that the underlying state space of the reduced fault trees is generated notably faster.\nIn this presentation, we introduce DFTs and give examples for reductions that can be obtained. We then shortly sketch the underlying theory - from a denotational-style semantics to a proper embedding in graphs for rewriting. Afterwards, we shortly present the implementation in Groove (2).\n(1) Boudali, H. and Crouzen, P. and Stoelinga, M.I.A. (2010) A Rigorous, Compositional, and Extensible Framework for Dynamic Fault Tree Analysis. IEEE Transactions on Dependable and Secure Computing, 7 (2). pp. 128-143. ISSN 1545-5971\n(2) Ghamarian, A.H. and de Mol, M.J. and Rensink, A. and Zambon, Eduardo and Zimakova, M.V. (2012) Modelling and analysis using GROOVE. International journal on software tools for technology transfer, 14 (1). pp. 15-40. ISSN 1433-2779.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-11-04, 12:30, Carré 2G
+AU  - Waheed Ahmad
+ED  - Afshin Amighi (FMT)
+TI  - Power Optimisation of VFI-based Real-time Applications via Model-Checking
+AB  - Execution time is no longer the only performance metric for computation systems. In fact, we see a trend of trading raw performance for energy savings. Over the last decade, the power consumption of computing systems has been growing exponentially . Therefore, minimising power consumption has become one of the most critical criteria for these systems. This work aims at power optimisation, using the combination of DPM and DVFS, by mapping applications (SDF graphs) on heterogeneous multiprocessor platforms, partitioned in voltage-frequency islands (VFIs). The results are validated with the MPEG-4 decoder, an MP3 decoder, an MP3 playback application and a Bipartite Graph, mapped on commercially available hardware.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-10-21, 12:30, Carré 2G
+AU  - Dennis Guck
+ED  - Afshin Amighi (FMT)
+TI  - Modelling and analysis of Markov reward automata
+AB  - Costs and rewards are important ingredients for cyberphysical systems, modelling critical aspects like energy consumption, task completion, repair costs, and memory usage. This talk introduces Markov reward automata, an extension of Markov automata that allows the modelling of systems incorporating rewards (or costs) in addition to nondeterminism, discrete probabilistic choice and continuous stochastic timing. Rewards come in two flavours: action rewards, acquired instantaneously when taking a transition; and state rewards, acquired while residing in a state. We present algorithms to optimise three reward functions: the expected accumulative reward until a goal is reached; the expected accumulative reward until a certain time bound; and the long-run average reward. We have implemented these algorithms in the SCOOP/IMCA tool chain and show their feasibility via several case studies.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-10-14, 12:30, Hal B 2F
+AU  - Maryam Hajighasemi
+ED  - Afshin Amighi (FMT)
+TI  - Symbolic Model Checking using Zero Suppressed Decision Diagram
+AB  - Symbolic model checking, represents the set of states and transition relations as Boolean functions, using Binary Decision Diagrams (BDDs). One alternative to common BDDs are Zero-Suppressed Decision Diagrams (ZDD), which are BDDs based on a new reduction rule. The efficiency of the ZDD representation, in comparison with the original BDD, is noticeable especially for sparse state spaces, in which the actual number of existing states is much smaller than the total number of possible states.\nTo the best of our knowledge, the current implementation for ZDDs is using a fixed set of variables, i.e., the same domain for all possible diagrams. This may result in an increase of size for each diagram. The main goal of this project is to develop an implementation of ZDDs with the possibility of having different domains for specific diagrams. The secondary goal is to investigate the efficiency of ZDDs in comparison with BDDs, e.g. memory usage and running time, for different application areas such as reachability algorithm.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-09-30, 12:30, Carré 3A
+AU  - Tobias Heindel (University of Edinburgh)
+ED  - Afshin Amighi (FMT)
+TI  - Beyond the Rate Equation — Average motif counts in Markov chains of graph transformation systems
+AB  - The dynamics of the average molecule count of a chemical species in a test tube over time is the paradigm example for motif counts in continuous time systems with discrete state space. More generally, we can consider average counts of "observable" graph motifs in Markov processes that are specified by graph transformation systems (GTS). Such average counts can be used to measure network flows, protein production in cells, and the speed of DNA-walkers.
+Computing average motif counts is typically extremely complicated if not impossible as it often amounts to solving the master equation of the underlying Markov chain with countable state space. The rate equation for molecule counts (per volume) is an established ODE approximation for chemical reaction networks (aka stochastic Petri nets).  Existing approximation schemes for very simple examples of GTSs, such as voter models, are already much more intricate, seemingly ad-hoc, and typically problem specific. Thus, the talk will focus on the underlying exact infinite linear ODE that describes average motif counts. Interestingly, the example of the speed of a DNA-walker can be solved exactly. The talk concludes with a glimpse at latest results and the research agenda of the approximation of stochastic graph transformation systems.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-09-23, 12:30, Carré 3244
+AU  - Enno Ruijters
+ED  - Afshin Amighi (FMT)
+TI  - The state of the art in Fault Tree modeling and analysis
+AB  - Fault Tree Analysis is a prominent method to analyze the risks related to economically and safety critical assets, such as power plants, airplanes, and data centers. Since the 1960s, a wide variety of modeling and analysis techniques have been developed. This talk offers a brief introduction to fault trees and how they are analyzed, and discusses benefits, drawbacks, and analysis methods of modern extensions such as dynamic FTs, repairable FTs, and extended FTs.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-09-16, 12:30, Zilverling 2126
+AU  - Jonathan Heinen (RWTH Aachen)
+ED  - Afshin Amighi (FMT)
+TI  - Verifying Java Programs - A Graph Grammar Approach
+AB  - Verifying object-oriented programs we encounter some additional challenges as objects can be created, manipulated and newly linked at runtime. The dynamic creation of objects imposes (potentially) infinite state spaces preventing us from using standard verification techniques.\nI present a verification framework based on the abstraction of heap structures via hypergraphs and hyperedge replacement grammars which allows us to generate finite abstract state spaces. Beside the generation of the state spaces we consider the description of heap properties via MSO-formulae as well as an enhanced model checking algorithm that takes objects on the heap in consideration. Some experimental results generated with our prototype tool Juggrnaut give a hint to the abilities of our approach.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-09-09, 12:30, Zilverling 2042
+AU  - Jorne Kandziora
+ED  - Afshin Amighi (FMT)
+TI  - Runtime: assertion checking of multithreaded Java programs
+AB  - It is important that software is correct, and there are many different techniques to guarantee the correctness of a program. One such technique is runtime assertion checking: a technique that evaluates properties of a program during execution. This particular technique scales well, and can therefore be used to check the behaviour of large pieces of software. Many runtime assertion checkers are only built for sequential programs and do not guarantee correct behaviour if they are used in a multithreaded environment. We will show that runtime assertion checkers in a multithreaded environment can sometimes report errors that do not exist in the program or fail to detect problems that exist, both of which is problematic. To solve this problem, we build an extension to the STROBE framework. STROBE is built to accelerate runtime assertion checking with the use of asynchronous assertions: checks that are executed in parallel to the program itself. This framework performs this checking correctly with the use of snapshots, that efficiently save the previous states of a program. We extend the STROBE framework into the e-STROBE framework, that uses these snapshots in a multithreaded program, to protect the program from unwanted interference during runtime assertion checking. We apply the snapshots in the e-STROBE framework to OpenJML, to show that existing runtime assertion checkers can be modified to work correctly in a multithreaded environment. We will give several examples to show that our solution works, and gives the expected results in both single-threaded and multithreaded programs.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-07-01, 12:30, Hal B 2F
+AU  - Students (BSc TCS Design Project)
+A2  - Stefano Schivo + Brend Wanders
+ED  - Afshin Amighi (FMT)
+TI  - Bringing ANIMO to the future of biology
+AB  - In this presentation the function of ANIMO will be explained. After this we will talk about our project to improve it. We will tell you all about the problems that we originally found along with some funny anecdotes. Some of the added functionality that we identified to be useful will be explained. The reasons for the porting of ANIMO and the problems that we faced will also be elaborated along with their solutions. Lastly we will demo the functionality that we have by now restored.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-07-01, 12:30, Hal B 2F
+AU  - Vincent Bloemen
+ED  - Afshin Amighi (FMT)
+TI  - Extending the Finite Domain Solver of GNU Prolog
+AB  - As a result of an internship at Axini with an accepted paper for the CICLOPS workshop in Vienna, three extensions for the Finite Domain Solver of GNU Prolog were developed. First, the solver now supports negative integers. Second, the solver detects and prevents integer overflows from occurring. Third, the internal representation of sparse domains has been redesigned to overcome its current limitations. The preliminary performance evaluation shows a limited slowdown factor with respect to the initial solver, which is widely counterbalanced by the new possibilities and the robustness of the solver. Furthermore these results are preliminary and some directions to limit this overhead are discussed.\nThe presentation will provide an overview of GNU Prolog and its constraint solver. I will talk about my work on the solver, the results and some future directions. This talk is intended as a practice session for my presentation at the CICLOPS workshop.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-06-10, 12:30, Hal B 2F
+AU  - Tom van Dijk
+ED  - Afshin Amighi (FMT)
+TI  - Multicore MDDs (developments in MaDriD project)
+AB  - We present recent developments in the MaDriD project. In a paper we are currently submitting, we compare work-stealing using different queues. We will discuss three queues: our own queue (a non-blocking split deque), Wool (the original work-stealer in our project) and a 'private queue' implementation. The results of the benchmarks show that task-based parallelism on multi-core systems (such as our 48-core and our 64-core system) has low overhead and nice scalability, for all three implementations.\nWe will also show how task-based parallelism is applied to the "ListDD" datastructure in LTSmin and how it is applied to LTSmin itself. We present some preliminary results on symbolic reachability of models in the BEEM database using parallelized LDD compared to BDD, ListDD and the multicore tool on explicit-state reachability. (Spoiler alert: it's quite a game changer.) The audience is invited to help find more applications of the MDD decision diagrams other than symbolic reachability in LTSmin.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-06-03, 12:40, Hal B 2F
+AU  - Paul Bonsma
+ED  - Afshin Amighi (FMT)
+TI  - Independent Set Reconfiguration in Cographs
+AB  - We study the following independent set reconfiguration problem: given two independent sets A and B (of equal size) of a graph G, does there exist a sequence of independent sets of G that starts with A, ends with B, such that every independent set in the sequence can be obtained from the previous one by replacing one vertex? This problem is PSPACE-hard in general. In this talk we will show that it can be solved in polynomial time if G is a cograph.\nThis result is one of the first to demonstrate how dynamic programming can be used to solve (PSPACE-hard) reconfiguration problems for restricted graph classes. The talk will start with an overview of many recent results on similar reconfiguration problems.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-05-27, 12:30, Hal B 2F
+AU  - Tamás Tóth
+ED  - Afshin Amighi (FMT)
+TI  - Property Directed Reachability
+AB  - Property Directed Reachability (PDR, also known as IC3) is a recent paradigm for SAT-based model checking. It incrementally constructs an inductive proof by searching for and generalizing clauses that are inductive relative to stepwise reachability assumptions. Although the original algorithm handled invariant properties over Boolean systems (thus was mainly suitable for hardware model checking), now various generalizations exist that handle infinite state systems and temporal properties. In my talk, I’ll present the background, main ideas, and an implementation of the algorithm.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-05-20, 12:30, Hal B 2F
+AU  - Marina Zaharieva-Stojanovski
+ED  - Afshin Amighi (FMT)
+TI  - Verifying Functional Behaviour of Concurrent Programs
+AB  - Specifying the functional behaviour of a concurrent program can often be quite troublesome: it is hard to provide a stable method contract that can not be invalidated by other threads. In this talk we propose a novel modular technique for specifying and verifying behavioural properties in concurrent programs. Our approach uses history-based specifications. A history is a process algebra term built of actions, where each action represents an update over a heap location. Instead of describing the precise object's state, a method contract may describe the method's behaviour in terms of actions recorded in the history. The client class can later use the history to reason about the concrete state of the object.\nOur approach allows providing simple and intuitive specifications, while the logic is a simple extension of permission-based separation logic.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-04-29, 12:30, Hal B 2F
+AU  - Stefan Blom
+ED  - Afshin Amighi (FMT)
+TI  - The VerCors Tool for Verification of Concurrent Programs
+AB  - The VerCors tool implements thread-modular static verification of concurrent programs, annotated with functional properties and heap access permissions. The tool supports both generic multithreaded and vector-based programming models. In particular, it can verify multithreaded programs written in Java, specified with JML extended with separation logic. It can also verify parallelizable programs written in a toy language that supports the characteristic features of OpenCL. The tool verifies programs by first encoding the specified program into a much simpler programming language and then applying the Chalice verifier to the simplified program.\nIn this talk, we will give an overview of the architecture of the VerCors Tool, by means of a demo we will introduce its distinguishing features and we will give an overview of work-in-progress and future work.
+LK  - https://vercors.ewi.utwente.nl
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-04-22, 12:30, Hal B 2F
+AU  - Buğra Veysel Yıldız
+ED  - Afshin Amighi (FMT)
+TI  - Time Performance Improvement with Parallel Processing Systems (TIPS)
+AB  - The project TIPS aims at developing methods, techniques and tools for mapping software systems onto parallel and/or multicore processor architectures in a convenient way. To this aim, the project develops expertise and skills in the following important topics: How to compute the most critical paths in software?; How to identify the parallelizable parts of the critical paths in software without changing its semantics?; How to compute the performance of the model of the software to be parallelized before the costly programming effort is carried out?; How to design the optimal task schedulers?; How to dynamically tune the parallelized software?; and experimentation. In this talk, the presenter will talk about the main steps of the TIPS project and the progress has been done so far.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-04-15, 12:30, Hal B 2F
+AU  - Arend Rensink (FMT)
+ED  - Afshin Amighi (FMT)
+TI  - Model Transformation — Bidirectionality and Other Issues
+AB  - Model transformation is a hot topic, but what does it entail in practice? What are the research questions involved?\nDuring my sabbatical in York I acquainted myself with the Epsilon model transformation language and tools, and using those, defined a small model transformation from SDF3 to Uppaal, which is currently being used in the Sensation project. I will use this example to explain the concepts and demonstrate the state-of-the-art tooling in model transformation.\nI will then discuss some of the (open) research questions in this area, especially concerning the notion of correctness and what that means in this context. One such question is the /bidirectionality/ of model transformation, which I will explore in slightly more depth.
+LK  - https://eclipse.dev/epsilon/doc/etl/
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-04-01, 12:30, Hal B 2F
+AU  - Saeed Darabi
+ED  - Afshin Amighi (FMT)
+TI  - Verifying Parallel Loops with Separation Logic
+AB  - We proposes a technique to specify and verify whether a loop can be parallelised. Our approach can be used as an additional step in a parallelising compiler to verify user annotations about loop dependences. Essentially, our technique requires each loop iteration to be specified with the locations it will read and write. From the loop iteration specifications, the loop (in)dependences can be derived. Moreover, the loop iteration specifications also reveal where synchronisation is needed in the parallelised program. The loop iteration specifications can be verified using permission-based separation logic.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-03-25, 12:30, Hal B 2F
+AU  - Gijs Kant
+ED  - Afshin Amighi (FMT)
+TI  - Generating and Solving Symbolic Parity Games
+AB  - We present a new tool for verification of modal mu-calculus formulae for process specifications, based on symbolic parity games. It enhances an existing method, that first encodes the problem to a Parameterised Boolean Equation System (PBES) and then instantiates the PBES to a parity game, which is implemented in the mCRL2 toolset. We improved the translation from specification to PBES (in mCRL2) to preserve the structure of the specification in the PBES, we extended LTSmin to instantiate PBESs to symbolic parity games, and implemented the recursive parity game solving algorithm by Zielonka for symbolic parity games. We use Multi-valued Decision Diagrams (MDDs) to represent sets and relations, thus enabling the tools to deal with very large systems. The transition relation is partitioned based on the structure of the specification, which allows for efficient manipulation of the MDDs. We performed two case studies on modular specifications (control software from CERN, and the Connect Four game), that demonstrate that the new method has better time and memory performance than existing PBES based tools and can be faster (but slightly less memory efficient) than the symbolic model checker NuSMV.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-03-04, 12:30, Hal B 2F
+AU  - Arend Rensink (FMT)
+ED  - Afshin Amighi (FMT)
+TI  - If-Next-Also-Else — An Algebra for Rule Scheduling
+AB  - To capture the essence of rule scheduling, I propose an extension to the usual state-transition model. Rather than having a transition reflect only what should occur after a rule has successfully concluded (from its target state), in the extended model a transition is explicitly viewed as an attempt, and also gives information about what should happen when the attempt fails, and when it succeeds.\nThis idea allows rules to be scheduled deterministically, and at the same time accounts for both symmetric and asymmetric (preferential, try/else) choice. Algebraically, it is captured very fittingly by a single construct:\nC ? N & A : E   (read: if C next N also A else E)\nexpressing that C should be attempted, followed (after it is finished) by N; if C succeeds, then A is attempted as an alternative, otherwise E is attempted as an alternative.\nI will discuss the motivation as well as and theoretical and practical consequences of this concept.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-02-18, 12:30, Hal B 2F
+AU  - Minh Tri Ngo
+ED  - Afshin Amighi (FMT)
+TI  - Quantitative Security Analysis for Programs with Low Input and Noisy Output
+AB  - Classical quantitative information flow analysis often considers a system as an information-theoretic channel, where private data are the only inputs and public data are the outputs. However, for systems where an attacker is able to influence the initial values of public data, these should also be considered as inputs of the channel. This paper adapts the classical view of information-theoretic channels in order to quantify information flow of programs that contain both private and public inputs.\nAdditionally, we show that our measure also can be used to reason about the case where a system operator on purpose adds noise to the output, instead of always producing the correct output.  The noisy outcome is used to reduce the correlation between the output and the input, and thus to increase the remaining uncertainty. However, even though adding noise to the output enhances the security, it reduces the reliability of the program. We show how given a certain noisy output policy, the increase in security and the decrease in reliability can be quantified.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-02-11, 12:30, Hal B 2F
+AU  - Andreas E. Dalsgaard
+ED  - Afshin Amighi (FMT)
+TI  - Distributed timed automata model checking using RDMA
+AB  - For timed automata model checking the state space is uncountably infinite, and therefore model checking have to be done on symbolic states, that make up a finite representation of the state space. Symbolic states may subsume smaller symbolic states and thereby substantially reduce the number of states that have to be explored. For parallel timed automata model checking it becomes essential to share big symbolic states with other workers before a large amount of smaller symbolic states and successors of these are explored. Previously, we extended the multi-core version of LTSmin with support for timed automata model checking and demonstrated good scalability by reusing the efficient lockless data structures implemented in LTSmin. For the distributed setting the challenge of timely sharing of big symbolic states with other workers become even harder. In this talk I will describe challenges and considerations faced from using remote direct memory access (RDMA) for timed automata model checking.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-02-04, 12:30, Hal B 2F
+AU  - Afshin Amighi (FMT)
+ED  - Afshin Amighi (FMT)
+TI  - Formal Specifications for Java's Synchronisation Classes
+AB  - This paper discusses formal specification and verification of the synchronisation classes of the Java API. In many verification systems for concurrent programs, synchronisation is treated as a primitive operation. As a result, verification rules for synchronisation are hard-coded in the logic, and not verified. These rules describe the concrete semantics of the given synchronisation primitive, and manage how resources are protected by synchronisation.\nIn contrast, this paper describes several synchronisation primitives at the specification level, by specifying the behaviour of synchronisation routines from the Java API at method level using permission-based Separation Logic.\nThis gives a generalised, high-level, and easily extendable approach to formalisation of arbitrary synchronisation mechanisms, which allows for modular treatment of synchronisation in verification. Notably, our approach does not only apply to locks, but also to other synchronisation mechanisms such as semaphores and latches that we also discuss. Finally, we used the verification tool that we are developing and successfully verified (so far simplified) implementations of all presented synchronisers; the paper discusses the verification of one of them.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-01-21, 12:30, Hal B 2F
+AU  - Lesley Wevers
+ED  - Afshin Amighi (FMT)
+TI  - Optimizing Transaction Execution in a Purely Functional Database: Towards Database Maintenance without Downtime
+AB  - Current database systems needs to be taken offline to perform major changes. This is of course not acceptable for applications that need to be available at all times. We are developing a new kind of database system based on functional languages, where we use techniques such as laziness and memoization to optimize database transactions in ways not possible in traditional database systems. Using these techniques, we want to make it possible to perform database maintenance without downtime.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-03-10, 12:30, Hal B 2A
+AU  - Yanbo Zhang
+ED  - Rajesh Kumar (FMT)
+TI  - The story of Ramsey numbers II
+AB  - Given two graphs F and H, the Ramsey number R(F,H) is the smallest integer N such that, for any graph G of order N, either G contains F as a subgraph, or the complement of G contains H as a subgraph.\nIn this presentation, we give a very brief introduction to the theorems established by Erdős and Szekeres. We calculate some classical Ramsey numbers. Then we introduce our work on graph Ramsey theory. We also present some open problems.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-09-02, 12:30, Carré 3H
+AU  - Jaco van de Pol
+ED  - Afshin Amighi (FMT)
+TI  - Mechanical Correctness Proof of Nested Depth First Search with Dafny
+AB  - The classical algorithm to detect accepting cycles in a directed graph is Nested Depth First Search (NDFS), solving the problem in linear time. NDFS is used to verify safety critical systems, so one might want a formal, machine checked correctness proof of this procedure.\nDafny is an automated program verifier, that can prove the correctness of programs with respect to program annotations. The annotations are partly needed to specify the correctness criteria of the program, and partly to give hints to the automated prover.\nIn this interactive talk, the application of Dafny to prove the correctness of NDFS will be demonstrated. Starting point is a recursive formulation of the nested DFS procedure. Step by step, the complete correctness proof will be constructed. Along the way, several pros and cons of this and alternative approaches can be discussed.
+LK  - https://dafny.org
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-04-21, 12:30, Hal B 2A
+AU  - Enno Ruijters
+ED  - Rajesh Kumar (FMT)
+TI  - Fault Maintenance Trees: Combining fault trees, maintenance, and stochastic model checking
+AB  - Fault trees are a widely used tool in industry to analyse system dependability. A major drawback, however, is that fault tree analysis assumes that maintenance is performed as specified. The Current trend in maintenance is towards risk-based maintenance, which requires a detailed understanding of how maintenance affects system reliability.This presentation explains our new method, called fault maintenance trees, that integrates maintenance into fault trees so as to analyze the effects of different maintenance strategies and help find an optimal balance between risk of failure and cost of maintenance.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-04-07, 12:30, Hal B 2A
+AU  - Saeed Darabi
+ED  - Rajesh Kumar (FMT)
+TI  - Verification of Loop Parallelisation
+AB  - Writing correct parallel programs becomes more and more difficult as the complexity and heterogeneity of processors increase. This issue is addressed by parallelising compilers. Various compiler directives can be used to tell these compilers where to parallelise. This paper addresses the correctness of such compiler directives for loop  parallelisation. Specifically, we propose a technique based on separation logic to verify whether a loop can be parallelised. Our approach requires each loop iteration to be specified with the locations that are read and written in  this iteration. If the specifications are correct, they can be used to draw conclusions about loop (in)dependences. Moreover, they also reveal where synchronisation is needed in the parallelised program. The loop iteration specifications can be verified using permission-based separation logic and seamlessly integrate with functional behaviour specifications. We formally prove the correctness of our approach and we discuss automated tool support for our technique. Additionally, we also discuss how the loop iteration contracts can be compiled into specifications for the code coming out of the parallelising compiler.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-03-24, 12:30, Hal B 2A
+AU  - Tom van Dijk
+ED  - Rajesh Kumar (FMT)
+TI  - Signature refinement using Sylvan
+AB  - Bisimulation minimisation is a strategy that alleviates the exponential growth of transition systems in model checking by computing the smallest system that has the same behavior as the original system according to some notion of equivalence.\nExamples of such notions are strong bisimulation, which preserves external and internal behavior of a system, but merges states with identical behavior, and branching bisimulation, which preserves external behavior but abstracts from internal behavior. Branching bisimulation preserves CTL* without next-state quantifier.\nIt has been shown in the literature that computing the minimal (or coarsest) bisimulation of a system can lead to spectaculair reductions and many happy PhD students.\nOne method to compute the minimal bisimulation is signature-based partition refinement - in short: signature refinement.\nWork in the past decade extends signature-based partition refinement to symbolic methods using binary decision diagrams (applied to labeled transition systems) and multi-terminal decision diagrams (applied to interactive markov chains).\nCurrently, we study the application of Sylvan as the BDD library for symbolic signature refinement. In this research, our expectation was to find a reasonable parallel speedup, which we have found before in other BDD-based algorithms. However, we also discovered several other optimisations by implementing custom BDD operations for certain steps in the signature refinement algorithm. The result of which is an impressive speedup on certain models with branching bisimulation, for example from over 50,000 seconds in the original paper to 4 seconds in our work. In the presentation, we will present these preliminary results and explain the algorithms used.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-03-17, 12:30, Hal B 2A
+AU  - Alfons Laarman
+ED  - Rajesh Kumar (FMT)
+TI  - Partial-Order Reduction for Multi-Core LTL Model Checking
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-05-22, 10:00, Zilverling 5126
+AU  - Daniel Bruns
+ED  - Rajesh Kumar (FMT)
+TI  - A Theorem Proving Approach to Secure Information Flow in Concurrent Programs
+AB  - We present an approach to formally prove secure information flow in multi-threaded programs. We start with a precise formalization of noninterference in dynamic logic and then use the rely/guarantee approach to reduce this to thread-modular properties, that can be checked locally. A sound and complete calculus ensures that these properties can be proven without false positives. Currently, we work on an implementation in the KeY verification system.
+LK  - https://www.key-project.org
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-04-28, 12:30, Hal B 2A
+AU  - Jan Kuper
+ED  - Rajesh Kumar (FMT)
+TI  - Functional hardware design using Haskell
+AB  - The abstraction mechanisms available in traditional hardware design languages such as VHDL and Verilog are generally considered to be not strong enough to keep pace with the development of chip technology and it is widely recognised that a more mathematically oriented design language is needed. I will present a method to specify hardware in a dialect of the functional programming language. Many abstraction mechanisms of Haskell can be used, such as higher order functions, lambda abstraction, pattern matching, polymorphism. In the talk I will present several examples, which demonstrate that a functional language is not a bad choice for hardware design at all.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2014-02-20, 10:00, Zilverling 2042
+AU  - Rajesh Kumar
+ED  - Afshin Amighi (FMT)
+TI  - Dynamic Provisioning of Radio Spectrum in Next generation Wireless Communication
+AB  - Radio Communication is a complex network experiencing hostile physical characteristics such as time varying multi-path propagation losses limited by interference from other users and operating under the spectrum regulatory regime. I present a stochastic model based opportunistic channel access and transmission scheme for cognitive radio enabled secondary users for single data channel. In this scheme, the SU randomly senses the channel and if the channel is sensed idle, then it uses residual idle time distribution to estimate its transmission duration such that the probability of its interference with PU is below a predefined threshold. I derive analytical formulae for computing the average raw SU frames per transmission operation, average raw SU throughput, and the average sensing overhead for SU. Here, I will also discuss about modeling of 4G Wireless Communication in an Interference limited situation using partial Channel state Information in MU-MIMO and observe the increased throughput and channel capacity.
+ER  - 
+
+TY  - ADVS
+DS  - Rom’s email archive
+DA  - 2015-04-09, 11:30, Zilverling 2042
+AU  - Christoph Gladisch
+ED  - Ida den Hamer (FMT)
+TI  - Source-code based formal techniques for fault-detection, testing, and specification of Java programs
+AB  - This talk presents a set of formal techniques for detecting faults in single-threaded Java programs, for generating test cases, and for writing specifications. Most of the techniques are based on the deductive verification tool KeY and focus on the analysis of individual methods on the source code level. The talk provides an overview of different contributions and explains the key ideas of several techniques.
+LK  - https://www.key-project.org
 ER  - 
