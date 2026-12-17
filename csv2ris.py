@@ -130,7 +130,7 @@ with open('archive.ris', 'w', encoding='utf-8') as ris:
 
 			if author == '[reserved for IWD event]':
 				continue
-			if row[0] in ('2026-04-01', '2026-04-30', '2026-05-07', '2026-06-25', '2026-07-02', '2026-12-03', '2026-11-12'):
+			if row[0] in ('2026-04-01', '2026-04-30', '2026-05-07', '2026-06-25', '2026-07-02', '2026-12-03', '2026-11-12', '2026-12-17'):
 				# handled manually
 				continue
 
