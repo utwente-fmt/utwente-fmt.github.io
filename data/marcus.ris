@@ -1180,8 +1180,9 @@ DS  - Marcus’s email archive
 DA  - 2017-05-30, 12:30, Hal B 2B
 AU  - Janina Torbecke
 ED  - Vincent Bloemen (FMT)
-TI  - Optimizing Programs for Certain Parallel Architectures
+TI  - Symbolic Model Checking with Partitioned BDDs in Distributed Systems
 AB  - Model Checking is often limited due to state space explosion. Whenever a generated state space does not fit into a machine’s working memory and no reduction methods can be applied, a possible solution is to distribute the computation among multiple machines. However, there are several issues that come with this “solution”.\nIn this presentation I will talk about different distribution methods, their advantages and disadvantages and the approach I follow in my research.
+L3  - https://purl.utwente.nl/essays/73721
 ER  - 
 
 TY  - ADVS
@@ -1748,7 +1749,7 @@ ER  -
 TY  - ADVS
 DS  - Marcus’s email archive
 DA  - 2015-06-16, 12:30, Hal B 2A
-AU  - Stijn Gijsen
+AU  - Stijn Gijsen (MSc CS)
 ED  - Rajesh Kumar (FMT)
 TI  - Runtime checking of concurrent programs using permissions
 AB  - When developing concurrent software, special care must be taken to avoid bugs not normally encountered in sequential programs. These concurrency bugs happen when multiple threads read and write the same memory locations simultaneously, and can be hard to reproduce or debug using classic debugging methods. Correct concurrent behaviour can be specified by guarding read and write access to memory locations using permission specifications, and are commonly used for static verification of concurrent programs. For my master project, I am implementing a checker for concurrent Java programs that tracks and checks permissions at runtime. In this presentation, I would like to present my progress and findings so far.
@@ -1759,7 +1760,7 @@ DS  - Marcus’s email archive
 DA  - 2015-06-23, 12:30, Hal B 2A
 AU  - Arend Rensink (FMT)
 ED  - Rajesh Kumar (FMT)
-TI  - Runtime checking of concurrent programs using permissions
+TI  - LaTeX Dataset–Paper Synchronisation
 AB  - When we write a paper, we often include listings and experimental values from actual cases and runs. Let's just call all of that "data". Obviously we have a scientific obligation to ensure that the data in the paper is real; i.e., the listings are the actual ones used to run your experiments, the reported values are actually obtained by running your program on an actual machine. However, there is a danger that your paper will get out of sync with the real data, if (as is often the case) your experiments are still being tweaked as you write it.\nSince formatting a table in LaTeX is an absolute pain and updating it even more so, it is easy to forget things or make errors.\nIn this talk, I want to show you some, mostly LaTeX-based, tips and tricks that can help you in maintaining the connection between your real data and your paper. Essentially, you can compile your paper from the actual data sources, possibly after applying some transformation. Though it takes some time and thought to set this up properly, I firmly believe that this or similar techniques should become part of our standard way of working.
 ER  - 
 
